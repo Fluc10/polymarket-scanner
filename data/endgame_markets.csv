@@ -526,3 +526,16 @@ erfasst_am,market_id,event,event_slug,frage,antwort,enddatum,volumen,kategorie,e
 2026-12-03 08:20,6618881,Rosemont—La Petite-Patrie By-Election Winner,rosemontla-petite-patrie-by-election-winner-1793634151133,Will Pierre Céré win the 2026 Rosemont—La Petite-Patrie by-election?,Pierre Céré,2026-12-07T23:59,2643,Canada,19.0
 2026-12-03 08:20,6619155,Swiss Federal Council By-Election Winner,swiss-federal-council-by-election-winner,Will Thomas Aeschi win the Swiss Federal Council by-election?,Thomas Aeschi,2026-12-10T04:59,16608,Europe,76.5
 2026-12-03 08:20,7367084,Rembrandt's “Study of a Man with Dishevelled Hair” Sale Price,rembrandt-study-of-a-man-with-dishevelled-hair-sale-price,Will Rembrandt's “Study of a Man with Dishevelled Hair” sell for less than £7.5m at auction?,<£7.5m,2026-12-10T04:59,2564,Art,33.0
+2026-12-03 18:29,6971953,Core CPI MoM - November 2026,core-cpi-mom-november-2026,Will November 2026 Core CPI MoM be 0.1% or lower?,≤0.1%,2026-12-10T13:30,3896,CPI,15.5
+2026-12-03 18:29,6971954,Core CPI MoM - November 2026,core-cpi-mom-november-2026,Will November 2026 Core CPI MoM be 0.2%?,0.2%,2026-12-10T13:30,3851,CPI,36.0
+2026-12-03 18:29,6971955,Core CPI MoM - November 2026,core-cpi-mom-november-2026,Will November 2026 Core CPI MoM be 0.3%?,0.3%,2026-12-10T13:30,2702,CPI,38.5
+2026-12-03 18:29,6971965,Core CPI YoY - November 2026,core-cpi-yoy-november-2026,Will November 2026 Core CPI YoY be 2.8%?,2.8%,2026-12-10T13:30,4823,CPI,23.5
+2026-12-03 18:29,6971966,Core CPI YoY - November 2026,core-cpi-yoy-november-2026,Will November 2026 Core CPI YoY be 2.9%?,2.9%,2026-12-10T13:30,9705,CPI,44.0
+2026-12-03 18:29,6971967,Core CPI YoY - November 2026,core-cpi-yoy-november-2026,Will November 2026 Core CPI YoY be 3.0%?,3.0%,2026-12-10T13:30,5879,CPI,25.5
+2026-12-03 18:29,7004032,November Inflation US - Annual,november-inflation-us-annual,Will annual inflation be 3.6% in November?,3.6%,2026-12-10T13:30,25379,CPI,25.0
+2026-12-03 18:29,7004033,November Inflation US - Annual,november-inflation-us-annual,Will annual inflation be 3.7% in November?,3.7%,2026-12-10T13:30,17412,CPI,43.5
+2026-12-03 18:29,7004034,November Inflation US - Annual,november-inflation-us-annual,Will annual inflation be 3.8% in November?,3.8%,2026-12-10T13:30,15900,CPI,21.0
+2026-12-03 18:29,7104712,Hike 25 bps or No change favored for January Fed on December 10?,hike-25-bps-or-no-change-favored-for-january-fed-on-december-10,Hike 25 bps or No change favored for January Fed on December 10?,Ja,2026-12-10T17:00,16617,Fed,78.5
+2026-12-03 18:29,7311889,"""Violent Night 2"" Opening Weekend Box Office",violent-night-2-opening-weekend-box-office-20261123,"Will ""Violent Night 2"" Opening Weekend Box Office be between 6m and 8m?",6m-8m,2026-12-06T12:00,3083,Movies,21.5
+2026-12-03 18:29,7402953,Billboard Hot 100 #2 Song Week of December 12,billboard-hot-100-2-song-week-of-december-12,"Will ""Jingle Bell Rock - Bobby Helms"" be the Billboard Hot 100 #2 song for the week of December 12?",Jingle Bell Rock - Bobby Helms,2026-12-08T23:59,2177,song,57.4
+2026-12-03 18:29,7507371,# of views of next MrBeast video on week 1 (Higher Brackets)?,of-views-of-next-mrbeast-video-on-week-1-higher-brackets-20261128,Will MrBeast's next video get between 110 and 115 million views on week 1?,110-115M,2026-12-07T04:59,3526,MrBeast,48.0
