@@ -75,8 +75,8 @@ def walk(asks, usd=None, window=None):
             "voll": spent >= usd - 0.01}
 
 
-def market_book(m):
-    """Orderbuch-Kennzahlen eines Gamma-Markts (dict) - Preise in Cent."""
+def books_of(m):
+    """Ja- und Nein-Orderbuch eines Gamma-Markts: ((bids, asks), (bids, asks)) oder None."""
     try:
         ids = json.loads(m.get("clobTokenIds") or "[]")
     except (ValueError, TypeError):
@@ -89,6 +89,80 @@ def market_book(m):
     if no is None or (not no[0] and not no[1]):
         # Ersatz: Nein-Buch aus dem Ja-Buch spiegeln (Ja-Bid p == Nein-Ask 1-p)
         no = ([(1 - p, s) for p, s in yes[1]], sorted((1 - p, s) for p, s in yes[0]))
+    return yes, no
+
+
+# ---------------------------------------------------------------- Tiefenprofil (ab 07.12.2026)
+# Wie viel $ kann man zu welchem Preis kaufen bzw. wieder verkaufen?
+DEPTH_CENTS = [1, 2, 3, 5, 10]              # $ im Ask bis best Ask + X ¢ (bzw. im Bid bis best Bid - X ¢)
+FILL_SIZES = [50, 100, 250, 500, 1000]      # Durchschnittspreis fuer einen Kauf dieser Groesse in $
+LADDER_CENTS = 20                           # Rohdaten: alle Stufen bis 20 ¢ vom besten Preis ...
+LADDER_MAX = 40                             # ... hoechstens 40 Stufen je Seite
+
+PROFILE_FIELDS = (["best_bid", "best_ask", "spread_ct"]
+                  + [f"ask_usd_{c}ct" for c in DEPTH_CENTS] + ["ask_usd_gesamt"]
+                  + [f"avg_kauf_{u}" for u in FILL_SIZES]
+                  + ["bid_usd_1ct", "bid_usd_5ct", "bid_usd_gesamt"]
+                  + ["asks", "bids"])
+
+
+def _usd_within(levels, best, cents, up):
+    """$-Volumen (Preis x Menge) aller Stufen bis `cents` vom besten Preis."""
+    lim = best + cents / 100 if up else best - cents / 100
+    return round(sum(p * s for p, s in levels
+                     if (p <= lim + 1e-9 if up else p >= lim - 1e-9)), 2)
+
+
+def _ladder(levels, best, up):
+    """Rohe Stufen als 'preis_ct:usd;...' (usd = Preis x Menge der Stufe)."""
+    out = []
+    for p, s in levels:
+        if len(out) >= LADDER_MAX or abs(p - best) > LADDER_CENTS / 100 + 1e-9:
+            break
+        out.append(f"{round(p * 100, 2):g}:{round(p * s, 2):g}")
+    return ";".join(out)
+
+
+def side_profile(bids, asks):
+    """Tiefenprofil fuer den Kauf eines Tokens (Ja oder Nein). Preise in Cent, Mengen in $."""
+    out = {k: "" for k in PROFILE_FIELDS}
+    if bids:
+        bb = bids[0][0]
+        out["best_bid"] = round(bb * 100, 2)
+        out["bid_usd_1ct"] = _usd_within(bids, bb, 1, up=False)
+        out["bid_usd_5ct"] = _usd_within(bids, bb, 5, up=False)
+        out["bid_usd_gesamt"] = round(sum(p * s for p, s in bids), 2)
+        out["bids"] = _ladder(bids, bb, up=False)
+    if asks:
+        ba = asks[0][0]
+        out["best_ask"] = round(ba * 100, 2)
+        for c in DEPTH_CENTS:
+            out[f"ask_usd_{c}ct"] = _usd_within(asks, ba, c, up=True)
+        out["ask_usd_gesamt"] = round(sum(p * s for p, s in asks), 2)
+        for u in FILL_SIZES:
+            f = walk(asks, usd=u, window=100)   # ganzes Buch; leer, wenn es nicht reicht
+            out[f"avg_kauf_{u}"] = f["avg"] if f and f["voll"] else ""
+        out["asks"] = _ladder(asks, ba, up=True)
+    if bids and asks:
+        out["spread_ct"] = round((asks[0][0] - bids[0][0]) * 100, 2)
+    return out
+
+
+def book_profile(m):
+    """{'ja': profil, 'nein': profil} eines Gamma-Markts oder None."""
+    b = books_of(m)
+    if b is None:
+        return None
+    (yb, ya), (nb, na) = b
+    return {"ja": side_profile(yb, ya), "nein": side_profile(nb, na)}
+
+
+def market_book(m):
+    """Orderbuch-Kennzahlen eines Gamma-Markts (dict) - Preise in Cent."""
+    b = books_of(m)
+    if b is None:
+        return None
+    yes, no = b
     yb, ya = yes
     nb, na = no
     c = lambda v: None if v is None else round(v * 100, 2)

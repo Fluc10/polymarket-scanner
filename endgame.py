@@ -18,6 +18,12 @@ Dateien (vom Workflow committed):
   data/endgame_prices.csv    - Tagespreise je Markt mit Tagen bis Ablauf
   data/endgame_results.csv   - Ergebnisse nach Ablauf
   data/endgame_log.csv       - Exa-Analysen inkl. Orderbuch und Edge
+  data/endgame_books_JJJJ-MM.csv - volles Orderbuch aller offenen Maerkte bei jedem Lauf (ab 07.12.2026):
+                               je Markt eine Zeile fuer Ja und eine fuer Nein. Preise in Cent, Mengen in $.
+                               ask_usd_Xct  = so viel $ kann man bis best Ask + X ¢ kaufen
+                               avg_kauf_N   = Durchschnittspreis fuer einen Kauf von N $ (leer = Buch reicht nicht)
+                               bid_usd_Xct  = so viel $ kann man bis best Bid - X ¢ wieder verkaufen
+                               asks / bids  = rohe Stufen "preis:usd;..." bis 20 ¢ vom besten Preis
   data/endgame_state.json    - wann welcher Markt zuletzt analysiert wurde
 Google Sheet: Blaetter "Endspurt-Märkte" (alle aktuellen Maerkte im Fenster),
 "Endspurt-Statistik" und - falls Exa an ist - "Endspurt" (Exa-Analysen).
@@ -78,6 +84,9 @@ PRICE_FIELDS = ["datum", "market_id", "tage_bis_ende", "ja_prozent", "uma_status
                 # ab 27.11.2026: echte Handelspreise fuer Backtests (Ja-Seite, in Prozent/Cent)
                 "ja_bid", "ja_ask", "spread_ct", "liquiditaet", "volumen_24h"]
 RESULT_FIELDS = ["market_id", "ergebnis", "erkannt_am"]
+# Volles Orderbuch je Lauf: eine Zeile je Markt und Seite (Kauf von Ja- bzw. Nein-Anteilen)
+BOOKS_ON = os.environ.get("ENDGAME_BOOKS", "1") != "0"
+BOOK_FIELDS = ["zeit", "market_id", "seite", "tage_bis_ende", "ja_prozent", *orderbook.PROFILE_FIELDS]
 BOOK_KEYS = ["ja_bid", "ja_ask", "nein_bid", "nein_ask", "einstieg_ja", "gefuellt_ja",
              "einstieg_nein", "gefuellt_nein"]
 LOG_FIELDS = ["erfasst_am", "market_id", "event", "event_slug", "frage", "antwort", "enddatum",
@@ -643,6 +652,36 @@ def signal_block(m, row, now):
     return "\n".join(lines)
 
 
+# ---------------------------------------------------------------- Orderbuch-Aufzeichnung
+
+def books_file(now):
+    """Monatsdatei, damit keine einzelne Datei zu gross wird."""
+    return os.path.join("data", f"endgame_books_{now:%Y-%m}.csv")
+
+
+def record_books(markets_now, open_ids, resolved_ids, now, stamp):
+    ms = []
+    for mid in open_ids:
+        m = markets_now.get(mid)
+        if (not m or mid in resolved_ids or m.get("closed") or excluded(m)
+                or yes_price(m) is None or days_left(m, now) is None):
+            continue
+        ms.append(m)
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        profs = list(pool.map(lambda m: orderbook.book_profile(m), ms))
+    rows = []
+    for m, prof in zip(ms, profs):
+        if not prof:
+            continue
+        base = {"zeit": stamp, "market_id": str(m.get("id")), "tage_bis_ende": round(days_left(m, now), 2),
+                "ja_prozent": round(yes_price(m) * 100, 1)}
+        for side in ("ja", "nein"):
+            rows.append({**base, "seite": side, **prof[side]})
+    if rows:
+        orderbook.csv_append(books_file(now), BOOK_FIELDS, rows)
+    print(f"Orderbuch: {len(rows) // 2} von {len(ms)} Märkten aufgezeichnet")
+
+
 # ---------------------------------------------------------------- Ablauf
 
 def main():
@@ -746,6 +785,10 @@ def main():
         orderbook.csv_append(PRICES_FILE, PRICE_FIELDS, new_prices)
     if new_results:
         orderbook.csv_append(RESULTS_FILE, RESULT_FIELDS, new_results)
+
+    # 3b) Volles Orderbuch (Ja + Nein) aller offenen beobachteten Maerkte, bei jedem Lauf
+    if BOOKS_ON:
+        record_books(markets_now, open_ids, {r["market_id"] for r in new_results}, now, stamp)
 
     # 4) Orderbuch-Schnappschuss fuer analysierte offene Maerkte (Bewertung in der Competition)
     log = et.read_csv(LOG_FILE)
