@@ -516,6 +516,76 @@ def num_field(m, *keys):
     return None
 
 
+# ---------------------------------------------------------------- Kaufkandidaten (manueller Handel, ab 07.12.2026)
+# Auswertung 17.11.-06.12.: Favorit 65-75 % beim ersten Check, bis zur Aufloesung halten, ein Markt pro Event.
+CAND_GROUPS = [("🟢 Kern: Favorit 65–75 %", 65, 75), ("🟡 Vorsichtiger: Favorit 75–85 %", 75, 85)]
+STOP_LEVEL = 50          # verkaufen, wenn der gekaufte Favorit unter diesen Preis faellt
+EXACT_RE = re.compile(r"\bbetween\b|\bexactly\b|\d+\s*[-–]\s*\d+", re.I)
+
+
+def fav_info(m):
+    """(Seite 'JA'/'NEIN', Preis ¢, Ask ¢ oder None) des Favoriten."""
+    p = yes_price(m) * 100
+    bid, ask = num_field(m, "bestBid"), num_field(m, "bestAsk")
+    if p >= 50:
+        return "JA", p, (None if ask is None else ask * 100)
+    return "NEIN", 100 - p, (None if bid is None else 100 - bid * 100)
+
+
+def candidate_lines(cands, new_ids, now):
+    """Neue Maerkte dieses Laufs mit Favorit 65-85 %, je Event nur der hoechste Favorit."""
+    best = {}
+    for m in cands:
+        if str(m.get("id")) not in new_ids:
+            continue
+        side, fav, ask = fav_info(m)
+        ev = (m.get("events") or [{}])[0].get("slug") or str(m.get("id"))
+        if not (CAND_GROUPS[0][1] <= fav < CAND_GROUPS[-1][2]):
+            continue
+        if ev not in best or fav > best[ev][1]:
+            best[ev] = (m, fav, side, ask)
+    out = []
+    for title, lo, hi in CAND_GROUPS:
+        group = sorted([v for v in best.values() if lo <= v[1] < hi], key=lambda v: days_left(v[0], now))
+        if not group:
+            continue
+        out.append(f"\n<b>{title}</b> ({len(group)})")
+        for m, fav, side, ask in group:
+            ev = (m.get("events") or [{}])[0]
+            q = m.get("question") or ev.get("title") or ""
+            if m.get("groupItemTitle") and m["groupItemTitle"].lower() not in q.lower():
+                q = f"{ev.get('title', '')} – {m['groupItemTitle']}"
+            url = f"https://polymarket.com/event/{ev.get('slug') or m.get('slug') or ''}"
+            ask_txt = f" · Ask {ask:.1f} ¢" if ask is not None else ""
+            warn = " · ⚠️ exakter Wert" if side == "JA" and EXACT_RE.search(q) else ""
+            end = (m.get("endDate") or "")[:16].replace("T", " ")
+            out.append(f'• <a href="{escape(url)}">{escape(q[:100])}</a>\n'
+                       f'   Kauf <b>{side} {fav:.0f} ¢</b>{ask_txt} · endet in {days_left(m, now):.1f} T ({end} UTC)'
+                       f' · {money(num_field(m, "volumeNum", "volume") or 0)} Vol.{warn}\n'
+                       f'   Stop: verkaufen, wenn {side} unter {STOP_LEVEL} ¢ fällt')
+    return out
+
+
+def stop_lines(tracked, markets_now, now):
+    """Fruehere Kandidaten (65-85 % beim ersten Check), deren Favorit jetzt unter STOP_LEVEL steht."""
+    out = []
+    for x in tracked:
+        p0 = et.num(x.get("erster_preis"))
+        m = markets_now.get(x["market_id"])
+        if p0 is None or not m or m.get("closed") or yes_price(m) is None:
+            continue
+        fav0 = max(p0, 100 - p0)
+        if not (CAND_GROUPS[0][1] <= fav0 < CAND_GROUPS[-1][2]):
+            continue
+        side = "JA" if p0 >= 50 else "NEIN"
+        now_p = yes_price(m) * 100 if side == "JA" else 100 - yes_price(m) * 100
+        d = days_left(m, now)
+        if now_p < STOP_LEVEL and d is not None and d > 0:
+            out.append(f'• <a href="https://polymarket.com/event/{escape(x["event_slug"])}">{escape(x["frage"][:90])}</a>'
+                       f"\n   {side} jetzt {now_p:.0f} ¢ (Einstieg {fav0:.0f} ¢) · endet in {d:.1f} T")
+    return out
+
+
 def market_rows(cands, now, new_ids):
     rows = []
     for m in sorted(cands, key=lambda m: days_left(m, now)):
@@ -838,6 +908,12 @@ def main():
             + (f" · {len(new_results)} aufgelöst" if new_results else ""))
     if log_rows:
         head += f" · {len(log_rows)} mit Exa geprüft, {len(signals)} Signale ≥ {MIN_EDGE:.0f} ¢"
+    cand = candidate_lines(cands, {x["market_id"] for x in new}, now)
+    head += ("\n\n🛒 <b>Kaufkandidaten</b> (neu, ein Markt je Event, bis zur Auflösung halten)" + "\n".join(cand)
+             if cand else "\n\n🛒 Keine neuen Kaufkandidaten (Favorit 65–85 %) in diesem Lauf.")
+    stops = stop_lines(tracked, markets_now, now)
+    if stops:
+        head += f"\n\n🛑 <b>Stop prüfen</b> – frühere Kandidaten, Favorit jetzt unter {STOP_LEVEL} ¢ (falls gekauft: verkaufen)\n" + "\n".join(stops)
     lines = []
     for r in fresh[:30]:
         lines.append(f'• <a href="https://polymarket.com/event/{r["slug"]}">{escape(r["frage"][:90])}</a>\n'
