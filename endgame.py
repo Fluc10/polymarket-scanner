@@ -6,7 +6,7 @@ zwischen ENDGAME_P_LOW und ENDGAME_P_HIGH Prozent liegt (also noch keine Seite u
 und die noch nicht aufgeloest oder von UMA vorgeschlagen sind. Ausgeschlossen: Sportspiele,
 Esports-Spiele, Krypto-Preise, Wetter, Anzahl Tweets/Posts, Schiffsverkehr durch Kanaele/Meerengen.
 
-1. Exa + Exa Pro pruefen, ob das Ergebnis laut aktuellen Nachrichten schon (nahezu) feststeht,
+1. Exa + Exa Pro pruefen (einmal je Markt, beim ersten Fund), ob das Ergebnis laut aktuellen Nachrichten schon (nahezu) feststeht,
    obwohl der Preis es noch nicht zeigt. Signale mit echtem Einstieg (100 $, Fuellung <= 5 ¢)
    gehen per Telegram raus und laufen in der Trading Competition mit.
 2. Kalibrierung: Fuer ALLE gefundenen Maerkte wird taeglich der Preis gespeichert (auch wenn er
@@ -58,6 +58,7 @@ MIN_VOLUME = env("ENDGAME_MIN_VOLUME", 2000)
 P_LOW = env("ENDGAME_P_LOW", 15)
 P_HIGH = env("ENDGAME_P_HIGH", 85)
 EXA_MAX = int(env("ENDGAME_EXA_MAX", 0))           # Maerkte pro Lauf mit Exa-Pruefung (0 = aus)
+RECHECK = os.environ.get("ENDGAME_RECHECK", "0") == "1"  # 1 = bei starker Preisbewegung erneut pruefen
 REEVAL_PP = env("ENDGAME_REEVAL_PP", 10)            # neu pruefen, wenn Preis so stark bewegt
 REEVAL_HOURS = env("ENDGAME_REEVAL_HOURS", 12)
 MIN_EDGE = env("COMP_MIN_EDGE", 10)
@@ -327,6 +328,8 @@ def needs_check(m, state, now):
     s = state.get(str(m.get("id")))
     if not s:
         return True
+    if not RECHECK:  # Standard: nur die erste Pruefung je Markt, danach zaehlt das Endergebnis
+        return False
     try:
         last = datetime.fromisoformat(s["t"])
     except (KeyError, ValueError):
