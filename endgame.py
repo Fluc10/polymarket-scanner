@@ -532,7 +532,47 @@ def fav_info(m):
     return "NEIN", 100 - p, (None if bid is None else 100 - bid * 100)
 
 
-def candidate_lines(cands, new_ids, now):
+def exa_by_market(log):
+    """Letzte Exa-Pruefung je Markt (Endspurt prueft jeden Markt nur einmal)."""
+    out = {}
+    for x in log:
+        out[x["market_id"]] = x
+    return out
+
+
+def exa_line(x, side, price, detail=False):
+    """Exa-Bewertung als Zeile unter dem Markt: Wahrscheinlichkeit fuer die genannte Seite + Abstand zum Preis."""
+    if not x:
+        return ""
+    def fav(v):
+        v = et.num(v)
+        return None if v is None else (v if side == "JA" else 100 - v)
+    p1, p2 = fav(x.get("exa_prozent")), fav(x.get("exa_pro_prozent"))
+
+    def gap(v):
+        d = round(v - price)
+        return "" if price is None else f" ({'±0' if d == 0 else f'{d:+d}'} ¢)"
+    parts = []
+    if p1 is not None:
+        t = f"Exa {side} {p1:.0f} %" + gap(p1)
+        st = STATUS_TEXT.get(x.get("exa_status"), x.get("exa_status") or "")
+        if st and st != "offen":
+            t += f" · {st}"
+        parts.append(t)
+    elif x.get("exa_status"):
+        parts.append("Exa unklar")
+    if p2 is not None:
+        parts.append(f"Pro {p2:.0f} %" + gap(p2))
+    if not parts:
+        return ""
+    line = "   🔎 " + " · ".join(parts)
+    why = (x.get("exa_ereignis") or x.get("exa_begruendung") or "").strip()
+    if detail and why:
+        line += f"\n   <i>{escape(why[:200])}</i>"
+    return line
+
+
+def candidate_lines(cands, new_ids, now, exa=None):
     """Neue Maerkte dieses Laufs mit Favorit 65-85 %, je Event nur der hoechste Favorit."""
     best = {}
     for m in cands:
@@ -563,6 +603,9 @@ def candidate_lines(cands, new_ids, now):
                        f'   Kauf <b>{side} {fav:.0f} ¢</b>{ask_txt} · endet in {days_left(m, now):.1f} T ({end} UTC)'
                        f' · {money(num_field(m, "volumeNum", "volume") or 0)} Vol.{warn}\n'
                        f'   Stop: verkaufen, wenn {side} unter {STOP_LEVEL} ¢ fällt')
+            el = exa_line((exa or {}).get(str(m.get("id"))), side, ask if ask is not None else fav, detail=True)
+            if el:
+                out.append(el)
     return out
 
 
@@ -908,7 +951,8 @@ def main():
             + (f" · {len(new_results)} aufgelöst" if new_results else ""))
     if log_rows:
         head += f" · {len(log_rows)} mit Exa geprüft, {len(signals)} Signale ≥ {MIN_EDGE:.0f} ¢"
-    cand = candidate_lines(cands, {x["market_id"] for x in new}, now)
+    exa = exa_by_market(log)
+    cand = candidate_lines(cands, {x["market_id"] for x in new}, now, exa)
     head += ("\n\n🛒 <b>Kaufkandidaten</b> (neu, ein Markt je Event, bis zur Auflösung halten)" + "\n".join(cand)
              if cand else "\n\n🛒 Keine neuen Kaufkandidaten (Favorit 65–85 %) in diesem Lauf.")
     stops = stop_lines(tracked, markets_now, now)
@@ -919,6 +963,9 @@ def main():
         lines.append(f'• <a href="https://polymarket.com/event/{r["slug"]}">{escape(r["frage"][:90])}</a>\n'
                      f'   Ja {r["ja"]:.0f} % · endet in {r["tage"]:.1f} Tagen · {money(r["vol"])} Vol.'
                      + (f' · Spread {r["spread"]:.0f} ¢' if r["spread"] is not None else ""))
+        el = exa_line(exa.get(r["id"]), "JA", r["ja"])
+        if el:
+            lines.append(el)
     if len(fresh) > 30:
         lines.append(f"… und {len(fresh) - 30} weitere in der Datei")
     msg = head + ("\n\n<b>Neu im Fenster:</b>\n" + "\n".join(lines) if lines else "")
