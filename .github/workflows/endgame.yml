@@ -2,9 +2,11 @@ name: Endspurt-Scanner
 
 on:
   schedule:
-    # 2x täglich: 07:47 und 17:47 Wien im Winter (06:47 / 16:47 UTC)
-    - cron: "47 6 * * *"
-    - cron: "47 16 * * *"
+    # 4x täglich: 8, 12, 16 und 20 Uhr Wien. Start 7 Minuten vorher, weil GitHub zur vollen Stunde
+    # oft verspätet startet und der Lauf bis zu 15 min auf ArAIstotle (65–75 %) wartet.
+    # Winterzeit (UTC+1): 07:53 / 11:53 / 15:53 / 19:53 Wien. Ab Sommerzeit (29.03.2027) eine Stunde
+    # später -> dann auf "53 5,9,13,17 * * *" umstellen.
+    - cron: "53 6,10,14,18 * * *"
   workflow_dispatch:
 
 permissions:
