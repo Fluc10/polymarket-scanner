@@ -69,7 +69,7 @@ MONTHS = {m: f"m{i}" for i, ms in enumerate(
     [("jan", "january"), ("feb", "february"), ("mar", "march"), ("apr", "april"), ("may",),
      ("jun", "june"), ("jul", "july"), ("aug", "august"), ("sep", "sept", "september"),
      ("oct", "october"), ("nov", "november"), ("dec", "december")], 1) for m in ms}
-NUM_RE = re.compile(r"-?\d+(?:[.,]\d+)?")
+NUM_RE = re.compile(r"(?<![a-z0-9.])-?\d+(?:[.,]\d+)?")
 WORD_RE = re.compile(r"[a-z0-9]+(?:[.']?[a-z0-9]+)*")
 
 
@@ -103,6 +103,7 @@ def tokens(text):
     """Woerter (Monate vereinheitlicht, ohne Fuellwoerter) und Zahlen getrennt."""
     t = str(text or "").lower().replace("°", " ").replace("$", " ").replace("%", " ")
     t = re.sub(r"(\d),(\d{3})\b", r"\1\2", t)            # 100,000 -> 100000
+    t = re.sub(r"(\d)\s*[-–]\s*(\d)", r"\1 \2", t)          # Bereiche 46-47 -> 46 47
     t = re.sub(r"(\d+(?:\.\d+)?)k\b", lambda m: str(float(m.group(1)) * 1000), t)
     # Tag nach Monatsname ("Dec 31") als Wort "d31", damit Datumsangaben nicht als Schwelle zaehlen
     t = re.sub(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})(st|nd|rd|th)?\b",
