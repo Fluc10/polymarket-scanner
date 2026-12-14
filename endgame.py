@@ -572,7 +572,53 @@ def exa_line(x, side, price, detail=False):
     return line
 
 
-def candidate_lines(cands, new_ids, now, exa=None):
+KALSHI_ON = os.environ.get("ENDGAME_KALSHI", "1") != "0"
+KALSHI_TYPE = {"eng": "eng", "aehnlich": "ähnlich", "schwach": "schwach – Regeln prüfen"}
+
+
+def kalshi_matches(markets, now):
+    """Aehnlichster Kalshi-Markt je Polymarket-Markt (live abgefragt): {market_id: Zeile fuer Telegram}."""
+    if not KALSHI_ON or not markets:
+        return {}
+    import kalshi_match as xv                     # spaet importieren (kalshi_match importiert endgame)
+    try:
+        ks = [xv.k_record(ev, m) for ev, m in xv.fetch_kalshi(now)]
+    except Exception as ex:
+        print("Kalshi-Abruf fehlgeschlagen:", ex)
+        return {}
+    if not ks:
+        return {}
+    pm = [xv.pm_record(m, now) for m in markets]
+    pm_idx, k_idx = xv.Index(pm), xv.Index(ks)
+    out = {}
+    for i, (j, sc, same, _) in xv.best_matches(range(len(pm)), pm_idx, ks, k_idx).items():
+        r = pm[i]
+        if j is None or sc < xv.MIN_SCORE:
+            out[r["id"]] = "   🔁 Kalshi: kein ähnlicher Markt"
+            continue
+        k = ks[j]
+        diff = (abs((r["end_dt"] - k["end_dt"]).total_seconds()) / 86400
+                if r["end_dt"] and k["end_dt"] else None)
+        typ = KALSHI_TYPE.get(xv.kind(sc, same, diff), "schwach")
+        q = k["frage"] + (f" – {k['antwort']}" if k["antwort"] and k["antwort"].lower() not in k["frage"].lower() else "")
+        url = f"https://kalshi.com/markets/{k['series'].lower()}" if k["series"] else "https://kalshi.com"
+        quote = "kein Preis"
+        if k["mid"] is not None:
+            quote = f"Ja {k['mid']:.0f} %" + (f" = Nein {100 - k['mid']:.0f} %" if r["mid"] is not None and r["mid"] < 50 else "")
+            if k["bid"] and k["ask"]:
+                quote += f" (Bid {k['bid']:.0f} / Ask {k['ask']:.0f})"
+            if r["mid"] is not None:
+                d = r["mid"] - k["mid"]
+                quote += f" · PM−Kalshi {d:+.0f} pp"
+                if abs(r["mid"] - (100 - k["mid"])) + 15 < abs(d):
+                    quote += " · evtl. umgekehrt formuliert"
+        end = k["ende"].replace("T", " ")
+        out[r["id"]] = (f'   🔁 Kalshi ({typ}): <a href="{escape(url)}">{escape(q[:90])}</a>\n'
+                        f'      {quote} · endet {end} UTC')
+    return out
+
+
+def candidate_lines(cands, new_ids, now, exa=None, kalshi=None):
     """Neue Maerkte dieses Laufs mit Favorit 65-85 %, je Event nur der hoechste Favorit."""
     best = {}
     for m in cands:
@@ -606,6 +652,9 @@ def candidate_lines(cands, new_ids, now, exa=None):
             el = exa_line((exa or {}).get(str(m.get("id"))), side, ask if ask is not None else fav, detail=True)
             if el:
                 out.append(el)
+            kl = (kalshi or {}).get(str(m.get("id")))
+            if kl:
+                out.append(kl)
     return out
 
 
@@ -952,7 +1001,10 @@ def main():
     if log_rows:
         head += f" · {len(log_rows)} mit Exa geprüft, {len(signals)} Signale ≥ {MIN_EDGE:.0f} ¢"
     exa = exa_by_market(log)
-    cand = candidate_lines(cands, {x["market_id"] for x in new}, now, exa)
+    new_ids = {x["market_id"] for x in new}
+    core = [m for m in cands if str(m.get("id")) in new_ids
+            and CAND_GROUPS[0][1] <= fav_info(m)[1] < CAND_GROUPS[0][2]]   # Kern 65-75 %: Kalshi-Vergleich
+    cand = candidate_lines(cands, new_ids, now, exa, kalshi_matches(core, now))
     head += ("\n\n🛒 <b>Kaufkandidaten</b> (neu, ein Markt je Event, bis zur Auflösung halten)" + "\n".join(cand)
              if cand else "\n\n🛒 Keine neuen Kaufkandidaten (Favorit 65–85 %) in diesem Lauf.")
     stops = stop_lines(tracked, markets_now, now)
