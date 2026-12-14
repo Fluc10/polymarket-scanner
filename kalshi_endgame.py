@@ -51,7 +51,7 @@ def env(name, default):
 
 MIN_DAYS = env("KALSHI_MIN_DAYS", 2)
 MAX_DAYS = env("KALSHI_MAX_DAYS", 7)
-MIN_VOLUME = env("KALSHI_MIN_VOLUME", 2000)       # gehandelte Kontrakte gesamt
+MIN_VOLUME = env("KALSHI_MIN_VOLUME", 500)        # gehandelte Kontrakte gesamt
 P_LOW, P_HIGH = env("KALSHI_P_LOW", 15), env("KALSHI_P_HIGH", 85)
 BOOK_HOURS = {6, 16}                              # UTC-Stunden mit vollem Orderbuch aller Maerkte
 
