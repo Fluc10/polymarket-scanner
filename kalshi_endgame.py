@@ -69,7 +69,8 @@ TAKER_RATE = 0.07
 EXCLUDE_CATEGORIES = {"sports", "crypto", "climate and weather", "weather", "financials"}
 GAME_RE = re.compile(r"\bvs\.?\b|\bv\.\s|\bgame\b|\bmatch\b|\bmap \d|\bspread\b|\btotal (points|goals|runs)\b|"
                      r"\bover/under\b|\bwins? by\b|\bmoneyline\b|\bat [A-Z][a-z]+ [A-Z]", re.I)
-TOPIC_RE = re.compile(r"#\s*(tweets|posts)|\btweets?\b.*\b(between|how many)|\bposts? on (x|truth)", re.I)
+TOPIC_RE = re.compile(r"#\s*(tweets|posts)|\btweets?\b.*\b(between|how many)|\bposts? on (x|truth)|"
+                      r"truth social posts|\bmentions? on x\b", re.I)
 SPORT_HINT = re.compile(r"\b(nfl|nba|nhl|mlb|ncaa|wnba|mls|ufc|atp|wta|premier league|la liga|serie a|bundesliga|"
                         r"champions league|f1|formula 1|pga|nascar|esports|lol|cs2|valorant)\b", re.I)
 
