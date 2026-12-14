@@ -168,14 +168,20 @@ def pm_record(m, now):
         except (ValueError, IndexError, TypeError):
             mid = None
     end = m.get("endDate") or ev.get("endDate")
-    answer = m.get("groupItemTitle") or "Ja"
-    text = f"{ev.get('title') or ''} {m.get('question') or ''} {m.get('groupItemTitle') or ''}"
+    try:
+        first = str(json.loads(m.get("outcomes") or "[]")[0])
+    except (ValueError, IndexError, TypeError):
+        first = "Yes"
+    # Ja-Preis gehoert zum ersten Outcome; bei "A vs. B" ist das Team A, nicht "Yes"
+    answer = m.get("groupItemTitle") or (first if first.lower() != "yes" else "Ja")
+    text = f"{ev.get('title') or ''} {m.get('question') or ''} {answer if answer != 'Ja' else ''}"
     return {"id": str(m.get("id")), "slug": ev.get("slug") or m.get("slug") or "",
             "event": ev.get("title") or "", "frage": m.get("question") or "", "antwort": answer,
             "kategorie": pm_category(m), "ende": str(end or "")[:16],
             "end_dt": parse_end(end), "bid": bid, "ask": ask, "mid": mid,
             "vol": fnum(m.get("volumeNum") or m.get("volume")) or 0.0,
             "vol24": fnum(m.get("volume24hr")) or 0.0,
+            "ans": answer if answer != "Ja" else "",
             "regel": (str(m.get("resolutionSource") or "") + " | " + str(m.get("description") or ""))[:600],
             "text": text}
 
@@ -216,6 +222,7 @@ def k_record(ev, m):
             "kategorie": ev.get("category") or "", "ende": str(m.get("close_time") or "")[:16],
             "end_dt": parse_end(m.get("close_time")), "bid": bid, "ask": ask, "mid": mid,
             "vol": kx.num(m, "volume"), "vol24": kx.num(m, "volume_24h"),
+            "ans": "" if str(answer).lower() in ("yes", "ja") else answer,
             "regel": (str(m.get("rules_primary") or "") + " | " + str(m.get("rules_secondary") or ""))[:600],
             "text": text}
 
@@ -229,9 +236,11 @@ class Index:
         self.recs = recs
         self.toks = []
         df = Counter()
+        self.ans = []
         for r in recs:
             w, n = tokens(r["text"])
             self.toks.append((w, n))
+            self.ans.append(tokens(r.get("ans", ""))[0])
             df.update(w)
         self.n = max(len(recs), 1)
         self.df = df
@@ -277,6 +286,9 @@ def best_matches(src, src_idx, dst, dst_idx):
                 continue
             wb, nb = dst_idx.toks[j]
             s, same = score(wa, na, wb, nb, src_idx, dst_idx)
+            aa, ab = src_idx.ans[i], dst_idx.ans[j]
+            if s > 0 and aa and ab:              # beide Seiten nennen eine Antwort (Team, Kandidat, Bereich)
+                s *= 0.5 + 0.5 * len(aa & ab) / len(aa | ab)
             if s > 0:
                 scored.append((s, j, same))
         if not scored:
