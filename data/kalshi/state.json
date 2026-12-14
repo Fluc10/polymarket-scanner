@@ -23,6 +23,29 @@
 "seite": "ja",
 "start": "2026-12-14 11:43"
 },
+"KX30YMORTW-26DEC17-T7.16": {
+"antwort": "Above 7.16%",
+"event": "30-year mortgage rate this week",
+"event_ticker": "KX30YMORTW-26DEC17",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.16%?",
+"gekauft": {
+"2-5d:1": "2026-12-14 11:47",
+"2-5d:2": "2026-12-14 11:47",
+"2-5d:3": "2026-12-14 11:47",
+"2-5d:5": "2026-12-14 11:47",
+"24h:1": "2026-12-14 11:47",
+"24h:2": "2026-12-14 11:47",
+"24h:3": "2026-12-14 11:47",
+"24h:5": "2026-12-14 11:47"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-17T16:59",
+"seite": "nein",
+"start": "2026-12-14 11:47"
+},
 "KXACTBLUETOP-26DEC18-AOCA": {
 "antwort": "Alexandria Ocasio-Cortez",
 "event": "Who will be the top ActBlue fundraiser on Dec 18, 2026?",
@@ -61,6 +84,20 @@
 "seite": "nein",
 "start": "2026-12-14 11:43"
 },
+"KXALBUMEQUIV-ETE26DEC17-120K": {
+"antwort": "Above 120K",
+"event": "the eternal sunshine tour live: First Week Album Equivalent Units",
+"event_ticker": "KXALBUMEQUIV-ETE26DEC17",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the eternal sunshine tour live by Ariana Grande have above 120000 Album Equivalent Units during the December 11, 2026 - December 17, 2026 tracking week?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-20T15:00",
+"seite": "nein",
+"start": "2026-12-14 11:47"
+},
 "KXALBUMEQUIV-GTA626DEC17-35K": {
 "antwort": "Above 35K",
 "event": "Grand Theft Auto VI: Original Score: First Week Album Equivalent Units",
@@ -96,6 +133,85 @@
 "seite": "nein",
 "start": "2026-12-14 11:43"
 },
+"KXCBDPHILIPPINES-26DEC17-H25": {
+"antwort": "Hike 1-25bps",
+"event": "Philippines rate decision in December",
+"event_ticker": "KXCBDPHILIPPINES-26DEC17",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Bangko Sentral ng Pilipinas hike 1-25bps at the December Meeting of the Monetary Board on the Monetary Policy Stance?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-17T07:29",
+"seite": "ja",
+"start": "2026-12-14 11:47"
+},
+"KXEIACRUDEW-26DEC16-T428": {
+"antwort": "Above 428 million barrels",
+"event": "US crude oil inventories for the week ending December 11, 2026",
+"event_ticker": "KXEIACRUDEW-26DEC16",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will U.S. commercial crude oil inventories for the week ending Dec 11, 2026 be above 428 million barrels?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-16T15:29",
+"seite": "nein",
+"start": "2026-12-14 11:47"
+},
+"KXERCOTNORTHW-11DEC26-T20": {
+"antwort": "Above $20/MWh",
+"event": "ERCOT North Hub average real-time power price (Week 51)",
+"event_ticker": "KXERCOTNORTHW-11DEC26",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "ERCOT North Hub average power price above $20/MWh, Week 51?",
+"gekauft": {
+"2-5d:1": "2026-12-14 11:47",
+"2-5d:2": "2026-12-14 11:47",
+"2-5d:3": "2026-12-14 11:47",
+"2-5d:5": "2026-12-14 11:47",
+"24h:1": "2026-12-14 11:47",
+"24h:2": "2026-12-14 11:47",
+"24h:3": "2026-12-14 11:47",
+"24h:5": "2026-12-14 11:47"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-18T21:59",
+"seite": "ja",
+"start": "2026-12-14 11:47"
+},
+"KXERCOTWESTW-11DEC26-T25": {
+"antwort": "Above $25/MWh",
+"event": "ERCOT West Hub average real-time power price (Week 51)",
+"event_ticker": "KXERCOTWESTW-11DEC26",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "ERCOT West Hub average power price above $25/MWh, Week 51?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-18T21:59",
+"seite": "nein",
+"start": "2026-12-14 11:47"
+},
+"KXGOLDEVENT-17DEC260930-T365000": {
+"antwort": "Above $3650",
+"event": "Gold at 9:30am ET · ECB decision",
+"event_ticker": "KXGOLDEVENT-17DEC260930",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will gold be above $3650 on Dec 17 at 9:30am ET?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-17T14:30",
+"seite": "ja",
+"start": "2026-12-14 11:47"
+},
 "KXJPNCPIYOY-26DEC17-T2.3": {
 "antwort": "Above 2.3%",
 "event": "Japan inflation rate YoY for November",
@@ -109,6 +225,34 @@
 "schliesst": "2026-12-17T23:29",
 "seite": "ja",
 "start": "2026-12-14 11:43"
+},
+"KXPJMWESTW-11DEC26-T40": {
+"antwort": "Above $40/MWh",
+"event": "PJM Western Hub average real-time power price (Week 51)",
+"event_ticker": "KXPJMWESTW-11DEC26",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "PJM Western Hub average power price above $40/MWh, Week 51?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-18T21:59",
+"seite": "ja",
+"start": "2026-12-14 11:47"
+},
+"KXTRUMPNOMNUM-26DEC13-T1": {
+"antwort": "At least 1",
+"event": "How many nominations will Trump send to the Senate this week? (12/13-12/19)",
+"event_ticker": "KXTRUMPNOMNUM-26DEC13",
+"fav0": 70.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be at least 1 presidential nomination sent to the Senate in the week of Dec 13, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-20T15:00",
+"seite": "nein",
+"start": "2026-12-14 11:47"
 }
 }
 }
