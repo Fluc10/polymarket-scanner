@@ -7,6 +7,11 @@ REST-API https://api.facticity.ai (Header X-API-KEY):
   POST /araistotle-insight/  {polymarket_market_id}  Analyse holen / anstossen
 
 Kosten (Facticity-Credits): vorhandene Analyse 2 Credits, neue Analyse 10 Credits.
+
+Eingesetzt (ab 14.12.2026) nur noch fuer:
+  - eSports-Props (esports_props.py): neue Events, starke Bewegungen, Preisalarme (nur Polymarket)
+  - Endspurt (endgame.py): neue Kaufkandidaten mit Favorit 65-75 %
+Im Neue-Maerkte-Alarm ist ArAIstotle aus (NEW_ARAISTOTLE=1 schaltet es wieder ein).
 Neue Analysen laufen asynchron - wir fragen nach ARAISTOTLE_WAIT Sekunden erneut nach.
 
 Secret:   FACTICITY_API_KEY
@@ -147,8 +152,9 @@ def to_answer(d, name):
     }
 
 
-def analyze(items):
+def analyze(items, wait=None):
     """items: Liste (key, polymarket_market_id, antwort-name).
+    wait: max. Wartezeit auf neue Analysen in Sekunden (Standard ARAISTOTLE_WAIT).
     Rueckgabe: ({key: antwort-dict}, info-dict mit credits_left / fehler / neu / pending_keys)."""
     info = {"credits_left": None, "fehler": "", "neu": 0, "vorhanden": 0, "offen": 0,
             "pending_keys": []}
@@ -192,7 +198,7 @@ def analyze(items):
             info["fehler"] = err
         time.sleep(0.3)
     # Auf laufende Analysen warten (Status kostenlos, Abholen 2 Credits)
-    deadline = time.time() + WAIT
+    deadline = time.time() + (WAIT if wait is None else wait)
     while waiting and time.time() < deadline:
         time.sleep(min(30, max(5, deadline - time.time())))
         still = []

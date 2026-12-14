@@ -32,15 +32,14 @@ jobs:
           key: new-markets-state-${{ github.run_id }}
           restore-keys: new-markets-state-
 
-      - name: Neue Märkte prüfen + Exa- und ArAIstotle-Analyse + Google Sheet
+      - name: Neue Märkte prüfen + Exa-Analyse + Google Sheet (ArAIstotle nur noch bei eSports-Props und Endspurt)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
-          FACTICITY_API_KEY: ${{ secrets.FACTICITY_API_KEY }}
-          ARAISTOTLE_MAX_PER_RUN: ${{ vars.ARAISTOTLE_MAX_PER_RUN }}
-          ARAISTOTLE_WAIT: ${{ vars.ARAISTOTLE_WAIT }}
-          ARAISTOTLE_LOW_CREDITS: ${{ vars.ARAISTOTLE_LOW_CREDITS }}
+          # ArAIstotle hier aus (Credits sparen). Variable NEW_ARAISTOTLE=1 schaltet es wieder ein.
+          NEW_ARAISTOTLE: ${{ vars.NEW_ARAISTOTLE || '0' }}
+          FACTICITY_API_KEY: ${{ vars.NEW_ARAISTOTLE == '1' && secrets.FACTICITY_API_KEY || '' }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           GOOGLE_SHEET_ID: ${{ vars.GOOGLE_SHEET_ID }}
           EXA_MAX_PER_RUN: ${{ vars.EXA_MAX_PER_RUN }}

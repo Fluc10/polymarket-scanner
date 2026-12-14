@@ -783,10 +783,15 @@ def ara_fields(e, mkt):
     }
 
 
+# ArAIstotle laeuft seit 14.12.2026 nur noch bei eSports-Props und Endspurt 65-75 % (Credits sparen).
+# NEW_ARAISTOTLE=1 schaltet es im Neue-Maerkte-Alarm wieder ein.
+ARA_IN_NEW = os.environ.get("NEW_ARAISTOTLE", "0").strip() == "1"
+
+
 def run_araistotle(events, state):
     """ArAIstotle fuer jede neue Antwort (dieselbe wie Exa). Neue Analysen, die bis
     zum Ende der Wartezeit nicht fertig sind, werden im naechsten Lauf nachgetragen."""
-    if not araistotle.enabled():
+    if not ARA_IN_NEW or not araistotle.enabled():
         return {}
     items = []
     for e in sorted(events, key=lambda x: -float(x.get("volume") or 0)):
@@ -823,7 +828,9 @@ def set_ara_signal(a, mkt):
 def fill_pending_araistotle(state):
     """Im letzten Lauf angestossene ArAIstotle-Analysen abholen und im Protokoll nachtragen."""
     pend = state.get("ara_pending") or {}
-    if not pend or not araistotle.enabled():
+    if not pend or not ARA_IN_NEW or not araistotle.enabled():
+        if pend and not ARA_IN_NEW:
+            state["ara_pending"] = {}
         return {}
     limit = datetime.now(timezone.utc) - timedelta(days=2)
     pend = {k: v for k, v in pend.items() if (parse_time(v.get("seit")) or limit) > limit}

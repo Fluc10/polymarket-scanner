@@ -9,6 +9,10 @@ Esports-Spiele, Krypto-Preise, Wetter, Anzahl Tweets/Posts, Schiffsverkehr durch
 1. Exa + Exa Pro pruefen (einmal je Markt, beim ersten Fund), ob das Ergebnis laut aktuellen Nachrichten schon (nahezu) feststeht,
    obwohl der Preis es noch nicht zeigt. Signale mit echtem Einstieg (100 $, Fuellung <= 5 ¢)
    gehen per Telegram raus und laufen in der Trading Competition mit.
+1b. ArAIstotle (Facticity) nur fuer neue Kaufkandidaten mit Favorit 65-75 % (ein Markt je Event,
+   wie in der Telegram-Liste). Laeuft parallel zu Exa; die Meldung wartet bis ENDGAME_ARA_WAIT Sekunden
+   (Standard 900) auf das Ergebnis. Nicht fertige Analysen kommen im naechsten Lauf als Nachtrag.
+   ENDGAME_ARAISTOTLE=0 schaltet es aus. Protokoll: data/endgame_araistotle.csv
 2. Kalibrierung: Fuer ALLE gefundenen Maerkte wird taeglich der Preis gespeichert (auch wenn er
    spaeter aus dem Band laeuft) und nach Ablauf das Ergebnis. Daraus entsteht die Statistik,
    wie oft z. B. ein 85-%-Favorit 2-3 Tage vor Ende wirklich gewinnt.
@@ -39,6 +43,7 @@ from html import escape
 
 import requests
 
+import araistotle
 import exa_tracker as et
 import gsheet
 import orderbook
@@ -49,6 +54,11 @@ PRICES_FILE = os.path.join("data", "endgame_prices.csv")
 RESULTS_FILE = os.path.join("data", "endgame_results.csv")
 LOG_FILE = os.path.join("data", "endgame_log.csv")
 STATE_FILE = os.path.join("data", "endgame_state.json")
+ARA_FILE = os.path.join("data", "endgame_araistotle.csv")
+ARA_STATE_FILE = os.path.join("data", "endgame_ara_state.json")
+ARA_FIELDS = ["erfasst_am", "market_id", "event", "frage", "antwort", "enddatum", "tage_bis_ende",
+              "markt_prozent", "favorit_seite", "favorit_prozent", "ara_prozent", "signal", "begruendung",
+              "rri", "credits", "nachtrag"]
 
 EXA_API_KEY = os.environ.get("EXA_API_KEY", "")
 env = et.env_float
@@ -65,6 +75,8 @@ MIN_EDGE = env("COMP_MIN_EDGE", 10)
 MODELS = [x.strip().lower() for x in (os.environ.get("EXA_MODELS") or "exa,exa-pro").split(",") if x.strip()]
 MODEL_MAIN = MODELS[0] if MODELS else "exa"
 MODEL_PRO = MODELS[1] if len(MODELS) > 1 else ""
+ARA_ON = os.environ.get("ENDGAME_ARAISTOTLE", "1").strip() != "0"
+ARA_WAIT = int(env("ENDGAME_ARA_WAIT", 900))
 
 EXCLUDE_TAGS = {"games", "crypto-prices", "up-or-down", "weather", "hide-from-new", "tweet-markets"}
 GAME_RE = re.compile(r"\bvs\.?\b|\bv\.\s|game \d|map \d|o/u|over/under|spread|handicap|moneyline|"
@@ -618,7 +630,7 @@ def kalshi_matches(markets, now):
     return out
 
 
-def candidate_lines(cands, new_ids, now, exa=None, kalshi=None):
+def candidate_lines(cands, new_ids, now, exa=None, kalshi=None, ara=None, ara_open=None):
     """Neue Maerkte dieses Laufs mit Favorit 65-85 %, je Event nur der hoechste Favorit."""
     best = {}
     for m in cands:
@@ -652,6 +664,12 @@ def candidate_lines(cands, new_ids, now, exa=None, kalshi=None):
             el = exa_line((exa or {}).get(str(m.get("id"))), side, ask if ask is not None else fav, detail=True)
             if el:
                 out.append(el)
+            if lo == CAND_GROUPS[0][1]:            # ArAIstotle nur fuer die Kern-Gruppe 65-75 %
+                a = (ara or {}).get(str(m.get("id")))
+                if a:
+                    out.append(ara_text(a, side, ask if ask is not None else fav))
+                elif str(m.get("id")) in (ara_open or set()):
+                    out.append("   ⏳ ArAIstotle rechnet noch – kommt im nächsten Lauf als Nachtrag")
             kl = (kalshi or {}).get(str(m.get("id")))
             if kl:
                 out.append(kl)
@@ -849,6 +867,118 @@ def record_books(markets_now, open_ids, resolved_ids, now, stamp):
 
 # ---------------------------------------------------------------- Ablauf
 
+# ---------------------------------------------------------------- ArAIstotle (nur Kern 65-75 %)
+
+def core_candidates(cands, new_ids):
+    """Neue Kaufkandidaten der Kern-Gruppe 65-75 % - genau die Maerkte, die candidate_lines dort zeigt."""
+    best = {}
+    for m in cands:
+        if str(m.get("id")) not in new_ids:
+            continue
+        side, fav, ask = fav_info(m)
+        if not (CAND_GROUPS[0][1] <= fav < CAND_GROUPS[-1][2]):
+            continue
+        ev = (m.get("events") or [{}])[0].get("slug") or str(m.get("id"))
+        if ev not in best or fav > best[ev][1]:
+            best[ev] = (m, fav)
+    return [m for m, fav in best.values() if CAND_GROUPS[0][1] <= fav < CAND_GROUPS[0][2]]
+
+
+def ara_row(m, a, now, nachtrag=False):
+    side, fav, _ = fav_info(m)
+    p = a.get("einschaetzung_prozent")
+    ev = (m.get("events") or [{}])[0]
+    return {"erfasst_am": now.strftime("%Y-%m-%d %H:%M"), "market_id": str(m.get("id")),
+            "event": ev.get("title", ""), "frage": m.get("question", ""),
+            "antwort": m.get("groupItemTitle") or "Ja", "enddatum": (m.get("endDate") or "")[:16],
+            "tage_bis_ende": round(days_left(m, now) or 0, 2), "markt_prozent": round(yes_price(m) * 100, 1),
+            "favorit_seite": side, "favorit_prozent": round(fav, 1), "ara_prozent": p,
+            "signal": a.get("signal", ""), "begruendung": a.get("begruendung", ""),
+            "rri": "" if a.get("rri") is None else a.get("rri"),
+            "credits": "" if a.get("credits") is None else a.get("credits"), "nachtrag": "ja" if nachtrag else ""}
+
+
+def ara_set_signal(a, m):
+    mkt = yes_price(m) * 100
+    if a.get("marktpreis_prozent") is None:
+        a["marktpreis_prozent"] = round(mkt, 1)
+    if a.get("signal") in ("offen", "unklar", None, ""):
+        d = a["einschaetzung_prozent"] - mkt
+        a["signal"] = "fair" if abs(d) < 2 else ("unterbewertet" if d > 0 else "ueberbewertet")
+
+
+def ara_run(markets, now, wait):
+    """ArAIstotle fuer die Maerkte. Rueckgabe: ({market_id: antwort}, {offene ids}, info)."""
+    if not markets or not ARA_ON or not araistotle.enabled():
+        return {}, set(), {}
+    items = [(str(m.get("id")), str(m.get("id")), m.get("groupItemTitle") or "Ja") for m in markets]
+    res, info = araistotle.analyze(items, wait=wait)
+    by = {str(m.get("id")): m for m in markets}
+    for k, a in res.items():
+        ara_set_signal(a, by[k])
+    return res, set(info.get("pending_keys") or []), info
+
+
+def ara_load_pending():
+    try:
+        with open(ARA_STATE_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def ara_save_pending(pend):
+    os.makedirs(os.path.dirname(ARA_STATE_FILE), exist_ok=True)
+    with open(ARA_STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump(pend, f)
+
+
+def ara_fill_pending(now):
+    """Im letzten Lauf nicht fertig gewordene Analysen abholen. Rueckgabe: Telegram-Zeilen."""
+    pend = ara_load_pending()
+    if not pend or not ARA_ON or not araistotle.enabled():
+        return []
+    limit = now - timedelta(days=2)
+    pend = {k: v for k, v in pend.items() if (parse_iso(v.get("seit")) or limit) > limit}
+    ms = et.fetch_markets(list(pend)) if pend else {}
+    ms = {k: m for k, m in ms.items() if not m.get("closed")}
+    res, still, _ = ara_run(list(ms.values()), now, wait=120)
+    rows, lines = [], []
+    for k, a in res.items():
+        m = ms[k]
+        rows.append(ara_row(m, a, now, nachtrag=True))
+        side, fav, ask = fav_info(m)
+        ev = (m.get("events") or [{}])[0]
+        url = f"https://polymarket.com/event/{ev.get('slug') or m.get('slug') or ''}"
+        lines.append(f'• <a href="{escape(url)}">{escape((m.get("question") or ev.get("title", ""))[:90])}</a> · '
+                     f"{side} jetzt {fav:.0f} ¢\n" + ara_text(a, side, ask if ask is not None else fav))
+    if rows:
+        orderbook.csv_append(ARA_FILE, ARA_FIELDS, rows)
+    ara_save_pending({k: v for k, v in pend.items() if k in still or (k not in res and k in ms)})
+    return lines
+
+
+def parse_iso(v):
+    try:
+        return datetime.fromisoformat(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def ara_text(a, side, price):
+    """ArAIstotle als Zeile fuer die genannte Seite + Abstand zum Preis."""
+    p = a.get("einschaetzung_prozent")
+    if p is None:
+        return ""
+    p = p if side == "JA" else 100 - p
+    gap = "" if price is None else f" ({round(p - price):+d} ¢)".replace("(+0 ¢)", "(±0 ¢)")
+    line = f"   🧠 ArAIstotle {side} {p:.0f} %{gap}"
+    why = str(a.get("begruendung") or "").strip()
+    if why:
+        line += f"\n   <i>{escape(why[:200])}</i>"
+    return line
+
+
 def main():
     if os.environ.get("GITHUB_ACTIONS") and (not et.TOKEN or not et.CHAT_ID):
         raise SystemExit("TELEGRAM_BOT_TOKEN oder TELEGRAM_CHAT_ID fehlt – Secrets prüfen.")
@@ -875,6 +1005,12 @@ def main():
     if new:
         orderbook.csv_append(MARKETS_FILE, MARKET_FIELDS, new)
     tracked = et.read_csv(MARKETS_FILE)
+
+    # 1b) ArAIstotle fuer neue Kern-Kandidaten 65-75 % - laeuft parallel zum Rest des Laufs
+    new_ids = {x["market_id"] for x in new}
+    ara_pool = ThreadPoolExecutor(max_workers=2)
+    ara_fut = ara_pool.submit(ara_run, core_candidates(cands, new_ids), now, ARA_WAIT)
+    ara_fill_fut = ara_pool.submit(ara_fill_pending, now)
 
     # 2) Exa-Pruefung (neu oder stark bewegt), naechster Ablauf zuerst
     state = load_state()
@@ -988,6 +1124,22 @@ def main():
         except Exception as ex:
             print("Google-Sheet-Fehler:", ex)
 
+    # 5b) ArAIstotle-Ergebnisse abwarten (max. ENDGAME_ARA_WAIT) und protokollieren
+    ara_res, ara_open, ara_info, ara_late = {}, set(), {}, []
+    try:
+        ara_late = ara_fill_fut.result()
+        ara_res, ara_open, ara_info = ara_fut.result()
+    except Exception as ex:
+        print("ArAIstotle-Fehler:", ex)
+    ara_pool.shutdown(wait=False)
+    if ara_res:
+        by_id = {str(m.get("id")): m for m in cands}
+        orderbook.csv_append(ARA_FILE, ARA_FIELDS, [ara_row(by_id[k], a, now) for k, a in ara_res.items()])
+    if ara_open:
+        pend = ara_load_pending()
+        pend.update({k: {"seit": now.isoformat()} for k in ara_open})
+        ara_save_pending(pend)
+
     # 6) Telegram: Zusammenfassung, neue Maerkte, HTML-Datei mit allen
     local = now.astimezone(et.TZ)
     signals = [r for r in log_rows
@@ -1001,12 +1153,18 @@ def main():
     if log_rows:
         head += f" · {len(log_rows)} mit Exa geprüft, {len(signals)} Signale ≥ {MIN_EDGE:.0f} ¢"
     exa = exa_by_market(log)
-    new_ids = {x["market_id"] for x in new}
     core = [m for m in cands if str(m.get("id")) in new_ids
             and CAND_GROUPS[0][1] <= fav_info(m)[1] < CAND_GROUPS[0][2]]   # Kern 65-75 %: Kalshi-Vergleich
-    cand = candidate_lines(cands, new_ids, now, exa, kalshi_matches(core, now))
+    cand = candidate_lines(cands, new_ids, now, exa, kalshi_matches(core, now), ara_res, ara_open)
     head += ("\n\n🛒 <b>Kaufkandidaten</b> (neu, ein Markt je Event, bis zur Auflösung halten)" + "\n".join(cand)
              if cand else "\n\n🛒 Keine neuen Kaufkandidaten (Favorit 65–85 %) in diesem Lauf.")
+    c = ara_info.get("credits_left")
+    if ara_info.get("fehler") and "credit" in ara_info["fehler"].lower():
+        head += "\n🚨 <b>Facticity-Credits leer</b> – ArAIstotle analysiert nicht mehr. Aufladen auf app.facticity.ai"
+    elif c is not None and c < araistotle.LOW_CREDITS:
+        head += f"\n⚠️ Facticity-Credits fast leer: noch {c:.0f} (neue Analyse = 10)"
+    if ara_late:
+        head += "\n\n🧠 <b>ArAIstotle-Nachtrag</b> (Kandidaten aus dem letzten Lauf)\n" + "\n".join(ara_late)
     stops = stop_lines(tracked, markets_now, now)
     if stops:
         head += f"\n\n🛑 <b>Stop prüfen</b> – frühere Kandidaten, Favorit jetzt unter {STOP_LEVEL} ¢ (falls gekauft: verkaufen)\n" + "\n".join(stops)

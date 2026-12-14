@@ -18,6 +18,12 @@ Zwei Modi (Umgebungsvariable PROPS_MODE, Workflow esports_props.yml):
   alarme  (in den Stunden dazwischen und jeweils zur halben Stunde -> alle 30 Minuten)
     Nur die Preisalarme pruefen (billig, wenige API-Aufrufe).
 
+ArAIstotle (Facticity): prueft dieselbe Antwort wie Exa bei neuen Events, starken Bewegungen und
+ausgeloesten Preisalarmen (nur Polymarket - Facticity kennt keine Kalshi-Maerkte). Neue Analysen
+brauchen einige Minuten; der Lauf wartet bis PROPS_ARA_WAIT Sekunden (Standard 900) und schickt die
+Meldung erst danach. Was dann noch nicht fertig ist, kommt im naechsten vollen Lauf als Nachtrag.
+PROPS_ARAISTOTLE=0 schaltet es aus. Kosten: neue Analyse 10 Credits, vorhandene 2.
+
 Preisalarme: config/esports_alarme.json (wird im Chat gepflegt). Pro Alarm:
   id          eindeutiger Name, z. B. "t1-worlds-ja-30"
   plattform   "polymarket" oder "kalshi"
@@ -37,9 +43,9 @@ frische Analyse von Exa und Exa Pro zu genau dieser Antwort. Es werden KEINE Ord
 Dateien (data/esports_props/, werden vom Workflow committed):
   markets.csv    alle getrackten Maerkte (Stammdaten, erster Preis)
   prices_*.csv   Preis-Snapshots alle 2 h
-  exa.csv        alle Exa-Analysen (Anlass: neu / bewegung / alarm)
+  exa.csv        alle Exa- und ArAIstotle-Analysen (Anlass: neu / bewegung / alarm; modell "araistotle")
   alarme.csv     Protokoll ausgeloester Alarme
-  state.json     bekannte Events, offene Exa-Analysen, Alarm- und Bewegungsstatus
+  state.json     bekannte Events, offene Exa- und ArAIstotle-Analysen, Alarm- und Bewegungsstatus
 """
 import csv
 import json
@@ -51,6 +57,7 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 from zoneinfo import ZoneInfo
 
+import araistotle
 import gsheet
 import kalshi_endgame as kalshi
 import new_markets as nm
@@ -73,6 +80,8 @@ MOVE_2H = env("PROPS_MOVE_2H", 6)                # Prozentpunkte in ca. 2 h fuer
 MOVE_24H = env("PROPS_MOVE_24H", 10)             # Prozentpunkte in ca. 24 h
 MOVE_MAX_SPREAD = env("PROPS_MOVE_MAX_SPREAD", 10)  # nur Maerkte mit Spread <= X Cent (sonst Rauschen)
 USE_KALSHI = os.environ.get("PROPS_KALSHI", "1").strip() != "0"
+ARA_ON = os.environ.get("PROPS_ARAISTOTLE", "1").strip() != "0"
+ARA_WAIT = int(env("PROPS_ARA_WAIT", 900))      # Sekunden Warten auf neue ArAIstotle-Analysen
 
 # Polymarket: Spielwetten (wie im Neue-Maerkte-Alarm) + Map/Game/Spread/Total/First-X
 PM_GAME_RE = re.compile(r"\bvs\.?\b|\bv\.\s|game \d+|map \d+|\bspread\b|o/u|over/under|total (maps|games|kills)"
@@ -91,7 +100,7 @@ EXA_FIELDS = ["zeit", "anlass", "plattform", "event_id", "event", "markt_id", "a
               "markt_prozent", "exa_prozent", "delta_pp", "signal", "nachrichtenlage", "begruendung",
               "quellen", "kosten"]
 ALERT_FIELDS = ["zeit", "alarm_id", "plattform", "markt", "event", "antwort", "seite", "bedingung", "preis",
-                "bid", "ask", "mid", "usd_bis_preis", "exa_prozent", "exa_pro_prozent", "notiz"]
+                "bid", "ask", "mid", "usd_bis_preis", "exa_prozent", "exa_pro_prozent", "ara_prozent", "notiz"]
 COND_TEXT = {"kaufen_bis": "Ask ≤", "verkaufen_ab": "Bid ≥", "unter": "Mid ≤", "ueber": "Mid ≥"}
 
 
@@ -362,6 +371,95 @@ def exa_lines(main, pro):
     return out
 
 
+# ---------------------------------------------------------------- ArAIstotle (Facticity)
+
+def ara_enabled():
+    return ARA_ON and araistotle.enabled()
+
+
+def ara_check(pairs, state, now, wait=None):
+    """ArAIstotle fuer [(key, anlass, rec, markt)] - nur Polymarket.
+    Rueckgabe: ({key: antwort}, {key: True wenn noch offen}, info). Ergebnisse landen in exa.csv,
+    nicht fertige Analysen in state["ara_offen"] (Nachtrag im naechsten vollen Lauf)."""
+    pairs = [x for x in pairs if x[3] and x[2]["plattform"] == "polymarket"]
+    if not pairs or not ara_enabled():
+        return {}, {}, {}
+    by = {k: (anl, rec, m) for k, anl, rec, m in pairs}
+    items = [(k, m["markt_id"], m["antwort"] if len(rec["markets"]) > 1 else "Ja") for k, anl, rec, m in pairs]
+    res, info = araistotle.analyze(items, wait=ARA_WAIT if wait is None else wait)
+    rows = []
+    for k, a in res.items():
+        anl, rec, m = by[k]
+        if m["mid"] is not None:
+            nm.set_ara_signal(a, m["mid"])
+        rows += exa_rows(anl, rec, m, a, None, now)
+    orderbook.csv_append(EXA_FILE, EXA_FIELDS, rows)
+    pend = state.setdefault("ara_offen", {})
+    open_keys = {}
+    for k in info.get("pending_keys") or []:
+        anl, rec, m = by[k]
+        pend[m["markt_id"]] = {"anlass": anl, "event": rec["key"], "seit": stamp(now)}
+        open_keys[k] = True
+    return res, open_keys, info
+
+
+def ara_line(a, pending=False):
+    if a:
+        return nm.exa_short(a, "ArAIstotle", reason_len=150)
+    if pending:
+        return "⏳ ArAIstotle rechnet noch – kommt im nächsten Lauf als Nachtrag"
+    return ""
+
+
+def ara_credit_note(info):
+    """Hinweis bei leeren/knappen Facticity-Credits (sonst leer)."""
+    if not info:
+        return ""
+    c = info.get("credits_left")
+    if info.get("fehler") and "credit" in info["fehler"].lower():
+        return "\n🚨 <b>Facticity-Credits leer</b> – ArAIstotle analysiert nicht mehr. Aufladen auf app.facticity.ai"
+    if c is not None and c < araistotle.LOW_CREDITS:
+        return f"\n⚠️ Facticity-Credits fast leer: noch {c:.0f} (neue Analyse = 10)"
+    return ""
+
+
+def ara_fill_pending(records, state, now):
+    """Im letzten Lauf nicht fertig gewordene ArAIstotle-Analysen abholen -> exa.csv + Telegram-Nachtrag."""
+    pend = state.get("ara_offen") or {}
+    if not pend or not ara_enabled():
+        return
+    limit = now - timedelta(days=2)
+    by_mid = {m["markt_id"]: (rec, m) for rec in records if rec["plattform"] == "polymarket"
+              for m in rec["markets"]}
+    pairs = []
+    for mid, v in list(pend.items()):
+        try:
+            too_old = kalshi.parse_utc(v.get("seit")) < limit
+        except (TypeError, ValueError):
+            too_old = True
+        if too_old or mid not in by_mid:
+            pend.pop(mid, None)
+            continue
+        rec, m = by_mid[mid]
+        pairs.append((mid, v.get("anlass") or "neu", rec, m))
+    for mid, *_ in pairs:
+        pend.pop(mid, None)          # ara_check traegt noch offene wieder ein
+    res, _, info = ara_check(pairs, state, now, wait=120)
+    if not res:
+        return
+    blocks = []
+    for mid, anl, rec, m in pairs:
+        a = res.get(mid)
+        if not a:
+            continue
+        title = rec["event"] if len(rec["markets"]) == 1 else f"{rec['event']} – {m['antwort']}"
+        blocks.append(f'🧠 <a href="{escape(rec["url"])}">{escape(title[:90])}</a> · Anlass: {anl}\n'
+                      f"   Mid {m['mid'] if m['mid'] is not None else '–'}% · Bid {m['bid'] or '–'}¢ / Ask {m['ask'] or '–'}¢\n"
+                      f"   {ara_line(a)}")
+    if blocks:
+        nm.send_blocks(f"🧠 <b>eSports-Props: ArAIstotle-Nachtrag</b> ({local(now)})" + ara_credit_note(info), blocks)
+
+
 # ---------------------------------------------------------------- Preisverlauf
 
 def price_file(t):
@@ -532,18 +630,23 @@ def check_alerts(state, now):
             continue
         s["ausgeloest"] = stamp(now)
         overview.append((a, s, val, "ausgelöst"))
-        fired_rows.append(fire_alert(a, st, now))
+        fired_rows.append(fire_alert(a, st, now, state))
     if fired_rows:
         orderbook.csv_append(ALERT_LOG, ALERT_FIELDS, fired_rows)
     return overview, bool(fired_rows)
 
 
-def fire_alert(a, st, now):
+def fire_alert(a, st, now, state):
     rec, m = st["rec"], st["markt"]
     side = "Ja" if str(a.get("seite", "ja")).lower() == "ja" else "Nein"
     usd = usd_at_price(a, st)
-    _, main, pro = exa_pair(rec, m)
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        exa_f = pool.submit(exa_pair, rec, m)
+        ara_f = pool.submit(ara_check, [("alarm", "alarm", rec, m)], state, now)
+        _, main, pro = exa_f.result()
+        ara_res, ara_open, ara_info = ara_f.result()
     orderbook.csv_append(EXA_FILE, EXA_FIELDS, exa_rows("alarm", rec, m, main, pro, now))
+    ara = ara_res.get("alarm")
     fmt = lambda v: "–" if v is None else f"{v:.1f}¢"
     title = rec["event"] + ("" if len(rec["markets"]) == 1 and m["antwort"] in ("Ja", rec["event"])
                             else f" – {m['antwort']}")
@@ -557,13 +660,17 @@ def fire_alert(a, st, now):
     if a.get("notiz"):
         lines.append(f"   📝 {escape(str(a['notiz']))}")
     lines += ["   " + x for x in exa_lines(main, pro)]
+    al = ara_line(ara, "alarm" in ara_open)
+    if al:
+        lines.append("   " + al)
     lines.append("   ℹ️ Keine Order abgeschickt – manuell entscheiden.")
-    nm.send("\n".join(lines))
+    nm.send("\n".join(lines) + ara_credit_note(ara_info))
     return {"zeit": stamp(now), "alarm_id": a["id"], "plattform": rec["plattform"], "markt": a.get("markt"),
             "event": rec["event"], "antwort": m["antwort"], "seite": side.lower(), "bedingung": a.get("bedingung"),
             "preis": a.get("preis"), "bid": st["bid"], "ask": st["ask"], "mid": st["mid"], "usd_bis_preis": usd,
             "exa_prozent": (main or {}).get("einschaetzung_prozent", ""),
-            "exa_pro_prozent": (pro or {}).get("einschaetzung_prozent", ""), "notiz": a.get("notiz") or ""}
+            "exa_pro_prozent": (pro or {}).get("einschaetzung_prozent", ""),
+            "ara_prozent": (ara or {}).get("einschaetzung_prozent", ""), "notiz": a.get("notiz") or ""}
 
 
 # ---------------------------------------------------------------- Telegram-Texte
@@ -580,7 +687,7 @@ def vol_text(rec):
     return nm.money(v) + " Vol" if rec["plattform"] == "polymarket" else f"{v:,.0f} Kontrakte"
 
 
-def new_block(rec, main, pro, m):
+def new_block(rec, main, pro, m, ara=None, ara_pending=False):
     icon = "🟣" if rec["plattform"] == "polymarket" else "🟢"
     line = (f'{icon} <a href="{escape(rec["url"])}">{escape(rec["event"])}</a> · {rec["plattform"].capitalize()}\n'
             f"   {vol_text(rec)} · Ende {rec['enddatum'] or '?'} · {len(rec['markets'])} Antworten\n"
@@ -589,6 +696,9 @@ def new_block(rec, main, pro, m):
         line += f"\n   Geprüft: {escape(str(m['antwort'])[:40])} (Bid {m['bid'] or '–'}¢ / Ask {m['ask'] or '–'}¢)"
     for x in exa_lines(main, pro):
         line += "\n   " + x
+    al = ara_line(ara, ara_pending)
+    if al:
+        line += "\n   " + al
     return line
 
 
@@ -598,7 +708,8 @@ def sheet_tabs(records, hist, now, overview):
     exa = {}
     for r in read_csv(EXA_FILE):
         key = (r["plattform"], r["markt_id"])
-        slot = "pro" if r.get("modell") == nm.EXA_MODEL_PRO else "main"
+        slot = ("ara" if r.get("modell") == "araistotle"
+                else "pro" if r.get("modell") == nm.EXA_MODEL_PRO else "main")
         exa.setdefault(key, {})[slot] = r            # letzte Analyse gewinnt
     alerts_by_market = {}
     for a, s, val, status in overview:
@@ -611,12 +722,13 @@ def sheet_tabs(records, hist, now, overview):
             d2, d24 = deltas(m, hist, now)
             f0 = first.get((m["plattform"], m["markt_id"]))
             e = exa.get((m["plattform"], m["markt_id"]), {})
-            main, pro = e.get("main") or {}, e.get("pro") or {}
+            main, pro, ara = e.get("main") or {}, e.get("pro") or {}, e.get("ara") or {}
             rows.append([
                 m["plattform"], rec["event"], m["antwort"], m["enddatum"], m["mid"], m["bid"], m["ask"],
                 m["spread"], d2, d24, None if f0 is None or m["mid"] is None else round(m["mid"] - f0, 1),
                 round(m["volumen"]), fnum(main.get("exa_prozent")), main.get("signal", ""),
-                fnum(pro.get("exa_prozent")), pro.get("signal", ""), (main or pro).get("zeit", ""),
+                fnum(pro.get("exa_prozent")), pro.get("signal", ""), fnum(ara.get("exa_prozent")),
+                ara.get("signal", ""), (main or pro or ara).get("zeit", ""),
                 "; ".join(alerts_by_market.get(m["markt_id"], [])), m["markt_id"],
             ])
             links.append(rec["url"])
@@ -624,11 +736,11 @@ def sheet_tabs(records, hist, now, overview):
         "title": "eSports-Props",
         "header": ["Plattform", "Event", "Antwort", "Ende", "Mid %", "Bid", "Ask", "Spread", "Δ 2h", "Δ 24h",
                    "Δ seit Erfassung", "Volumen", "Exa %", "Exa Signal", "Exa Pro %", "Pro Signal",
-                   "Exa-Check", "Alarme", "Markt-ID / Ticker"],
+                   "ArAIstotle %", "ArAIstotle Signal", "Check", "Alarme", "Markt-ID / Ticker"],
         "rows": rows, "links": links, "link_col": 1,
-        "widths": [10, 45, 24, 10, 7, 6, 6, 7, 7, 7, 9, 10, 7, 13, 8, 13, 15, 30, 22],
+        "widths": [10, 45, 24, 10, 7, 6, 6, 7, 7, 7, 9, 10, 7, 13, 8, 13, 9, 13, 15, 30, 22],
         "num_cols": {4: "0.0", 5: "0.0", 6: "0.0", 7: "0.0", 8: "+0.0;-0.0;0", 9: "+0.0;-0.0;0",
-                     10: "+0.0;-0.0;0", 11: "#,##0", 12: "0", 14: "0"},
+                     10: "+0.0;-0.0;0", 11: "#,##0", 12: "0", 14: "0", 16: "0"},
         "posneg_cols": [8, 9, 10],
     }
     arows = []
@@ -747,9 +859,16 @@ def run_full(state, now):
     hist = load_history(now)
     print(f"{len(records)} Props-Events, {n} Märkte gespeichert, {len(fresh)} neue Events")
 
-    # Neue Events: Meldung + Exa (Rest wartet auf den naechsten Lauf)
+    # ArAIstotle-Nachtraege aus dem letzten Lauf
+    if not first_run:
+        try:
+            ara_fill_pending(records, state, now)
+        except Exception as ex:
+            print("ArAIstotle-Nachtrag fehlgeschlagen:", ex)
+
+    # Neue Events: Exa (Rest wartet auf den naechsten Lauf)
     pending = state.setdefault("exa_offen", [])
-    blocks = []
+    new_items, new_late, ara_pairs = [], [], []
     if first_run:
         state["initialized"] = True
         pm_n = sum(1 for r in records if r["plattform"] == "polymarket")
@@ -774,37 +893,69 @@ def run_full(state, now):
         for k, (m, main, pro) in zip(todo, results):
             rec = by_key[k]
             exa_out += exa_rows("neu", rec, m, main, pro, now)
+            if m is None and rec["markets"]:
+                m = max(rec["markets"], key=lambda x: x["mid"] or 0)
+            ara_pairs.append((f"neu|{k}", "neu", rec, m))   # ArAIstotle auf dieselbe Antwort wie Exa
             if k in new_keys:
-                blocks.append(new_block(rec, main, pro, m))
-        for k in new_keys[EXA_MAX_NEW:]:
-            blocks.append(new_block(by_key[k], None, None, None) + "\n   ⏳ Exa-Analyse folgt im nächsten Lauf")
+                new_items.append((k, rec, main, pro, m))
+        new_late = new_keys[EXA_MAX_NEW:]
         orderbook.csv_append(EXA_FILE, EXA_FIELDS, exa_out)
-        if blocks:
-            nm.send_blocks(f"🎮 <b>Neue eSports-Props</b> ({local(now)})", blocks)
 
-    # Preisentwicklung
+    # Preisentwicklung: Exa fuer die staerksten Bewegungen
+    move_items = []
     if not first_run:
         mv = movers(records, hist, state, now)
-        if mv:
-            mblocks, exa_out = [], []
-            for i, (rec, m, d2, d24) in enumerate(mv[:15]):
-                parts = []
-                if d2 is not None:
-                    parts.append(f"2h {d2:+.0f} PP")
-                if d24 is not None:
-                    parts.append(f"24h {d24:+.0f} PP")
-                arrow = "📈" if (d2 or d24 or 0) > 0 else "📉"
-                title = rec["event"] if len(rec["markets"]) == 1 else f"{rec['event']} – {m['antwort']}"
-                b = (f'{arrow} <a href="{escape(rec["url"])}">{escape(title[:90])}</a> · {rec["plattform"].capitalize()}\n'
-                     f"   Mid {m['mid']:.0f}% ({' · '.join(parts)}) · Bid {m['bid']}¢ / Ask {m['ask']}¢")
-                if i < EXA_MAX_MOVES:
-                    _, main, pro = exa_pair(rec, m)
-                    exa_out += exa_rows("bewegung", rec, m, main, pro, now)
-                    for x in exa_lines(main, pro):
-                        b += "\n   " + x
-                mblocks.append(b)
-            orderbook.csv_append(EXA_FILE, EXA_FIELDS, exa_out)
-            nm.send_blocks(f"📊 <b>eSports-Props: starke Bewegung</b> ({local(now)})", mblocks)
+        exa_out = []
+        for i, (rec, m, d2, d24) in enumerate(mv[:15]):
+            main = pro = None
+            if i < EXA_MAX_MOVES:
+                _, main, pro = exa_pair(rec, m)
+                exa_out += exa_rows("bewegung", rec, m, main, pro, now)
+                ara_pairs.append((f"bew|{m['plattform']}:{m['markt_id']}", "bewegung", rec, m))
+            move_items.append((rec, m, d2, d24, main, pro))
+        orderbook.csv_append(EXA_FILE, EXA_FIELDS, exa_out)
+
+    # ArAIstotle fuer neue Events + Bewegungen in einem Durchgang (wartet bis PROPS_ARA_WAIT)
+    ara_res, ara_open, ara_info = {}, {}, {}
+    if ara_pairs:
+        try:
+            ara_res, ara_open, ara_info = ara_check(ara_pairs, state, now)
+        except Exception as ex:
+            print("ArAIstotle-Fehler:", ex)
+    note = ara_credit_note(ara_info)
+
+    # Telegram: neue Events
+    if not first_run:
+        blocks = [new_block(rec, main, pro, m, ara_res.get(f"neu|{k}"), f"neu|{k}" in ara_open)
+                  for k, rec, main, pro, m in new_items]
+        by_key = {r["key"]: r for r in records}
+        for k in new_late:
+            blocks.append(new_block(by_key[k], None, None, None) + "\n   ⏳ Exa-Analyse folgt im nächsten Lauf")
+        if blocks:
+            nm.send_blocks(f"🎮 <b>Neue eSports-Props</b> ({local(now)})" + note, blocks)
+            note = ""
+
+    # Telegram: starke Bewegungen
+    if move_items:
+        mblocks = []
+        for rec, m, d2, d24, main, pro in move_items:
+            parts = []
+            if d2 is not None:
+                parts.append(f"2h {d2:+.0f} PP")
+            if d24 is not None:
+                parts.append(f"24h {d24:+.0f} PP")
+            arrow = "📈" if (d2 or d24 or 0) > 0 else "📉"
+            title = rec["event"] if len(rec["markets"]) == 1 else f"{rec['event']} – {m['antwort']}"
+            b = (f'{arrow} <a href="{escape(rec["url"])}">{escape(title[:90])}</a> · {rec["plattform"].capitalize()}\n'
+                 f"   Mid {m['mid']:.0f}% ({' · '.join(parts)}) · Bid {m['bid']}¢ / Ask {m['ask']}¢")
+            for x in exa_lines(main, pro):
+                b += "\n   " + x
+            key = f"bew|{m['plattform']}:{m['markt_id']}"
+            al = ara_line(ara_res.get(key), key in ara_open)
+            if al:
+                b += "\n   " + al
+            mblocks.append(b)
+        nm.send_blocks(f"📊 <b>eSports-Props: starke Bewegung</b> ({local(now)})" + note, mblocks)
 
     overview, _ = check_alerts(state, now)
     url = write_sheet(sheet_tabs(records, hist, now, overview))

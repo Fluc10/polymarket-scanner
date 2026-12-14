@@ -24,7 +24,7 @@ concurrency:
 jobs:
   props:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60   # wartet bis zu 15 min auf ArAIstotle
     steps:
       - uses: actions/checkout@v4
 
@@ -41,6 +41,10 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
+          FACTICITY_API_KEY: ${{ secrets.FACTICITY_API_KEY }}
+          ARAISTOTLE_LOW_CREDITS: ${{ vars.ARAISTOTLE_LOW_CREDITS }}
+          PROPS_ARAISTOTLE: ${{ vars.PROPS_ARAISTOTLE || '1' }}
+          PROPS_ARA_WAIT: ${{ vars.PROPS_ARA_WAIT || '900' }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           GOOGLE_SHEET_ID: ${{ vars.GOOGLE_SHEET_ID }}
           PROPS_MIN_VOLUME: ${{ vars.PROPS_MIN_VOLUME || '0' }}
