@@ -1,0 +1,65 @@
+name: eSports-Props
+
+on:
+  schedule:
+    # Voller Lauf alle 2 Stunden (neue Props, Exa, Preisverlauf, Sheet)
+    - cron: "13 */2 * * *"
+    # Nur Preisalarme: dazwischen und jeweils zur halben Stunde -> Alarme alle 30 Minuten
+    - cron: "13 1-23/2 * * *"
+    - cron: "43 * * * *"
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "voll oder alarme"
+        default: "voll"
+
+permissions:
+  contents: write
+
+# Eigene Gruppe: schreibt nur data/esports_props/, blockiert die anderen Scanner nicht
+concurrency:
+  group: esports-props
+  cancel-in-progress: false
+
+jobs:
+  props:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: eSports-Props (keine echten Orders)
+        env:
+          PROPS_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.modus || (github.event.schedule == '13 */2 * * *' && 'voll' || 'alarme') }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SHEET_ID: ${{ vars.GOOGLE_SHEET_ID }}
+          PROPS_MIN_VOLUME: ${{ vars.PROPS_MIN_VOLUME || '0' }}
+          PROPS_EXA_MAX: ${{ vars.PROPS_EXA_MAX || '10' }}
+          PROPS_EXA_MOVES: ${{ vars.PROPS_EXA_MOVES || '5' }}
+          PROPS_MOVE_2H: ${{ vars.PROPS_MOVE_2H || '6' }}
+          PROPS_MOVE_24H: ${{ vars.PROPS_MOVE_24H || '10' }}
+        run: python esports_props.py
+
+      - name: Daten speichern
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data/esports_props/ || true
+          if git diff --cached --quiet; then echo "Nichts zu speichern"; exit 0; fi
+          git commit -m "eSports-Props $(date -u +%Y-%m-%d_%H%M)"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1

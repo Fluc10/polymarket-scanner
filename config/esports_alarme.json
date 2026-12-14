@@ -1,0 +1,4 @@
+{
+  "_hilfe": "Preisalarme fuer esports_props.py. plattform: polymarket|kalshi · markt: Polymarket-Markt-ID oder -Slug bzw. Kalshi-Ticker · seite: ja|nein · bedingung: kaufen_bis (Ask <= preis) | verkaufen_ab (Bid >= preis) | unter (Mid <= preis) | ueber (Mid >= preis) · preis in Cent · aktiv: true/false · wiederholen: true = nach Ausloesen wieder scharf, sobald die Bedingung nicht mehr gilt. Alarme werden im Chat mit Claude gepflegt.",
+  "alarme": []
+}

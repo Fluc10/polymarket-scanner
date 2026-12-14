@@ -65,10 +65,15 @@ def build_requests(t, sid, old_rules, index):
     # alte bedingte Formatierungen entfernen (rueckwaerts, sonst verschieben sich Indizes)
     for i in reversed(range(old_rules)):
         req.append({"deleteConditionalFormatRule": {"sheetId": sid, "index": i}})
-    req.append({"updateSheetProperties": {
-        "properties": {"sheetId": sid, "index": index,
-                       "gridProperties": {"frozenRowCount": hdr}},
-        "fields": "index,gridProperties.frozenRowCount"}})
+    if index is None:  # Position des Blatts nicht veraendern
+        req.append({"updateSheetProperties": {
+            "properties": {"sheetId": sid, "gridProperties": {"frozenRowCount": hdr}},
+            "fields": "gridProperties.frozenRowCount"}})
+    else:
+        req.append({"updateSheetProperties": {
+            "properties": {"sheetId": sid, "index": index,
+                           "gridProperties": {"frozenRowCount": hdr}},
+            "fields": "index,gridProperties.frozenRowCount"}})
     # Formatierung der Datenzeilen zuruecksetzen
     req.append({"repeatCell": {"range": {"sheetId": sid},
                                "cell": {"userEnteredFormat": {}},
@@ -137,8 +142,9 @@ def _clean(v):
     return v
 
 
-def write_tables(tables):
-    """Schreibt alle Tabellen ins Google Sheet (ueberschreibt die Blaetter komplett)."""
+def write_tables(tables, keep_position=False):
+    """Schreibt alle Tabellen ins Google Sheet (ueberschreibt die Blaetter komplett).
+    keep_position=True: bestehende Blaetter bleiben an ihrer Stelle, neue kommen ans Ende."""
     sh = _open()
     meta = sh.fetch_sheet_metadata({"fields": "sheets(properties(sheetId,title),conditionalFormats)"})
     existing = {s["properties"]["title"]: s for s in meta.get("sheets", [])}
@@ -159,7 +165,7 @@ def write_tables(tables):
         data = [[_clean(v) for v in row] for row in data]
         if data:
             ws.update(range_name="A1", values=data, value_input_option="RAW")
-        requests += build_requests(t, ws.id, old, idx)
+        requests += build_requests(t, ws.id, old, None if keep_position else idx)
     wanted = {t["title"] for t in tables}
     for title, s in existing.items():
         if title in DEFAULT_SHEETS and title not in wanted:

@@ -54,6 +54,9 @@ MAX_AGE_HOURS = env_float("NEW_MAX_AGE_HOURS", 168)
 # Esports-Nebenmaerkte (Roster, Transfers, Turniersieger, Props) - keine Spielwetten
 ESPORTS_MIN_VOLUME = env_float("NEW_ESPORTS_MIN_VOLUME", 1000)
 ESPORTS_MAX_AGE_HOURS = env_float("NEW_ESPORTS_MAX_AGE_HOURS", 168)
+# Seit 14.12.2026 laufen Esports-Props im eigenen Modul esports_props.py (eigene Kategorie).
+# Nur mit NEW_ESPORTS_IN_ALARM=1 meldet dieser Alarm sie zusaetzlich wie frueher.
+ESPORTS_IN_ALARM = os.environ.get("NEW_ESPORTS_IN_ALARM", "0").strip() == "1"
 # Exa-Analyse: wie viele neue Maerkte pro Lauf maximal analysiert werden (Kostenbremse)
 EXA_MAX_PER_RUN = int(env_float("EXA_MAX_PER_RUN", 20))
 # Exa-Modelle: erstes = Hauptmodell (Signal, Einstieg), zweites = Vergleichsmodell.
@@ -199,13 +202,14 @@ def market_prices(e, n=8):
     return "; ".join(f"{name}: {p * 100:.0f}%" for p, name in rows[:n])
 
 
-def exa_analyze(e, model=None, focus=None):
+def exa_analyze(e, model=None, focus=None, platform="Polymarket"):
     """Fragt Exa /answer nach einer Einschaetzung. Gibt dict oder None zurueck.
-    model: Exa-Modell (exa, exa-pro, ...). focus: Antwort, die gezielt bewertet werden soll."""
+    model: Exa-Modell (exa, exa-pro, ...). focus: Antwort, die gezielt bewertet werden soll.
+    platform: Name der Plattform in der Frage (Polymarket oder Kalshi)."""
     rules = re.sub(r"\s+", " ", e.get("description") or "")[:1200]
     end = (e.get("endDate") or "")[:10]
     query = (
-        f"Polymarket-Frage: \"{e.get('title')}\"\n"
+        f"{platform}-Frage: \"{e.get('title')}\"\n"
         f"Frist/Enddatum: {end or 'unbekannt'}\n"
         f"Aktuelle Marktpreise (Ja-Preis je Antwort): {market_prices(e)}\n"
         f"Aufloesungsregeln: {rules}\n"
@@ -896,7 +900,7 @@ def main():
     ]
 
     # Esports: alles ausser Spielwetten (Roster, Transfers, Turniersieger, Props, Awards)
-    if ESPORTS_MIN_VOLUME > 0:
+    if ESPORTS_IN_ALARM and ESPORTS_MIN_VOLUME > 0:
         es_cutoff = now - timedelta(hours=ESPORTS_MAX_AGE_HOURS)
         known_ids = {str(e["id"]) for e in events}
         for e in fetch_new_events(es_cutoff, ESPORTS_MIN_VOLUME, tag="esports"):
