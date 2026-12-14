@@ -1,0 +1,47 @@
+name: Kalshi-Endspurt
+
+on:
+  schedule:
+    # stuendlich zur Minute 27 (Polymarket-Simulation :17, Endspurt-Scanner :47)
+    - cron: "27 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: polymarket-data
+  cancel-in-progress: false
+
+jobs:
+  kalshi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Kalshi-Scanner + Simulation (keine echten Orders)
+        env:
+          KALSHI_MIN_VOLUME: ${{ vars.KALSHI_MIN_VOLUME || '2000' }}
+        run: python kalshi_endgame.py
+
+      - name: Daten speichern
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data/ || true
+          if git diff --cached --quiet; then echo "Nichts zu speichern"; exit 0; fi
+          git commit -m "Kalshi-Endspurt $(date -u +%Y-%m-%d_%H%M)"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
