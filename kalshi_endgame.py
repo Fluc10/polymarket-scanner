@@ -274,17 +274,42 @@ def excluded(ev, m):
 
 
 def candidates(now):
+    """Maerkte im Fenster. Gibt im Log aus, wie viele an welchem Filter haengen bleiben (inkl. Volumen)."""
     out = []
+    stats = {}
+
+    def count(stage, ev, m):
+        c = str(ev.get("category") or "?")
+        k = stats.setdefault(stage, {}).setdefault(c, [0, 0.0])
+        k[0] += 1
+        k[1] += num(m, "volume")
+
     for ev, m in fetch_events(now):
+        count("0 bis 7 Tage, alle", ev, m)
         if not is_open(m):
             continue
         d = days_left(m, now)
+        if d is None or not (MIN_DAYS <= d <= MAX_DAYS):
+            continue
+        count("1 schliesst in 2-7 Tagen", ev, m)
+        if excluded(ev, m):
+            continue
+        count("2 nach Ausschluss (Sport-Spiele, Krypto, Wetter, Finanzen, Kombis)", ev, m)
         _, _, mid = yes_quote(m)
-        if d is None or mid is None or not (MIN_DAYS <= d <= MAX_DAYS) or not (P_LOW <= mid <= P_HIGH):
+        if mid is None or not (P_LOW <= mid <= P_HIGH):
             continue
-        if num(m, "volume") < MIN_VOLUME or excluded(ev, m):
+        count("3 Ja-Preis 15-85 %", ev, m)
+        if num(m, "volume") < MIN_VOLUME:
             continue
+        count("4 Volumen >= Minimum", ev, m)
         out.append((ev, m))
+    for stage in sorted(stats):
+        cats = stats[stage]
+        n = sum(v[0] for v in cats.values())
+        vol = sum(v[1] for v in cats.values())
+        top = sorted(cats.items(), key=lambda kv: -kv[1][1])[:8]
+        print(f"[Filter] {stage}: {n} Maerkte, {vol:,.0f} Kontrakte Volumen | "
+              + "; ".join(f"{c}: {v[0]} / {v[1]:,.0f}" for c, v in top))
     return out
 
 
