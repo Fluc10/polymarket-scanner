@@ -46,6 +46,25 @@
 "seite": "nein",
 "start": "2026-12-14 11:47"
 },
+"KXAAAGASW-26DEC21-3.3400": {
+"antwort": "Above 3.3400",
+"event": "US gas prices this week",
+"event_ticker": "KXAAAGASW-26DEC21",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will average **gas prices** be above $3.3400?",
+"gekauft": {
+"24h:1": "2026-12-15 10:11",
+"24h:2": "2026-12-15 10:11",
+"24h:3": "2026-12-15 10:11",
+"24h:5": "2026-12-15 10:11"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-21T04:59",
+"seite": "nein",
+"start": "2026-12-15 10:11"
+},
 "KXACTBLUETOP-26DEC18-AOCA": {
 "antwort": "Alexandria Ocasio-Cortez",
 "event": "Who will be the top ActBlue fundraiser on Dec 18, 2026?",
@@ -112,6 +131,20 @@
 "seite": "ja",
 "start": "2026-12-14 11:43"
 },
+"KXALBUMEQUIV-GTA626DEC17-40K": {
+"antwort": "Above 40K",
+"event": "Grand Theft Auto VI: Original Score: First Week Album Equivalent Units",
+"event_ticker": "KXALBUMEQUIV-GTA626DEC17",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 40000 Album Equivalent Units during the December 11, 2026 - December 17, 2026 tracking week?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-20T15:00",
+"seite": "nein",
+"start": "2026-12-15 10:11"
+},
 "KXCBDCOLOMBIA-26DEC18-H25": {
 "antwort": "Hike 1-25bps",
 "event": "Colombia rate decision in December",
@@ -147,6 +180,37 @@
 "seite": "ja",
 "start": "2026-12-14 11:47"
 },
+"KXCONTCLAIMS-26DEC17-T1690": {
+"antwort": "At least 1690K",
+"event": "Continuing jobless claims for the week ending December 5, 2026",
+"event_ticker": "KXCONTCLAIMS-26DEC17",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will U.S. seasonally adjusted continuing unemployment insurance claims for the week ending Dec 5, 2026 be at least 1690K?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-17T13:29",
+"seite": "ja",
+"start": "2026-12-15 10:11"
+},
+"KXDIESELW-26DEC21-T5.04": {
+"antwort": "Above $5.04",
+"event": "Diesel prices this week",
+"event_ticker": "KXDIESELW-26DEC21",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Diesel Price on December 21, 2026 be above $5.04?",
+"gekauft": {
+"24h:3": "2026-12-15 10:11",
+"24h:5": "2026-12-15 10:11"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-21T04:59",
+"seite": "nein",
+"start": "2026-12-15 10:11"
+},
 "KXEIACRUDEW-26DEC16-T428": {
 "antwort": "Above 428 million barrels",
 "event": "US crude oil inventories for the week ending December 11, 2026",
@@ -155,7 +219,12 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will U.S. commercial crude oil inventories for the week ending Dec 11, 2026 be above 428 million barrels?",
-"gekauft": {},
+"gekauft": {
+"24h:1": "2026-12-15 10:11",
+"24h:2": "2026-12-15 10:11",
+"24h:3": "2026-12-15 10:11",
+"24h:5": "2026-12-15 10:11"
+},
 "kategorie": "Economics",
 "schliesst": "2026-12-16T15:29",
 "seite": "nein",
@@ -212,6 +281,52 @@
 "seite": "ja",
 "start": "2026-12-14 11:47"
 },
+"KXGOLDW-26DEC1817-T3654.99": {
+"antwort": "Above $3654.99",
+"event": "Gold price on Dec 18, 2026 at 5:00 PM EST?",
+"event_ticker": "KXGOLDW-26DEC1817",
+"fav0": 70.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3654.99 USD/t.oz on December 18, 2026 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:1": "2026-12-15 10:11",
+"2-5d:2": "2026-12-15 10:11",
+"2-5d:3": "2026-12-15 10:11",
+"2-5d:5": "2026-12-15 10:11",
+"24h:1": "2026-12-15 10:11",
+"24h:2": "2026-12-15 10:11",
+"24h:3": "2026-12-15 10:11",
+"24h:5": "2026-12-15 10:11"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-18T22:00",
+"seite": "ja",
+"start": "2026-12-15 10:11"
+},
+"KXGOLDW-26DEC1817-T3774.99": {
+"antwort": "Above $3774.99",
+"event": "Gold price on Dec 18, 2026 at 5:00 PM EST?",
+"event_ticker": "KXGOLDW-26DEC1817",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3774.99 USD/t.oz on December 18, 2026 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:1": "2026-12-15 10:11",
+"2-5d:2": "2026-12-15 10:11",
+"2-5d:3": "2026-12-15 10:11",
+"2-5d:5": "2026-12-15 10:11",
+"24h:1": "2026-12-15 10:11",
+"24h:2": "2026-12-15 10:11",
+"24h:3": "2026-12-15 10:11",
+"24h:5": "2026-12-15 10:11"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-18T22:00",
+"seite": "nein",
+"start": "2026-12-15 10:11"
+},
 "KXJPNCPIYOY-26DEC17-T2.3": {
 "antwort": "Above 2.3%",
 "event": "Japan inflation rate YoY for November",
@@ -225,6 +340,20 @@
 "schliesst": "2026-12-17T23:29",
 "seite": "ja",
 "start": "2026-12-14 11:43"
+},
+"KXOPENSOURCESHARE-26DEC17-T52.0": {
+"antwort": "Above 52.0%",
+"event": "Open vs. Closed Token Volume (open weights share) in Dec 16, 2026",
+"event_ticker": "KXOPENSOURCESHARE-26DEC17",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Open vs. Closed Token Volume (open weights share) for Dec 16, 2026 be above 52.0%?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2026-12-17T15:00",
+"seite": "nein",
+"start": "2026-12-15 10:11"
 },
 "KXPJMWESTW-11DEC26-T40": {
 "antwort": "Above $40/MWh",
@@ -240,6 +369,70 @@
 "seite": "ja",
 "start": "2026-12-14 11:47"
 },
+"KXRT-AVE-60": {
+"antwort": "Above 60",
+"event": "Avengers: Doomsday: Rotten Tomatoes score",
+"event_ticker": "KXRT-AVE",
+"fav0": 70.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Avengers: Doomsday Rotten Tomatoes score?",
+"gekauft": {
+"24h:3": "2026-12-15 10:11",
+"24h:5": "2026-12-15 10:11"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "ja",
+"start": "2026-12-15 10:11"
+},
+"KXRT-AVE-72": {
+"antwort": "Above 72",
+"event": "Avengers: Doomsday: Rotten Tomatoes score",
+"event_ticker": "KXRT-AVE",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Avengers: Doomsday Rotten Tomatoes score?",
+"gekauft": {
+"24h:3": "2026-12-15 10:11",
+"24h:5": "2026-12-15 10:11"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "nein",
+"start": "2026-12-15 10:11"
+},
+"KXRT-DUNE-78": {
+"antwort": "Above 78",
+"event": "Dune: Part Three: Rotten Tomatoes score",
+"event_ticker": "KXRT-DUNE",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Dune: Part Three Rotten Tomatoes score?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "nein",
+"start": "2026-12-15 10:11"
+},
+"KXRT-DUNE-79": {
+"antwort": "Above 79",
+"event": "Dune: Part Three: Rotten Tomatoes score",
+"event_ticker": "KXRT-DUNE",
+"fav0": 70.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Dune: Part Three Rotten Tomatoes score?",
+"gekauft": {
+"24h:5": "2026-12-15 10:11"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "nein",
+"start": "2026-12-15 10:11"
+},
 "KXTRUMPNOMNUM-26DEC13-T1": {
 "antwort": "At least 1",
 "event": "How many nominations will Trump send to the Senate this week? (12/13-12/19)",
@@ -253,6 +446,50 @@
 "schliesst": "2026-12-20T15:00",
 "seite": "nein",
 "start": "2026-12-14 11:47"
+},
+"KXTRUMPPHOTO-26DEC20-6": {
+"antwort": "6",
+"event": "How many days will Trump be photographed this week? (12/14-12/20) ",
+"event_ticker": "KXTRUMPPHOTO-26DEC20",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6 between Dec 14, 2026 and Dec 20, 2026?",
+"gekauft": {
+"24h:5": "2026-12-15 10:11"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-21T15:00",
+"seite": "nein",
+"start": "2026-12-15 10:11"
+},
+"KXTSAW-26DEC20-A2.35": {
+"antwort": "Above 2.35 million",
+"event": "TSA avg check-ins from Dec 14 to 20, 2026?",
+"event_ticker": "KXTSAW-26DEC20",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will more than 2350000 people be **screened by the TSA** on average this week?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-21T04:59",
+"seite": "ja",
+"start": "2026-12-15 10:11"
+},
+"KXTSAW-26DEC20-A2.40": {
+"antwort": "Above 2.4 million",
+"event": "TSA avg check-ins from Dec 14 to 20, 2026?",
+"event_ticker": "KXTSAW-26DEC20",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will more than 2400000 people be **screened by the TSA** on average this week?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-21T04:59",
+"seite": "nein",
+"start": "2026-12-15 10:11"
 }
 }
 }
