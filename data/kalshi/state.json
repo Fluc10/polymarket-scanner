@@ -508,6 +508,34 @@
 "seite": "ja",
 "start": "2026-12-14 11:47"
 },
+"KXRT-AVE-41": {
+"antwort": "Above 41",
+"event": "Avengers: Doomsday: Rotten Tomatoes score",
+"event_ticker": "KXRT-AVE",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Avengers: Doomsday Rotten Tomatoes score?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "ja",
+"start": "2026-12-16 23:09"
+},
+"KXRT-AVE-44": {
+"antwort": "Above 44",
+"event": "Avengers: Doomsday: Rotten Tomatoes score",
+"event_ticker": "KXRT-AVE",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Avengers: Doomsday Rotten Tomatoes score?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "nein",
+"start": "2026-12-16 23:09"
+},
 "KXRT-AVE-50": {
 "antwort": "Above 50",
 "event": "Avengers: Doomsday: Rotten Tomatoes score",
@@ -572,7 +600,11 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Dune: Part Three Rotten Tomatoes score?",
-"gekauft": {},
+"gekauft": {
+"2-5d:2": "2026-12-16 23:09",
+"2-5d:3": "2026-12-16 23:09",
+"2-5d:5": "2026-12-16 23:09"
+},
 "kategorie": "Entertainment",
 "schliesst": "2026-12-21T15:00",
 "seite": "nein",
@@ -618,7 +650,9 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will there be more than 305 transit calls through the Suez Canal from Dec 14, 2026 to Dec 20, 2026?",
-"gekauft": {},
+"gekauft": {
+"24h:5": "2026-12-16 23:09"
+},
 "kategorie": "Politics",
 "schliesst": "2026-12-22T15:00",
 "seite": "ja",
@@ -710,6 +744,20 @@
 "schliesst": "2026-12-18T14:59",
 "seite": "nein",
 "start": "2026-12-16 04:47"
+},
+"KXYTVIEWSW-DRA26DEC20-14.0M": {
+"antwort": "Above 14M",
+"event": "Drake: Highest daily view count (December 14, 2026 - December 20, 2026)",
+"event_ticker": "KXYTVIEWSW-DRA26DEC20",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Drake have above 14M daily views at any point during December 14, 2026 - December 20, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-22T15:00",
+"seite": "nein",
+"start": "2026-12-16 23:09"
 }
 }
 }
