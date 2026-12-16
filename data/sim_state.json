@@ -17,6 +17,37 @@
 "seite": "nein",
 "start": "2026-12-16 02:42"
 },
+"5730959": {
+"antwort": "-1.5% to 0%",
+"enddatum": "2026-12-23T14:30",
+"event": "General Mills Q2 organic net sales growth?",
+"event_slug": "general-mills-q2-organic-net-sales-growth",
+"fav0": 66.0,
+"fertig": false,
+"frage": "Will General Mills Q2 organic net sales growth be between -1.5% and 0%?",
+"gekauft": {
+"24h:1": "2026-12-16 23:02",
+"24h:2": "2026-12-16 23:02",
+"24h:3": "2026-12-16 23:02",
+"24h:5": "2026-12-16 23:02"
+},
+"kategorie": "KPIs",
+"seite": "nein",
+"start": "2026-12-16 17:39"
+},
+"5730960": {
+"antwort": "0% to 1.5%",
+"enddatum": "2026-12-23T14:30",
+"event": "General Mills Q2 organic net sales growth?",
+"event_slug": "general-mills-q2-organic-net-sales-growth",
+"fav0": 74.4,
+"fertig": false,
+"frage": "Will General Mills Q2 organic net sales growth be between 0% and 1.5%?",
+"gekauft": {},
+"kategorie": "KPIs",
+"seite": "nein",
+"start": "2026-12-16 17:39"
+},
 "6439064": {
 "antwort": "400m+",
 "enddatum": "2026-12-20T12:00",
@@ -97,6 +128,23 @@
 "seite": "nein",
 "start": "2026-12-16 02:42"
 },
+"7503886": {
+"antwort": "December 22, 2026",
+"enddatum": "2026-12-23T04:59",
+"event": "US-Iran effective ceasefire continues through...?",
+"event_slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+"fav0": 73.0,
+"fertig": false,
+"frage": "US x Iran effective ceasefire continues through December 22, 2026?",
+"gekauft": {
+"24h:2": "2026-12-16 23:02",
+"24h:3": "2026-12-16 23:02",
+"24h:5": "2026-12-16 23:02"
+},
+"kategorie": "Iran",
+"seite": "ja",
+"start": "2026-12-16 17:39"
+},
 "7663630": {
 "antwort": "Yoshinori Yamaguchi",
 "enddatum": "2026-12-21T04:59",
@@ -124,6 +172,21 @@
 "kategorie": "Japan",
 "seite": "nein",
 "start": "2026-12-14 06:47"
+},
+"7681491": {
+"antwort": "December 22",
+"enddatum": "2026-12-23T04:59",
+"event": "Next Claude Opus (5.6+) released by...?",
+"event_slug": "next-claude-opus-released-byptptpt-20260923144500000",
+"fav0": 68.5,
+"fertig": false,
+"frage": "Next Claude Opus (5.6+) released by December 22, 2026?",
+"gekauft": {
+"24h:5": "2026-12-16 23:02"
+},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-16 17:39"
 },
 "7726401": {
 "antwort": "110M+",
