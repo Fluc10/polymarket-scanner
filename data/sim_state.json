@@ -1,4 +1,99 @@
 {
+"5178445": {
+"antwort": "80+",
+"enddatum": "2026-12-21T23:59",
+"event": "\"Dune: Part Three\" Rotten Tomatoes Score?",
+"event_slug": "dune-part-three-rotten-tomatoes-score-20261221",
+"fav0": 73.5,
+"fertig": false,
+"frage": "Will \"Dune: Part Three\" score at least 80 on the Rotten Tomatoes Tomatometer?",
+"gekauft": {
+"24h:1": "2026-12-16 04:44",
+"24h:2": "2026-12-16 04:44",
+"24h:3": "2026-12-16 04:44",
+"24h:5": "2026-12-16 04:44"
+},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-16 02:42"
+},
+"6439064": {
+"antwort": "400m+",
+"enddatum": "2026-12-20T12:00",
+"event": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+"event_slug": "avengers-doomsday-opening-weekend-box-office",
+"fav0": 69.9,
+"fertig": false,
+"frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+"gekauft": {
+"2-5d:3": "2026-12-16 04:44",
+"2-5d:5": "2026-12-16 04:44",
+"24h:3": "2026-12-16 04:44",
+"24h:5": "2026-12-16 04:44"
+},
+"kategorie": "Movies",
+"seite": "ja",
+"start": "2026-12-16 02:42"
+},
+"7206139": {
+"antwort": "85+",
+"enddatum": "2026-12-21T15:00",
+"event": "\"Avengers: Doomsday\" Popcornmeter Score?",
+"event_slug": "avengers-doomsday-popcornmeter-score-20261221",
+"fav0": 72.0,
+"fertig": false,
+"frage": "Will \"Avengers: Doomsday\" score at least 85 on the Rotten Tomatoes Popcornmeter?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "ja",
+"start": "2026-12-16 02:42"
+},
+"7206140": {
+"antwort": "90+",
+"enddatum": "2026-12-21T15:00",
+"event": "\"Avengers: Doomsday\" Popcornmeter Score?",
+"event_slug": "avengers-doomsday-popcornmeter-score-20261221",
+"fav0": 70.0,
+"fertig": false,
+"frage": "Will \"Avengers: Doomsday\" score at least 90 on the Rotten Tomatoes Popcornmeter?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-16 02:42"
+},
+"7491736": {
+"antwort": "<400m",
+"enddatum": "2026-12-20T12:00",
+"event": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+"event_slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
+"fav0": 69.4,
+"fertig": false,
+"frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+"gekauft": {
+"2-5d:2": "2026-12-16 04:44",
+"2-5d:3": "2026-12-16 04:44",
+"2-5d:5": "2026-12-16 04:44",
+"24h:2": "2026-12-16 04:44",
+"24h:3": "2026-12-16 04:44",
+"24h:5": "2026-12-16 04:44"
+},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-16 02:42"
+},
+"7491737": {
+"antwort": "400m-415m",
+"enddatum": "2026-12-20T12:00",
+"event": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+"event_slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
+"fav0": 74.3,
+"fertig": false,
+"frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-16 02:42"
+},
 "7663630": {
 "antwort": "Yoshinori Yamaguchi",
 "enddatum": "2026-12-21T04:59",
@@ -24,5 +119,49 @@
 "kategorie": "Japan",
 "seite": "nein",
 "start": "2026-12-14 06:47"
+},
+"7726401": {
+"antwort": "110M+",
+"enddatum": "2026-12-21T04:59",
+"event": "# of views of next MrBeast video on week 1?",
+"event_slug": "of-views-of-next-mrbeast-video-on-week-1-20261210",
+"fav0": 70.5,
+"fertig": false,
+"frage": "Will MrBeast's next video get at least 110 million views on week 1?",
+"gekauft": {},
+"kategorie": "MrBeast",
+"seite": "nein",
+"start": "2026-12-16 02:42"
+},
+"7741667": {
+"antwort": "38.0–38.4",
+"enddatum": "2026-12-19T04:59",
+"event": "Trump approval rating on December 18?",
+"event_slug": "trump-approval-rating-on-december-18",
+"fav0": 70.5,
+"fertig": false,
+"frage": "Will Trump's approval rating be between 38.0 and 38.4 on December 18, 2026?",
+"gekauft": {
+"2-5d:3": "2026-12-16 04:44",
+"2-5d:5": "2026-12-16 04:44",
+"24h:3": "2026-12-16 04:44",
+"24h:5": "2026-12-16 04:44"
+},
+"kategorie": "Trump",
+"seite": "nein",
+"start": "2026-12-16 02:42"
+},
+"7752859": {
+"antwort": "Bucky Barnes",
+"enddatum": "2026-12-19T04:59",
+"event": "Who will die in Avengers: Doomsday?",
+"event_slug": "who-will-die-in-avengers-doomsday-20260701214257877",
+"fav0": 72.0,
+"fertig": false,
+"frage": "Will Bucky Barnes die in Avengers: Doomsday?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-16 02:42"
 }
 }
