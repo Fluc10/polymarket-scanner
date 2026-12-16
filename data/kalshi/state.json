@@ -327,6 +327,52 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXHORMUZPEAK-26DEC20-T5": {
+"antwort": "Above 5",
+"event": "Peak traffic through the Strait of Hormuz? (12/14 - 12/20)",
+"event_ticker": "KXHORMUZPEAK-26DEC20",
+"fav0": 70.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 5 from Dec 14, 2026 to Dec 20, 2026?",
+"gekauft": {
+"24h:5": "2026-12-16 04:47"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-22T15:00",
+"seite": "ja",
+"start": "2026-12-16 04:47"
+},
+"KXHORMUZPEAK-26DEC20-T7": {
+"antwort": "Above 7",
+"event": "Peak traffic through the Strait of Hormuz? (12/14 - 12/20)",
+"event_ticker": "KXHORMUZPEAK-26DEC20",
+"fav0": 71.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 7 from Dec 14, 2026 to Dec 20, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-22T15:00",
+"seite": "nein",
+"start": "2026-12-16 04:47"
+},
+"KXHORMUZWEEKLY-26DEC20-T17": {
+"antwort": "Above 17",
+"event": "Traffic through the Strait of Hormuz? (12/14 - 12/20)",
+"event_ticker": "KXHORMUZWEEKLY-26DEC20",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 17 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026?",
+"gekauft": {
+"24h:5": "2026-12-16 04:47"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-22T15:00",
+"seite": "ja",
+"start": "2026-12-16 04:47"
+},
 "KXJPNCPIYOY-26DEC17-T2.3": {
 "antwort": "Above 2.3%",
 "event": "Japan inflation rate YoY for November",
@@ -340,6 +386,34 @@
 "schliesst": "2026-12-17T23:29",
 "seite": "ja",
 "start": "2026-12-14 11:43"
+},
+"KXNDAAHOUSE-26DEC-26DEC19": {
+"antwort": "Before Dec 19, 2026",
+"event": "When will the FY2027 NDAA pass the House again?",
+"event_ticker": "KXNDAAHOUSE-26DEC",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the National Defense Authorization Act for Fiscal Year 2027 pass the House before Dec 19, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-19T04:59",
+"seite": "nein",
+"start": "2026-12-16 04:47"
+},
+"KXNETFLIXRANKMOVIEGLOBAL2-26DEC21-DRS": {
+"antwort": "Dr. Seuss' The Grinch",
+"event": "#2 Global Netflix Movie this week?",
+"event_ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC21",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Dr. Seuss' The Grinch be #2 Global Netflix Movie on Dec 21, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-22T04:59",
+"seite": "nein",
+"start": "2026-12-16 04:47"
 },
 "KXOPENSOURCESHARE-26DEC17-T52.0": {
 "antwort": "Above 52.0%",
@@ -355,6 +429,36 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXPANAMAWEEKLY-26DEC20-T193": {
+"antwort": "Above 193",
+"event": "Traffic through the Panama Canal? (12/14 - 12/20)",
+"event_ticker": "KXPANAMAWEEKLY-26DEC20",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 193 transit calls through the Panama Canal from Dec 14, 2026 to Dec 20, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-22T15:00",
+"seite": "ja",
+"start": "2026-12-16 04:47"
+},
+"KXPANAMAWEEKLY-26DEC20-T197": {
+"antwort": "Above 197",
+"event": "Traffic through the Panama Canal? (12/14 - 12/20)",
+"event_ticker": "KXPANAMAWEEKLY-26DEC20",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 197 transit calls through the Panama Canal from Dec 14, 2026 to Dec 20, 2026?",
+"gekauft": {
+"24h:5": "2026-12-16 04:47"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-22T15:00",
+"seite": "nein",
+"start": "2026-12-16 04:47"
+},
 "KXPJMWESTW-11DEC26-T40": {
 "antwort": "Above $40/MWh",
 "event": "PJM Western Hub average real-time power price (Week 51)",
@@ -368,6 +472,25 @@
 "schliesst": "2026-12-18T21:59",
 "seite": "ja",
 "start": "2026-12-14 11:47"
+},
+"KXRT-AVE-50": {
+"antwort": "Above 50",
+"event": "Avengers: Doomsday: Rotten Tomatoes score",
+"event_ticker": "KXRT-AVE",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Avengers: Doomsday Rotten Tomatoes score?",
+"gekauft": {
+"24h:1": "2026-12-16 04:47",
+"24h:2": "2026-12-16 04:47",
+"24h:3": "2026-12-16 04:47",
+"24h:5": "2026-12-16 04:47"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "nein",
+"start": "2026-12-16 04:47"
 },
 "KXRT-AVE-60": {
 "antwort": "Above 60",
@@ -426,12 +549,42 @@
 "fertig": false,
 "frage": "Dune: Part Three Rotten Tomatoes score?",
 "gekauft": {
+"24h:2": "2026-12-16 04:47",
+"24h:3": "2026-12-16 04:47",
 "24h:5": "2026-12-15 10:11"
 },
 "kategorie": "Entertainment",
 "schliesst": "2026-12-21T15:00",
 "seite": "nein",
 "start": "2026-12-15 10:11"
+},
+"KXSPACEXSTARSHIP-16-26DEC22": {
+"antwort": "Before Dec 22, 2026",
+"event": "SpaceX Starship 16th launch?",
+"event_ticker": "KXSPACEXSTARSHIP-16",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will SpaceX launch another Starship before Dec 22, 2026?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2026-12-22T05:59",
+"seite": "ja",
+"start": "2026-12-16 04:47"
+},
+"KXSUEZWEEKLY-26DEC20-T305": {
+"antwort": "Above 305",
+"event": "Traffic through the Suez Canal? (12/14 - 12/20)",
+"event_ticker": "KXSUEZWEEKLY-26DEC20",
+"fav0": 67.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 305 transit calls through the Suez Canal from Dec 14, 2026 to Dec 20, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-22T15:00",
+"seite": "ja",
+"start": "2026-12-16 04:47"
 },
 "KXTRUMPNOMNUM-26DEC13-T1": {
 "antwort": "At least 1",
@@ -456,6 +609,7 @@
 "fertig": false,
 "frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6 between Dec 14, 2026 and Dec 20, 2026?",
 "gekauft": {
+"24h:3": "2026-12-16 04:47",
 "24h:5": "2026-12-15 10:11"
 },
 "kategorie": "Politics",
@@ -490,6 +644,34 @@
 "schliesst": "2026-12-21T04:59",
 "seite": "nein",
 "start": "2026-12-15 10:11"
+},
+"KXVHAPRPOTUS-26DEC18-B36.1": {
+"antwort": "36.0-36.2%",
+"event": "Trump's VoteHub approval rating on Dec 18, 2026?",
+"event_ticker": "KXVHAPRPOTUS-26DEC18",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Donald Trump's VoteHub approval polling average be between 36.0 and 36.2 at 10:00 AM ET on Dec 18, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-18T14:59",
+"seite": "nein",
+"start": "2026-12-16 04:47"
+},
+"KXVHAPRPOTUS-26DEC18-B36.7": {
+"antwort": "36.6-36.8%",
+"event": "Trump's VoteHub approval rating on Dec 18, 2026?",
+"event_ticker": "KXVHAPRPOTUS-26DEC18",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Donald Trump's VoteHub approval polling average be between 36.6 and 36.8 at 10:00 AM ET on Dec 18, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-18T14:59",
+"seite": "nein",
+"start": "2026-12-16 04:47"
 }
 }
 }
