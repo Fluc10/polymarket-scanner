@@ -89,7 +89,10 @@
 "fav0": 74.3,
 "fertig": false,
 "frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-16 15:56",
+"24h:5": "2026-12-16 15:56"
+},
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-16 02:42"
@@ -102,7 +105,9 @@
 "fav0": 72.5,
 "fertig": false,
 "frage": "Will Yoshinori Yamaguchi win the 2026 Saga gubernatorial election?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-16 15:56"
+},
 "kategorie": "Japan",
 "seite": "ja",
 "start": "2026-12-14 06:47"
