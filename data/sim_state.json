@@ -17,6 +17,19 @@
 "seite": "nein",
 "start": "2026-12-16 02:42"
 },
+"5730953": {
+"antwort": "$46B",
+"enddatum": "2026-12-23T23:00",
+"event": "Will Micron Q1 DRAM revenue be above __?",
+"event_slug": "will-micron-q1-dram-revenue-be-above",
+"fav0": 66.5,
+"fertig": false,
+"frage": "Will Micron Q1 DRAM revenue be above $46B?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-17 00:40"
+},
 "5730959": {
 "antwort": "-1.5% to 0%",
 "enddatum": "2026-12-23T14:30",
@@ -182,6 +195,7 @@
 "fertig": false,
 "frage": "Next Claude Opus (5.6+) released by December 22, 2026?",
 "gekauft": {
+"24h:3": "2026-12-17 03:14",
 "24h:5": "2026-12-16 23:02"
 },
 "kategorie": "AI",
@@ -219,6 +233,19 @@
 "seite": "nein",
 "start": "2026-12-16 02:42"
 },
+"7751770": {
+"antwort": "2.9-3.0%",
+"enddatum": "2026-12-24T00:00",
+"event": "November Unemployment Rate - Mexico",
+"event_slug": "november-unemployment-rate-mexico",
+"fav0": 70.0,
+"fertig": false,
+"frage": "Will Mexico’s November unemployment rate be between 2.9% and 3.0%?",
+"gekauft": {},
+"kategorie": "Mexico",
+"seite": "nein",
+"start": "2026-12-17 00:40"
+},
 "7752859": {
 "antwort": "Bucky Barnes",
 "enddatum": "2026-12-19T04:59",
@@ -231,5 +258,21 @@
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-16 02:42"
+},
+"7833026": {
+"antwort": "December 21, 2026",
+"enddatum": "2026-12-22T04:59",
+"event": "SpaceX Starship Flight Test 16?",
+"event_slug": "spacex-starship-flight-test-16",
+"fav0": 74.5,
+"fertig": false,
+"frage": "Will SpaceX Starship Flight Test 16 launch by December 21, 2026?",
+"gekauft": {
+"24h:3": "2026-12-17 03:14",
+"24h:5": "2026-12-17 03:14"
+},
+"kategorie": "SpaceX",
+"seite": "ja",
+"start": "2026-12-17 00:40"
 }
 }
