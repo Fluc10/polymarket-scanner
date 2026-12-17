@@ -877,3 +877,41 @@ erfasst_am,plattform,markt_id,event_id,event,antwort,enddatum,url,erster_mid,ers
 2026-12-15 12:38,polymarket,7829798,1563965,PGL Bucharest 2027 Winner,Other,2027-01-25,https://polymarket.com/event/pgl-bucharest-2027-winner,50.0,,,0.0,neu
 2026-12-16 06:57,polymarket,7846513,1524422,CS2 Offseason: kyousuke Next Team,FaZe,2027-01-01,https://polymarket.com/event/cs2-offseason-kyousuke-next-team-1796663316168,29.0,3.0,55.0,0.0,neu
 2026-12-16 06:57,polymarket,7846514,1524422,CS2 Offseason: kyousuke Next Team,Aurora,2027-01-01,https://polymarket.com/event/cs2-offseason-kyousuke-next-team-1796663316168,29.0,3.0,55.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-CRR,KXCOD-MI27,Call of Duty League Major I Champion,Carolina Royal Ravens,2027-03-01,https://kalshi.com/markets/kxcod,49.0,1.0,97.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-C9NY,KXCOD-MI27,Call of Duty League Major I Champion,Cloud9 New York,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-FAZ,KXCOD-MI27,Call of Duty League Major I Champion,FaZe Vegas,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-HOU,KXCOD-MI27,Call of Duty League Major I Champion,Houston Empire,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-LAT,KXCOD-MI27,Call of Duty League Major I Champion,Los Angeles Thieves,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-M80,KXCOD-MI27,Call of Duty League Major I Champion,M80 Boston,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-MH,KXCOD-MI27,Call of Duty League Major I Champion,Miami Heretics,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-TEX,KXCOD-MI27,Call of Duty League Major I Champion,OpTic Texas,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-PAR,KXCOD-MI27,Call of Duty League Major I Champion,Paris Gentle Mates,2027-03-01,https://kalshi.com/markets/kxcod,58.5,20.0,97.0,0.34,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-RIYF,KXCOD-MI27,Call of Duty League Major I Champion,Riyadh Falcons,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-TOR,KXCOD-MI27,Call of Duty League Major I Champion,Toronto KOI,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXCOD-MI27-VAN,KXCOD-MI27,Call of Duty League Major I Champion,Vancouver Surge,2027-03-01,https://kalshi.com/markets/kxcod,48.5,1.0,96.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-100T,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,100 Thieves,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-G2,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,G2 Esports,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-KRU,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,KRÜ Esports,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-LEV,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,LEVIATÁN,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-LOUD,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,LOUD,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-MIBR,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,MIBR,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-NRG,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,NRG,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-SEN,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,Sentinels,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-SR,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,Shopify Rebellion Black,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-2GAME,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,2Game Esports,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-9Z,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,9z Globant,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-YFP,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,YFP,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-ELE,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,ELEVATE,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOAM27-LEO,KXVALORANT-KOAM27,VCT Americas Kickoff Champion,LEONES,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-BBL,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,BBL Esports,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-FNC,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,FNATIC,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-FUT,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,FUT Esports,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-GM,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Gentle Mates,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-KC,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Karmine Corp,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-TH,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Team Heretics,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-TL,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Team Liquid,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-VIT,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Team Vitality,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-BAR,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Barça eSports,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-MDR,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Mandatory,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-MMM,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Mix My Miks,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-GS,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Galatasaray Esports,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
