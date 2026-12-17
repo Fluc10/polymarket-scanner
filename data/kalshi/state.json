@@ -6,7 +6,7 @@
 "event_ticker": "KX30YMORTW-26DEC17",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.13%?",
 "gekauft": {
 "2-5d:1": "2026-12-14 11:43",
@@ -29,7 +29,7 @@
 "event_ticker": "KX30YMORTW-26DEC17",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.16%?",
 "gekauft": {
 "2-5d:1": "2026-12-14 11:47",
@@ -534,6 +534,20 @@
 "seite": "nein",
 "start": "2026-12-17 16:44"
 },
+"KXNFLFFWEEKTOP-2026W15QBT5-ARICHARDSON5": {
+"antwort": "Anthony Richardson Sr.",
+"event": "QB Fantasy Football Week 15 Top 5?",
+"event_ticker": "KXNFLFFWEEKTOP-2026W15QBT5",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Anthony Richardson Sr.: Top 5 QB in fantasy points for Week 15?",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2026-12-22T04:59",
+"seite": "nein",
+"start": "2026-12-17 21:23"
+},
 "KXOPENSOURCESHARE-26DEC17-T52.0": {
 "antwort": "Above 52.0%",
 "event": "Open vs. Closed Token Volume (open weights share) in Dec 16, 2026",
@@ -607,6 +621,27 @@
 "schliesst": "2026-12-18T21:59",
 "seite": "ja",
 "start": "2026-12-14 11:47"
+},
+"KXRT-AVE-38": {
+"antwort": "Above 38",
+"event": "Avengers: Doomsday: Rotten Tomatoes score",
+"event_ticker": "KXRT-AVE",
+"fav0": 71.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Avengers: Doomsday Rotten Tomatoes score?",
+"gekauft": {
+"2-5d:2": "2026-12-17 21:23",
+"2-5d:3": "2026-12-17 21:23",
+"2-5d:5": "2026-12-17 21:23",
+"24h:2": "2026-12-17 21:23",
+"24h:3": "2026-12-17 21:23",
+"24h:5": "2026-12-17 21:23"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "ja",
+"start": "2026-12-17 21:23"
 },
 "KXRT-AVE-41": {
 "antwort": "Above 41",
@@ -819,6 +854,7 @@
 "fertig": false,
 "frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6 between Dec 14, 2026 and Dec 20, 2026?",
 "gekauft": {
+"2-5d:5": "2026-12-17 21:23",
 "24h:3": "2026-12-16 04:47",
 "24h:5": "2026-12-15 10:11"
 },
