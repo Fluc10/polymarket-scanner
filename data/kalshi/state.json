@@ -145,6 +145,20 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXBBSINGLE-26DEC26FEL-51T74": {
+"antwort": "Rank 51 to 74",
+"event": "\"Feliz Navidad\" · Billboard Hot 100 rank (Dec 26, 2026)",
+"event_ticker": "KXBBSINGLE-26DEC26FEL",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"Feliz Navidad\" rank No. 51–74 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "nein",
+"start": "2026-12-17 10:10"
+},
 "KXCBDCOLOMBIA-26DEC18-H25": {
 "antwort": "Hike 1-25bps",
 "event": "Colombia rate decision in December",
@@ -172,7 +186,7 @@
 "event_ticker": "KXCBDPHILIPPINES-26DEC17",
 "fav0": 72.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Bangko Sentral ng Pilipinas hike 1-25bps at the December Meeting of the Monetary Board on the Monetary Policy Stance?",
 "gekauft": {},
 "kategorie": "Economics",
@@ -436,11 +450,27 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will Dr. Seuss' The Grinch be #2 Global Netflix Movie on Dec 21, 2026?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-17 10:10"
+},
 "kategorie": "Entertainment",
 "schliesst": "2026-12-22T04:59",
 "seite": "nein",
 "start": "2026-12-16 04:47"
+},
+"KXNETFLIXRANKMOVIERUNNERUP-26DEC21-GIV": {
+"antwort": "Give Me Some Sugah",
+"event": "#2 US Netflix Movie this week?",
+"event_ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC21",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Give Me Some Sugah be #2 US Netflix Movie on Dec 21, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-22T04:59",
+"seite": "nein",
+"start": "2026-12-17 10:10"
 },
 "KXOPENSOURCESHARE-26DEC17-T52.0": {
 "antwort": "Above 52.0%",
@@ -601,6 +631,7 @@
 "fertig": false,
 "frage": "Dune: Part Three Rotten Tomatoes score?",
 "gekauft": {
+"2-5d:1": "2026-12-17 10:10",
 "2-5d:2": "2026-12-16 23:09",
 "2-5d:3": "2026-12-16 23:09",
 "2-5d:5": "2026-12-16 23:09"
@@ -657,6 +688,20 @@
 "schliesst": "2026-12-22T15:00",
 "seite": "ja",
 "start": "2026-12-16 04:47"
+},
+"KXTOPALBUM-26DEC26-MER": {
+"antwort": "Merry Christmas",
+"event": "#1 on the Billboard 200 chart for the Week of Dec 26, 2026?",
+"event_ticker": "KXTOPALBUM-26DEC26",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Merry Christmas be #1 on the Billboard 200 during the week of Dec 26, 2026",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T04:59",
+"seite": "nein",
+"start": "2026-12-17 10:10"
 },
 "KXTRUMPNOMNUM-26DEC13-T1": {
 "antwort": "At least 1",
