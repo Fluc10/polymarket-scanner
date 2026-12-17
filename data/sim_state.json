@@ -243,8 +243,10 @@
 "fertig": false,
 "frage": "Will MrBeast's next video get between 60 and 70 million views on week 1?",
 "gekauft": {
+"2-5d:2": "2026-12-17 21:11",
 "2-5d:3": "2026-12-17 16:31",
 "2-5d:5": "2026-12-17 16:31",
+"24h:2": "2026-12-17 21:11",
 "24h:3": "2026-12-17 16:31",
 "24h:5": "2026-12-17 16:31"
 },
@@ -328,5 +330,31 @@
 "kategorie": "SpaceX",
 "seite": "ja",
 "start": "2026-12-17 00:40"
+},
+"7862618": {
+"antwort": "355m-365m",
+"enddatum": "2026-12-20T12:00",
+"event": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
+"event_slug": "avengers-doomsday-opening-weekend-box-office-tighter-brackets",
+"fav0": 65.0,
+"fertig": false,
+"frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 355m and 365m?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-17 19:26"
+},
+"7867875": {
+"antwort": "Bad Day",
+"enddatum": "2026-12-23T04:59",
+"event": "What will be the top global Netflix movie this week? (December 22)",
+"event_slug": "what-will-be-the-top-global-netflix-movie-this-week-december-22",
+"fav0": 75.0,
+"fertig": false,
+"frage": "Will \"Bad Day\" be the top global Netflix movie this week?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "ja",
+"start": "2026-12-17 19:26"
 }
 }
