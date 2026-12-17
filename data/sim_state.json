@@ -167,6 +167,8 @@
 "fertig": false,
 "frage": "Will Yoshinori Yamaguchi win the 2026 Saga gubernatorial election?",
 "gekauft": {
+"2-5d:2": "2026-12-17 09:50",
+"2-5d:3": "2026-12-17 09:50",
 "2-5d:5": "2026-12-16 15:56"
 },
 "kategorie": "Japan",
@@ -181,7 +183,11 @@
 "fav0": 72.5,
 "fertig": false,
 "frage": "Will Yukari Yoshida win the 2026 Saga gubernatorial election?",
-"gekauft": {},
+"gekauft": {
+"2-5d:2": "2026-12-17 09:50",
+"2-5d:3": "2026-12-17 09:50",
+"2-5d:5": "2026-12-17 09:50"
+},
 "kategorie": "Japan",
 "seite": "nein",
 "start": "2026-12-14 06:47"
@@ -241,7 +247,11 @@
 "fav0": 70.0,
 "fertig": false,
 "frage": "Will Mexico’s November unemployment rate be between 2.9% and 3.0%?",
-"gekauft": {},
+"gekauft": {
+"24h:2": "2026-12-17 09:50",
+"24h:3": "2026-12-17 09:50",
+"24h:5": "2026-12-17 09:50"
+},
 "kategorie": "Mexico",
 "seite": "nein",
 "start": "2026-12-17 00:40"
