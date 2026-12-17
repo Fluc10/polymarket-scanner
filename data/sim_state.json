@@ -36,7 +36,7 @@
 "event": "General Mills Q2 organic net sales growth?",
 "event_slug": "general-mills-q2-organic-net-sales-growth",
 "fav0": 66.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will General Mills Q2 organic net sales growth be between -1.5% and 0%?",
 "gekauft": {
 "24h:1": "2026-12-16 23:02",
@@ -54,12 +54,25 @@
 "event": "General Mills Q2 organic net sales growth?",
 "event_slug": "general-mills-q2-organic-net-sales-growth",
 "fav0": 74.4,
-"fertig": false,
+"fertig": true,
 "frage": "Will General Mills Q2 organic net sales growth be between 0% and 1.5%?",
 "gekauft": {},
 "kategorie": "KPIs",
 "seite": "nein",
 "start": "2026-12-16 17:39"
+},
+"6439062": {
+"antwort": "340m-360m",
+"enddatum": "2026-12-20T12:00",
+"event": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+"event_slug": "avengers-doomsday-opening-weekend-box-office",
+"fav0": 65.9,
+"fertig": false,
+"frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-17 13:53"
 },
 "6439064": {
 "antwort": "400m+",
@@ -104,6 +117,19 @@
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-16 02:42"
+},
+"7206145": {
+"antwort": "95+",
+"enddatum": "2026-12-21T15:00",
+"event": "\"Dune: Part Three\" Popcornmeter Score?",
+"event_slug": "dune-part-three-popcornmeter-score-20261221",
+"fav0": 70.4,
+"fertig": false,
+"frage": "Will \"Dune: Part Three\" score at least 95 on the Rotten Tomatoes Popcornmeter?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-17 13:53"
 },
 "7491736": {
 "antwort": "<400m",
@@ -207,6 +233,24 @@
 "kategorie": "AI",
 "seite": "nein",
 "start": "2026-12-16 17:39"
+},
+"7726396": {
+"antwort": "60-70M",
+"enddatum": "2026-12-21T04:59",
+"event": "# of views of next MrBeast video on week 1?",
+"event_slug": "of-views-of-next-mrbeast-video-on-week-1-20261210",
+"fav0": 69.0,
+"fertig": false,
+"frage": "Will MrBeast's next video get between 60 and 70 million views on week 1?",
+"gekauft": {
+"2-5d:3": "2026-12-17 16:31",
+"2-5d:5": "2026-12-17 16:31",
+"24h:3": "2026-12-17 16:31",
+"24h:5": "2026-12-17 16:31"
+},
+"kategorie": "MrBeast",
+"seite": "ja",
+"start": "2026-12-17 13:53"
 },
 "7726401": {
 "antwort": "110M+",
