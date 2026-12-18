@@ -915,3 +915,116 @@ erfasst_am,plattform,markt_id,event_id,event,antwort,enddatum,url,erster_mid,ers
 2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-MDR,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Mandatory,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
 2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-MMM,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Mix My Miks,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
 2026-12-17 21:59,kalshi,KXVALORANT-KOEMEA27-GS,KXVALORANT-KOEMEA27,VCT EMEA Kickoff Champion,Galatasaray Esports,2027-02-22,https://kalshi.com/markets/kxvalorant,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-CRR,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,Carolina Royal Ravens,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-C9NY,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,Cloud9 New York,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-FAZ,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,FaZe Vegas,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-HOU,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,Houston Empire,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-LAT,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,Los Angeles Thieves,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-M80,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,M80 Boston,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-MH,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,Miami Heretics,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-TEX,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,OpTic Texas,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-PAR,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,Paris Gentle Mates,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-RIYF,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,Riyadh Falcons,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-TOR,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,Toronto KOI,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCODMAJOR-27-VAN,KXCODMAJOR-27,Which teams will win at least one CDL Major in 2027?,Vancouver Surge,2027-07-05,https://kalshi.com/markets/kxcodmajor,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-GEN,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Gen.G,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-HLE,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Hanwha Life Esports,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-BLG,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Bilibili Gaming,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-T1,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,T1,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-KT,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,KT Rolster,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-DK,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Dplus KIA,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-AL,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Anyone's Legend,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-G2,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,G2 Esports,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-TES,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Top Esports,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-IG,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Invictus Gaming,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-KC,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Karmine Corp,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-LY,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,LYON,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-JDG,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,JD Gaming,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-NIP,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Ninjas in Pyjamas,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-TL,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Team Liquid,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-C9,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Cloud9,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-MKOI,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Movistar KOI,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-TSW,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Team Secret Whales,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-CFO,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,CTBC Flying Oyster,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-MVK,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,MVK Esports,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-LOS,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,LOS,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-FUR,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,FURIA,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-LLL,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,LOUD,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-WB,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Weibo Gaming,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-FOX,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,BNK FEARX,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-FLY,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,FlyQuest,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-WE,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Team WE,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-NS,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Nongshim RedForce,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-BRION,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,HANJIN BRION,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-LGD,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,LGD Gaming,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-GAM,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,GAM Esports,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-DCG,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Deep Cross Gaming,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-VIT,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Team Vitality,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-SEN,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Sentinels,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-SHG,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,SoftBank Hawks Gaming,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-RED,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,RED Canids Kalunga,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-LNG,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Suzhou LNG Esports,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-FNC,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Fnatic,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-KEYD,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Keyd Stars,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOLQUALIFIERS-27WORLDSSWISS-SR,KXLOLQUALIFIERS-27WORLDSSWISS,Worlds 2027 Swiss Stage qualifiers,Shopify Rebellion,2027-11-05,https://kalshi.com/markets/kxlolqualifiers,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-CR,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,Crazy Raccoon,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-FS,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,FULL SENSE,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-GAM,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,GAM Esports,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-GENG,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,Gen.G,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-PR,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,Paper Rex,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-RRQ,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,Rex Regum Qeon,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-T1,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,T1,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-ZETA,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,ZETA DIVISION,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-VAR,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,VARREL,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-QTD,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,QT DIG∞,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-XE,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,Xipto Esports,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-MEA,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,MeatZn,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-RXS,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,Revenant XSpark,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-KRY,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,Kryon Esports,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXVALORANT-KOPAC27-SPE,KXVALORANT-KOPAC27,VCT Pacific Kickoff Champion,Sharper Esports,2027-02-15,https://kalshi.com/markets/kxvalorant,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-GEN,KXLOL-WORLDS27,Worlds 2027 Champion,Gen.G,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-HLE,KXLOL-WORLDS27,Worlds 2027 Champion,Hanwha Life Esports,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-BLG,KXLOL-WORLDS27,Worlds 2027 Champion,Bilibili Gaming,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-T1,KXLOL-WORLDS27,Worlds 2027 Champion,T1,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-KT,KXLOL-WORLDS27,Worlds 2027 Champion,KT Rolster,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-DK,KXLOL-WORLDS27,Worlds 2027 Champion,Dplus KIA,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-AL,KXLOL-WORLDS27,Worlds 2027 Champion,Anyone's Legend,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-G2,KXLOL-WORLDS27,Worlds 2027 Champion,G2 Esports,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-TES,KXLOL-WORLDS27,Worlds 2027 Champion,Top Esports,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-IG,KXLOL-WORLDS27,Worlds 2027 Champion,Invictus Gaming,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-KC,KXLOL-WORLDS27,Worlds 2027 Champion,Karmine Corp,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-LY,KXLOL-WORLDS27,Worlds 2027 Champion,LYON,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-JDG,KXLOL-WORLDS27,Worlds 2027 Champion,JD Gaming,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-NIP,KXLOL-WORLDS27,Worlds 2027 Champion,Ninjas in Pyjamas,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-TL,KXLOL-WORLDS27,Worlds 2027 Champion,Team Liquid,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-C9,KXLOL-WORLDS27,Worlds 2027 Champion,Cloud9,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-MKOI,KXLOL-WORLDS27,Worlds 2027 Champion,Movistar KOI,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-TSW,KXLOL-WORLDS27,Worlds 2027 Champion,Team Secret Whales,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-CFO,KXLOL-WORLDS27,Worlds 2027 Champion,CTBC Flying Oyster,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-MVK,KXLOL-WORLDS27,Worlds 2027 Champion,MVK Esports,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-LOS,KXLOL-WORLDS27,Worlds 2027 Champion,LOS,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-FUR,KXLOL-WORLDS27,Worlds 2027 Champion,FURIA,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-LLL,KXLOL-WORLDS27,Worlds 2027 Champion,LOUD,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-WB,KXLOL-WORLDS27,Worlds 2027 Champion,Weibo Gaming,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-FOX,KXLOL-WORLDS27,Worlds 2027 Champion,BNK FEARX,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-FLY,KXLOL-WORLDS27,Worlds 2027 Champion,FlyQuest,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-WE,KXLOL-WORLDS27,Worlds 2027 Champion,Team WE,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-NS,KXLOL-WORLDS27,Worlds 2027 Champion,Nongshim RedForce,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-BRION,KXLOL-WORLDS27,Worlds 2027 Champion,HANJIN BRION,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXLOL-WORLDS27-LGD,KXLOL-WORLDS27,Worlds 2027 Champion,LGD Gaming,2027-12-15,https://kalshi.com/markets/kxlol,50.0,1.0,99.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-TS,KXCS2-PGLBUC27,PGL Bucharest Champion,Team Spirit,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-LGC,KXCS2-PGLBUC27,PGL Bucharest Champion,Legacy,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-VIT,KXCS2-PGLBUC27,PGL Bucharest Champion,Team Vitality,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-MOUZ,KXCS2-PGLBUC27,PGL Bucharest Champion,MOUZ,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-G2,KXCS2-PGLBUC27,PGL Bucharest Champion,G2 Esports,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-FAL,KXCS2-PGLBUC27,PGL Bucharest Champion,Team Falcons,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-FURIA,KXCS2-PGLBUC27,PGL Bucharest Champion,FURIA,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-FUT,KXCS2-PGLBUC27,PGL Bucharest Champion,FUT Esports,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-AUR,KXCS2-PGLBUC27,PGL Bucharest Champion,Aurora Gaming,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-AST,KXCS2-PGLBUC27,PGL Bucharest Champion,Astralis,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-BB,KXCS2-PGLBUC27,PGL Bucharest Champion,BetBoom Team,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-MIBR,KXCS2-PGLBUC27,PGL Bucharest Champion,MIBR,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-B8,KXCS2-PGLBUC27,PGL Bucharest Champion,B8,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-NEMI,KXCS2-PGLBUC27,PGL Bucharest Champion,Nemiga Gaming,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-BBL,KXCS2-PGLBUC27,PGL Bucharest Champion,BBL Esports,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
+2026-12-18 01:28,kalshi,KXCS2-PGLBUC27-APOGEE,KXCS2-PGLBUC27,PGL Bucharest Champion,Betclic Apogee Esports,2027-02-08,https://kalshi.com/markets/kxcs2,49.5,1.0,98.0,0.0,neu
