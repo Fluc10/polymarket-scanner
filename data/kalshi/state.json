@@ -71,7 +71,7 @@
 "event_ticker": "KXACTBLUETOP-26DEC18",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Alexandria Ocasio-Cortez be the top ActBlue fundraiser on Dec 18 at 10:00 AM ET?",
 "gekauft": {
 "2-5d:2": "2026-12-14 11:43",
@@ -92,7 +92,7 @@
 "event_ticker": "KXACTBLUETOP-26DEC18",
 "fav0": 75.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Gina Hinojosa be the top ActBlue fundraiser on Dec 18 at 10:00 AM ET?",
 "gekauft": {
 "2-5d:5": "2026-12-14 11:43",
@@ -173,13 +173,27 @@
 "seite": "nein",
 "start": "2026-12-17 10:10"
 },
+"KXBBSINGLE-26DEC26FEL-7T10": {
+"antwort": "Rank 7 to 10",
+"event": "\"Feliz Navidad\" · Billboard Hot 100 rank (Dec 26, 2026)",
+"event_ticker": "KXBBSINGLE-26DEC26FEL",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"Feliz Navidad\" rank No. 7–10 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-21T15:00",
+"seite": "nein",
+"start": "2026-12-18 19:04"
+},
 "KXCBDCOLOMBIA-26DEC18-H25": {
 "antwort": "Hike 1-25bps",
 "event": "Colombia rate decision in December",
 "event_ticker": "KXCBDCOLOMBIA-26DEC18",
 "fav0": 67.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the Banco de la República hike 1-25bps at the December Policy Rate Meeting?",
 "gekauft": {
 "2-5d:2": "2026-12-14 11:43",
@@ -571,7 +585,10 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Anthony Richardson Sr.: Top 5 QB in fantasy points for Week 15?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-18 19:04",
+"24h:5": "2026-12-18 19:04"
+},
 "kategorie": "Sports",
 "schliesst": "2026-12-22T04:59",
 "seite": "nein",
@@ -585,7 +602,10 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Jordan Love: Top 5 QB in fantasy points for Week 15?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-18 19:04",
+"24h:5": "2026-12-18 19:04"
+},
 "kategorie": "Sports",
 "schliesst": "2026-12-22T04:59",
 "seite": "nein",
@@ -970,7 +990,7 @@
 "event_ticker": "KXVHAPRPOTUS-26DEC18",
 "fav0": 65.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Donald Trump's VoteHub approval polling average be between 36.0 and 36.2 at 10:00 AM ET on Dec 18, 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -984,7 +1004,7 @@
 "event_ticker": "KXVHAPRPOTUS-26DEC18",
 "fav0": 73.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Donald Trump's VoteHub approval polling average be between 36.6 and 36.8 at 10:00 AM ET on Dec 18, 2026?",
 "gekauft": {},
 "kategorie": "Politics",
