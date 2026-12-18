@@ -278,7 +278,11 @@
 "fav0": 67.5,
 "fertig": false,
 "frage": "Will Japan’s November 2026 unemployment rate be 2.5%?",
-"gekauft": {},
+"gekauft": {
+"24h:2": "2026-12-18 18:52",
+"24h:3": "2026-12-18 18:52",
+"24h:5": "2026-12-18 18:52"
+},
 "kategorie": "Japan",
 "seite": "nein",
 "start": "2026-12-18 13:29"
