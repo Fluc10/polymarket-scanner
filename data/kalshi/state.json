@@ -208,6 +208,20 @@
 "seite": "ja",
 "start": "2026-12-14 11:47"
 },
+"KXCLAUDE-SONNET56-26DEC25": {
+"antwort": "Before Dec 25, 2026",
+"event": "When will Anthropic release Sonnet 5.6+?",
+"event_ticker": "KXCLAUDE-SONNET56",
+"fav0": 67.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Anthropic release Sonnet 5.6 or higher before Dec 25, 2026?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2026-12-25T04:59",
+"seite": "nein",
+"start": "2026-12-18 14:06"
+},
 "KXCONTCLAIMS-26DEC17-T1690": {
 "antwort": "At least 1690K",
 "event": "Continuing jobless claims for the week ending December 5, 2026",
@@ -563,6 +577,20 @@
 "seite": "nein",
 "start": "2026-12-17 21:23"
 },
+"KXNFLFFWEEKTOP-2026W15QBT5-JLOVE10": {
+"antwort": "Jordan Love",
+"event": "QB Fantasy Football Week 15 Top 5?",
+"event_ticker": "KXNFLFFWEEKTOP-2026W15QBT5",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Jordan Love: Top 5 QB in fantasy points for Week 15?",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2026-12-22T04:59",
+"seite": "nein",
+"start": "2026-12-18 14:06"
+},
 "KXOPENSOURCESHARE-26DEC17-T52.0": {
 "antwort": "Above 52.0%",
 "event": "Open vs. Closed Token Volume (open weights share) in Dec 16, 2026",
@@ -820,6 +848,20 @@
 "seite": "ja",
 "start": "2026-12-16 04:47"
 },
+"KXTAIWANSTRAITWEEKLY-26DEC20-T1550": {
+"antwort": "Above 1,550",
+"event": "Traffic through the Taiwan Strait? (12/14 - 12/20)",
+"event_ticker": "KXTAIWANSTRAITWEEKLY-26DEC20",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 1550 transit calls through the Taiwan Strait from Dec 14, 2026 to Dec 20, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-22T15:00",
+"seite": "nein",
+"start": "2026-12-18 14:06"
+},
 "KXTGAW-26DEC21-T900": {
 "antwort": "Above $900 billion",
 "event": "US Treasury cash balance on December 18, 2026",
@@ -847,6 +889,20 @@
 "schliesst": "2026-12-21T04:59",
 "seite": "nein",
 "start": "2026-12-17 10:10"
+},
+"KXTRUMPGOLFD-26DEC18-NONE": {
+"antwort": "Not this weekend (Dec 18-20)",
+"event": "When will Trump golf this weekend? (12/18-12/20)",
+"event_ticker": "KXTRUMPGOLFD-26DEC18",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Trump not golf from Dec 18, 2026 to Dec 20, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-22T14:59",
+"seite": "nein",
+"start": "2026-12-18 14:06"
 },
 "KXTRUMPNOMNUM-26DEC13-T1": {
 "antwort": "At least 1",
