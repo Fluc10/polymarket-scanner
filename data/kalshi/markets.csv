@@ -223,3 +223,5 @@ erfasst_am,ticker,event_ticker,series_ticker,event,frage,antwort,kategorie,schli
 2026-12-17 21:23,KXRT-AVE-37,KXRT-AVE,KXRT,Avengers: Doomsday: Rotten Tomatoes score,Avengers: Doomsday Rotten Tomatoes score?,Above 37,Entertainment,2026-12-21T15:00,80933,83.5,quadratic,1.0
 2026-12-17 21:23,KXRT-AVE-38,KXRT-AVE,KXRT,Avengers: Doomsday: Rotten Tomatoes score,Avengers: Doomsday Rotten Tomatoes score?,Above 38,Entertainment,2026-12-21T15:00,53293,71.0,quadratic,1.0
 2026-12-17 21:23,KXRT-AVE-39,KXRT-AVE,KXRT,Avengers: Doomsday: Rotten Tomatoes score,Avengers: Doomsday Rotten Tomatoes score?,Above 39,Entertainment,2026-12-21T15:00,35741,62.5,quadratic,1.0
+2026-12-18 00:49,KXTOKENUSE-26DEC21-T327,KXTOKENUSE-26DEC21,KXTOKENUSE,"OpenRouter token usage in Dec 14–20, 2026","Will OpenRouter token usage for Dec 14–20, 2026 be above 327T tokens?",Above 327T tokens,Science and Technology,2026-12-21T04:59,511,62.5,quadratic,1.0
+2026-12-18 00:49,KXAAAGASW-26DEC21-3.3500,KXAAAGASW-26DEC21,KXAAAGASW,US gas prices this week,Will average **gas prices** be above $3.3500?,Above 3.3500,Economics,2026-12-21T04:59,2319,19.0,quadratic,1.0

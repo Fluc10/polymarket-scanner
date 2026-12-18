@@ -422,7 +422,7 @@
 "event_ticker": "KXJPNCPIYOY-26DEC17",
 "fav0": 75.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Japan's annual inflation rate for November 2026 be above 2.3%?",
 "gekauft": {},
 "kategorie": "Economics",
@@ -631,9 +631,11 @@
 "fertig": false,
 "frage": "Avengers: Doomsday Rotten Tomatoes score?",
 "gekauft": {
+"2-5d:1": "2026-12-18 00:49",
 "2-5d:2": "2026-12-17 21:23",
 "2-5d:3": "2026-12-17 21:23",
 "2-5d:5": "2026-12-17 21:23",
+"24h:1": "2026-12-18 00:49",
 "24h:2": "2026-12-17 21:23",
 "24h:3": "2026-12-17 21:23",
 "24h:5": "2026-12-17 21:23"
