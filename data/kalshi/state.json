@@ -145,6 +145,20 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXALBUMSTREAMS-ETE26DEC17-30.0M": {
+"antwort": "Above 30M",
+"event": "the eternal sunshine tour live: First Week Streams",
+"event_ticker": "KXALBUMSTREAMS-ETE26DEC17",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the eternal sunshine tour live by Ariana Grande have above 30000000 streams during the December 11, 2026 - December 17, 2026 tracking week?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-20T15:00",
+"seite": "ja",
+"start": "2026-12-18 06:48"
+},
 "KXBBSINGLE-26DEC26FEL-51T74": {
 "antwort": "Rank 51 to 74",
 "event": "\"Feliz Navidad\" · Billboard Hot 100 rank (Dec 26, 2026)",
@@ -217,6 +231,7 @@
 "fertig": false,
 "frage": "Will Diesel Price on December 21, 2026 be above $5.04?",
 "gekauft": {
+"2-5d:2": "2026-12-18 06:48",
 "2-5d:3": "2026-12-16 16:09",
 "2-5d:5": "2026-12-16 16:09",
 "24h:3": "2026-12-15 10:11",
