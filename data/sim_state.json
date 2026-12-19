@@ -221,6 +221,22 @@
 "seite": "nein",
 "start": "2026-12-14 06:47"
 },
+"7681484": {
+"antwort": "December 25",
+"enddatum": "2026-12-26T04:59",
+"event": "Next Claude Opus (5.6+) released by...?",
+"event_slug": "next-claude-opus-released-byptptpt-20260923144500000",
+"fav0": 65.5,
+"fertig": false,
+"frage": "Next Claude Opus (5.6+) released by December 25, 2026?",
+"gekauft": {
+"24h:3": "2026-12-19 14:07",
+"24h:5": "2026-12-19 14:07"
+},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2026-12-19 12:51"
+},
 "7681491": {
 "antwort": "December 22",
 "enddatum": "2026-12-23T04:59",
@@ -305,6 +321,24 @@
 "seite": "nein",
 "start": "2026-12-16 02:42"
 },
+"7745903": {
+"antwort": "December 25, 2026",
+"enddatum": "2026-12-26T04:59",
+"event": "US-Iran effective ceasefire continues through...?",
+"event_slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+"fav0": 74.5,
+"fertig": false,
+"frage": "US x Iran effective ceasefire continues through December 25, 2026?",
+"gekauft": {
+"24h:1": "2026-12-19 14:07",
+"24h:2": "2026-12-19 14:07",
+"24h:3": "2026-12-19 14:07",
+"24h:5": "2026-12-19 14:07"
+},
+"kategorie": "Iran",
+"seite": "ja",
+"start": "2026-12-19 12:51"
+},
 "7751770": {
 "antwort": "2.9-3.0%",
 "enddatum": "2026-12-24T00:00",
@@ -379,5 +413,18 @@
 "kategorie": "Movies",
 "seite": "ja",
 "start": "2026-12-17 19:26"
+},
+"7867887": {
+"antwort": "Dr. Seuss' The Grinch",
+"enddatum": "2026-12-23T04:59",
+"event": "What will be the top US Netflix movie this week? (December 22)",
+"event_slug": "what-will-be-the-top-us-netflix-movie-this-week-december-22",
+"fav0": 73.5,
+"fertig": false,
+"frage": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-19 12:51"
 }
 }
