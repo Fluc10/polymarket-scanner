@@ -623,6 +623,7 @@
 "fertig": false,
 "frage": "Anthony Richardson Sr.: Top 5 QB in fantasy points for Week 15?",
 "gekauft": {
+"2-5d:3": "2026-12-19 02:22",
 "2-5d:5": "2026-12-18 19:04",
 "24h:5": "2026-12-18 19:04"
 },
@@ -640,8 +641,10 @@
 "fertig": false,
 "frage": "Jordan Love: Top 5 QB in fantasy points for Week 15?",
 "gekauft": {
+"2-5d:2": "2026-12-19 02:22",
 "2-5d:3": "2026-12-18 22:54",
 "2-5d:5": "2026-12-18 19:04",
+"24h:2": "2026-12-19 02:22",
 "24h:3": "2026-12-18 22:54",
 "24h:5": "2026-12-18 19:04"
 },
@@ -934,6 +937,20 @@
 "schliesst": "2026-12-21T20:59",
 "seite": "nein",
 "start": "2026-12-17 16:44"
+},
+"KXTOKENUSE-26DEC21-T342": {
+"antwort": "Above 342T tokens",
+"event": "OpenRouter token usage in Dec 14–20, 2026",
+"event_ticker": "KXTOKENUSE-26DEC21",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will OpenRouter token usage for Dec 14–20, 2026 be above 342T tokens?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2026-12-21T04:59",
+"seite": "nein",
+"start": "2026-12-19 02:22"
 },
 "KXTOPALBUM-26DEC26-MER": {
 "antwort": "Merry Christmas",
