@@ -214,7 +214,7 @@
 "event_ticker": "KXBULLETBRAWL-26DEC19",
 "fav0": 75.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Bullet Brawl Winner on Dec 19, 2026: Hikaru Nakamura",
 "gekauft": {},
 "kategorie": "Sports",
@@ -242,7 +242,7 @@
 "event_ticker": "KXBULLETBRAWLTOP-26DEC19T8",
 "fav0": 66.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Bullet Brawl Top 8 Finishers on Dec 19, 2026: Tuan Minh Le",
 "gekauft": {},
 "kategorie": "Sports",
@@ -351,6 +351,22 @@
 "schliesst": "2026-12-16T15:29",
 "seite": "nein",
 "start": "2026-12-14 11:47"
+},
+"KXERCOTHOUW-18DEC26-T30": {
+"antwort": "Above $30/MWh",
+"event": "ERCOT Houston Hub average real-time power price (Week 52)",
+"event_ticker": "KXERCOTHOUW-18DEC26",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "ERCOT Houston Hub average power price above $30/MWh, Week 52?",
+"gekauft": {
+"24h:5": "2026-12-19 22:21"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-25T21:59",
+"seite": "nein",
+"start": "2026-12-19 22:21"
 },
 "KXERCOTNORTHW-11DEC26-T20": {
 "antwort": "Above $20/MWh",
@@ -535,6 +551,29 @@
 "schliesst": "2026-12-22T15:00",
 "seite": "ja",
 "start": "2026-12-16 04:47"
+},
+"KXJOBLESSCLAIMS-26DEC23-190000": {
+"antwort": "At least 190,000",
+"event": "Initial jobless claims for the week ending December 19, 2026",
+"event_ticker": "KXJOBLESSCLAIMS-26DEC23",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "How many initial jobless claims will there be the week ending Dec 19, 2026?",
+"gekauft": {
+"2-5d:1": "2026-12-19 22:21",
+"2-5d:2": "2026-12-19 22:21",
+"2-5d:3": "2026-12-19 22:21",
+"2-5d:5": "2026-12-19 22:21",
+"24h:1": "2026-12-19 22:21",
+"24h:2": "2026-12-19 22:21",
+"24h:3": "2026-12-19 22:21",
+"24h:5": "2026-12-19 22:21"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-23T12:59",
+"seite": "nein",
+"start": "2026-12-19 22:21"
 },
 "KXJPNCPIYOY-26DEC17-T2.3": {
 "antwort": "Above 2.3%",
@@ -950,6 +989,27 @@
 "seite": "ja",
 "start": "2026-12-16 04:47"
 },
+"KXSUEZWEEKLY-26DEC20-T295": {
+"antwort": "Above 295",
+"event": "Traffic through the Suez Canal? (12/14 - 12/20)",
+"event_ticker": "KXSUEZWEEKLY-26DEC20",
+"fav0": 69.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 295 transit calls through the Suez Canal from Dec 14, 2026 to Dec 20, 2026?",
+"gekauft": {
+"2-5d:2": "2026-12-19 22:21",
+"2-5d:3": "2026-12-19 22:21",
+"2-5d:5": "2026-12-19 22:21",
+"24h:2": "2026-12-19 22:21",
+"24h:3": "2026-12-19 22:21",
+"24h:5": "2026-12-19 22:21"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-22T15:00",
+"seite": "nein",
+"start": "2026-12-19 22:21"
+},
 "KXSUEZWEEKLY-26DEC20-T305": {
 "antwort": "Above 305",
 "event": "Traffic through the Suez Canal? (12/14 - 12/20)",
@@ -1068,6 +1128,20 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXTRUMPVH-26DEC25-T36.9": {
+"antwort": "Above 36.9%",
+"event": "Will Trump's approval rating increase this week? (12/18-12/25)",
+"event_ticker": "KXTRUMPVH-26DEC25",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Dec 25, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-25T14:59",
+"seite": "nein",
+"start": "2026-12-19 22:21"
+},
 "KXTSAW-26DEC20-A2.35": {
 "antwort": "Above 2.35 million",
 "event": "TSA avg check-ins from Dec 14 to 20, 2026?",
@@ -1123,6 +1197,23 @@
 "schliesst": "2026-12-18T14:59",
 "seite": "nein",
 "start": "2026-12-16 04:47"
+},
+"KXWTI-26DEC2118-T80.49": {
+"antwort": "Above $80.49",
+"event": "Oil Price (WTI) on Dec 21, 2026?",
+"event_ticker": "KXWTI-26DEC2118",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 80.49 USD/Bbl on Dec 21, 2026?",
+"gekauft": {
+"2-5d:5": "2026-12-19 22:21",
+"24h:5": "2026-12-19 22:21"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-21T23:30",
+"seite": "ja",
+"start": "2026-12-19 22:21"
 },
 "KXYTVIEWSW-DRA26DEC20-14.0M": {
 "antwort": "Above 14M",
