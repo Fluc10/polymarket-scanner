@@ -150,18 +150,11 @@
   "kalshi:KXLOLQUALIFIERS-27WORLDSSWISS-T1": {
    "mid": 85.5,
    "zeit": "2026-12-19 07:49"
+  },
+  "polymarket:7294897": {
+   "mid": 7.0,
+   "zeit": "2026-12-20 17:15"
   }
  },
- "ara_offen": {
-  "7830055": {
-   "anlass": "neu",
-   "event": "pm:1564048",
-   "seit": "2026-12-20 12:02"
-  },
-  "7830064": {
-   "anlass": "neu",
-   "event": "pm:1564047",
-   "seit": "2026-12-20 12:02"
-  }
- }
+ "ara_offen": {}
 }
