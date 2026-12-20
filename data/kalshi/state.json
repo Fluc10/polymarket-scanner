@@ -46,6 +46,25 @@
 "seite": "nein",
 "start": "2026-12-14 11:47"
 },
+"KX30YMORTW-26DEC24-T7.22": {
+"antwort": "Above 7.22%",
+"event": "30-year mortgage rate this week",
+"event_ticker": "KX30YMORTW-26DEC24",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.22%?",
+"gekauft": {
+"2-5d:3": "2026-12-20 22:35",
+"2-5d:5": "2026-12-20 22:35",
+"24h:3": "2026-12-20 22:35",
+"24h:5": "2026-12-20 22:35"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-24T16:59",
+"seite": "nein",
+"start": "2026-12-20 22:35"
+},
 "KXAAAGASW-26DEC21-3.3400": {
 "antwort": "Above 3.3400",
 "event": "US gas prices this week",
@@ -1126,7 +1145,7 @@
 "event_ticker": "KXTOPALBUM-26DEC26",
 "fav0": 67.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Merry Christmas be #1 on the Billboard 200 during the week of Dec 26, 2026",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -1152,6 +1171,25 @@
 "schliesst": "2026-12-27T15:00",
 "seite": "ja",
 "start": "2026-12-20 18:39"
+},
+"KXTRUMPACT-26DEC20-T4": {
+"antwort": "At least 4",
+"event": "How many presidential actions will Trump take this week? (12/20-12/26)",
+"event_ticker": "KXTRUMPACT-26DEC20",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be at least 4 presidential actions in the week of Dec 20, 2026?",
+"gekauft": {
+"24h:1": "2026-12-20 22:35",
+"24h:2": "2026-12-20 22:35",
+"24h:3": "2026-12-20 22:35",
+"24h:5": "2026-12-20 22:35"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-27T15:00",
+"seite": "nein",
+"start": "2026-12-20 22:35"
 },
 "KXTRUMPGOLFD-26DEC18-NONE": {
 "antwort": "Not this weekend (Dec 18-20)",
