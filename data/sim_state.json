@@ -187,13 +187,43 @@
 "seite": "ja",
 "start": "2026-12-16 17:39"
 },
+"7575414": {
+"antwort": "6m-8m",
+"enddatum": "2026-12-27T12:00",
+"event": "\"Mr. Irrelevant\" Opening Weekend Box Office",
+"event_slug": "mr-irrelevant-opening-weekend-box-office",
+"fav0": 74.0,
+"fertig": false,
+"frage": "Will \"Mr. Irrelevant\" Opening Weekend Box Office be between 6m and 8m?",
+"gekauft": {
+"24h:2": "2026-12-20 17:43",
+"24h:3": "2026-12-20 17:43",
+"24h:5": "2026-12-20 17:43"
+},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-20 12:56"
+},
+"7660108": {
+"antwort": "65m+",
+"enddatum": "2026-12-27T12:00",
+"event": "\"Jumanji: Open World\" Opening Weekend Box Office?",
+"event_slug": "jumanji-open-world-opening-weekend-box-office",
+"fav0": 71.0,
+"fertig": false,
+"frage": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-20 12:56"
+},
 "7663630": {
 "antwort": "Yoshinori Yamaguchi",
 "enddatum": "2026-12-21T04:59",
 "event": "Saga Gubernatorial Election Winner",
 "event_slug": "saga-gubernatorial-election-winner-2026",
 "fav0": 72.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will Yoshinori Yamaguchi win the 2026 Saga gubernatorial election?",
 "gekauft": {
 "2-5d:2": "2026-12-17 09:50",
@@ -210,7 +240,7 @@
 "event": "Saga Gubernatorial Election Winner",
 "event_slug": "saga-gubernatorial-election-winner-2026",
 "fav0": 72.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will Yukari Yoshida win the 2026 Saga gubernatorial election?",
 "gekauft": {
 "2-5d:2": "2026-12-17 09:50",
@@ -342,6 +372,19 @@
 "seite": "ja",
 "start": "2026-12-19 12:51"
 },
+"7747113": {
+"antwort": "you seem pretty sad for a girl so in love - Olivia Rodrigo",
+"enddatum": "2026-12-22T23:59",
+"event": "Billboard 200 #1 Album Week of December 26",
+"event_slug": "billboard-200-1-album-week-of-december-26",
+"fav0": 70.9,
+"fertig": false,
+"frage": "Will \"you seem pretty sad for a girl so in love - Olivia Rodrigo\" be the Billboard 200 #1 album for the week of December 26?",
+"gekauft": {},
+"kategorie": "song",
+"seite": "ja",
+"start": "2026-12-20 12:56"
+},
 "7751770": {
 "antwort": "2.9-3.0%",
 "enddatum": "2026-12-24T00:00",
@@ -429,5 +472,18 @@
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-19 12:51"
+},
+"7905781": {
+"antwort": "17–19M",
+"enddatum": "2026-12-23T04:59",
+"event": "# of views of next MrBeast Gaming video on day 1?",
+"event_slug": "of-views-of-next-mrbeast-gaming-video-on-day-1-20261218",
+"fav0": 72.5,
+"fertig": false,
+"frage": "Will MrBeast Gaming's next video get between 17 and 19 million views on day 1?",
+"gekauft": {},
+"kategorie": "views",
+"seite": "ja",
+"start": "2026-12-20 12:56"
 }
 }
