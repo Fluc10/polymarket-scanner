@@ -103,6 +103,20 @@
 "seite": "nein",
 "start": "2026-12-14 11:43"
 },
+"KXACTBLUETOP-26DEC25-MKEL": {
+"antwort": "Mark Kelly",
+"event": "Who will be the top ActBlue fundraiser on Dec 25, 2026?",
+"event_ticker": "KXACTBLUETOP-26DEC25",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Mark Kelly be the top ActBlue fundraiser on Dec 25 at 10:00 AM ET?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-25T14:59",
+"seite": "nein",
+"start": "2026-12-20 06:39"
+},
 "KXALBUMEQUIV-ETE26DEC17-120K": {
 "antwort": "Above 120K",
 "event": "the eternal sunshine tour live: First Week Album Equivalent Units",
@@ -1150,7 +1164,12 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Dec 25, 2026?",
-"gekauft": {},
+"gekauft": {
+"24h:1": "2026-12-20 06:39",
+"24h:2": "2026-12-20 06:39",
+"24h:3": "2026-12-20 06:39",
+"24h:5": "2026-12-20 06:39"
+},
 "kategorie": "Politics",
 "schliesst": "2026-12-25T14:59",
 "seite": "nein",
