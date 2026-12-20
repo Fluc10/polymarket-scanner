@@ -67,7 +67,7 @@
 "event": "\"Avengers: Doomsday\" Opening Weekend Box Office",
 "event_slug": "avengers-doomsday-opening-weekend-box-office",
 "fav0": 65.9,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
 "gekauft": {
 "2-5d:5": "2026-12-18 00:31",
@@ -83,7 +83,7 @@
 "event": "\"Avengers: Doomsday\" Opening Weekend Box Office",
 "event_slug": "avengers-doomsday-opening-weekend-box-office",
 "fav0": 69.9,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
 "gekauft": {
 "2-5d:3": "2026-12-16 04:44",
@@ -140,7 +140,7 @@
 "event": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
 "event_slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
 "fav0": 69.4,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
 "gekauft": {
 "2-5d:2": "2026-12-16 04:44",
@@ -160,7 +160,7 @@
 "event": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
 "event_slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
 "fav0": 74.3,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 400m and 415m?",
 "gekauft": {
 "2-5d:5": "2026-12-16 15:56",
@@ -397,7 +397,7 @@
 "event": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
 "event_slug": "avengers-doomsday-opening-weekend-box-office-tighter-brackets",
 "fav0": 65.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 355m and 365m?",
 "gekauft": {},
 "kategorie": "Movies",
