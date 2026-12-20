@@ -123,7 +123,7 @@
 "event_ticker": "KXALBUMEQUIV-ETE26DEC17",
 "fav0": 75.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the eternal sunshine tour live by Ariana Grande have above 120000 Album Equivalent Units during the December 11, 2026 - December 17, 2026 tracking week?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -137,7 +137,7 @@
 "event_ticker": "KXALBUMEQUIV-GTA626DEC17",
 "fav0": 72.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 35000 Album Equivalent Units during the December 11, 2026 - December 17, 2026 tracking week?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -151,7 +151,7 @@
 "event_ticker": "KXALBUMEQUIV-GTA626DEC17",
 "fav0": 66.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Grand Theft Auto VI: Original Score by Justice & Grand Theft Auto VI have above 40000 Album Equivalent Units during the December 11, 2026 - December 17, 2026 tracking week?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -165,7 +165,7 @@
 "event_ticker": "KXALBUMSTREAMS-ETE26DEC17",
 "fav0": 72.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the eternal sunshine tour live by Ariana Grande have above 30000000 streams during the December 11, 2026 - December 17, 2026 tracking week?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -574,7 +574,10 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "How many initial jobless claims will there be the week ending Dec 19, 2026?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-20 18:39",
+"24h:5": "2026-12-20 18:39"
+},
 "kategorie": "Economics",
 "schliesst": "2026-12-23T12:59",
 "seite": "ja",
@@ -1003,6 +1006,27 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXSILVERW-26DEC2413-T43.99": {
+"antwort": "Above $43.99",
+"event": "Silver price on Dec 24, 2026 at 1:45 PM EST?",
+"event_ticker": "KXSILVERW-26DEC2413",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the silver close price be above 43.99 USD/t.oz on December 24, 2026 at 1:45 PM EST?",
+"gekauft": {
+"2-5d:2": "2026-12-20 18:39",
+"2-5d:3": "2026-12-20 18:39",
+"2-5d:5": "2026-12-20 18:39",
+"24h:2": "2026-12-20 18:39",
+"24h:3": "2026-12-20 18:39",
+"24h:5": "2026-12-20 18:39"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-24T18:45",
+"seite": "nein",
+"start": "2026-12-20 18:39"
+},
 "KXSPACEXSTARSHIP-16-26DEC22": {
 "antwort": "Before Dec 22, 2026",
 "event": "SpaceX Starship 16th launch?",
@@ -1110,6 +1134,25 @@
 "seite": "nein",
 "start": "2026-12-17 10:10"
 },
+"KXTRUMPACT-26DEC20-T2": {
+"antwort": "At least 2",
+"event": "How many presidential actions will Trump take this week? (12/20-12/26)",
+"event_ticker": "KXTRUMPACT-26DEC20",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be at least 2 presidential actions in the week of Dec 20, 2026?",
+"gekauft": {
+"24h:1": "2026-12-20 18:39",
+"24h:2": "2026-12-20 18:39",
+"24h:3": "2026-12-20 18:39",
+"24h:5": "2026-12-20 18:39"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-27T15:00",
+"seite": "ja",
+"start": "2026-12-20 18:39"
+},
 "KXTRUMPGOLFD-26DEC18-NONE": {
 "antwort": "Not this weekend (Dec 18-20)",
 "event": "When will Trump golf this weekend? (12/18-12/20)",
@@ -1130,7 +1173,7 @@
 "event_ticker": "KXTRUMPNOMNUM-26DEC13",
 "fav0": 70.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be at least 1 presidential nomination sent to the Senate in the week of Dec 13, 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -1165,6 +1208,10 @@
 "fertig": false,
 "frage": "Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Dec 25, 2026?",
 "gekauft": {
+"2-5d:1": "2026-12-20 18:39",
+"2-5d:2": "2026-12-20 18:39",
+"2-5d:3": "2026-12-20 18:39",
+"2-5d:5": "2026-12-20 18:39",
 "24h:1": "2026-12-20 06:39",
 "24h:2": "2026-12-20 06:39",
 "24h:3": "2026-12-20 06:39",
