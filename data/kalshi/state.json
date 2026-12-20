@@ -228,7 +228,7 @@
 "event_ticker": "KXBULLETBRAWLTOP-26DEC19T5",
 "fav0": 75.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Bullet Brawl Top 5 Finishers on Dec 19, 2026: Andrew Tang",
 "gekauft": {},
 "kategorie": "Sports",
@@ -551,6 +551,20 @@
 "schliesst": "2026-12-22T15:00",
 "seite": "ja",
 "start": "2026-12-16 04:47"
+},
+"KXJOBLESSCLAIMS-26DEC23-180000": {
+"antwort": "At least 180,000",
+"event": "Initial jobless claims for the week ending December 19, 2026",
+"event_ticker": "KXJOBLESSCLAIMS-26DEC23",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "How many initial jobless claims will there be the week ending Dec 19, 2026?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-23T12:59",
+"seite": "ja",
+"start": "2026-12-20 01:10"
 },
 "KXJOBLESSCLAIMS-26DEC23-190000": {
 "antwort": "At least 190,000",
@@ -1228,6 +1242,20 @@
 "schliesst": "2026-12-22T15:00",
 "seite": "nein",
 "start": "2026-12-16 23:09"
+},
+"KXYTVIEWSW-KAT26DEC20-20.0M": {
+"antwort": "Above 20M",
+"event": "KATSEYE: Highest daily view count (December 14, 2026 - December 20, 2026)",
+"event_ticker": "KXYTVIEWSW-KAT26DEC20",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will KATSEYE have above 20M daily views at any point during December 14, 2026 - December 20, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-22T15:00",
+"seite": "nein",
+"start": "2026-12-20 01:10"
 },
 "KXYTVIEWSW-POS26DEC20-7.0M": {
 "antwort": "Above 7M",
