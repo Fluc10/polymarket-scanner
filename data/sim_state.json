@@ -291,7 +291,7 @@
 "event": "# of views of next MrBeast video on week 1?",
 "event_slug": "of-views-of-next-mrbeast-video-on-week-1-20261210",
 "fav0": 69.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will MrBeast's next video get between 60 and 70 million views on week 1?",
 "gekauft": {
 "2-5d:2": "2026-12-17 21:11",
@@ -311,7 +311,7 @@
 "event": "# of views of next MrBeast video on week 1?",
 "event_slug": "of-views-of-next-mrbeast-video-on-week-1-20261210",
 "fav0": 70.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will MrBeast's next video get at least 110 million views on week 1?",
 "gekauft": {},
 "kategorie": "MrBeast",
@@ -327,6 +327,7 @@
 "fertig": false,
 "frage": "Will Japan’s November 2026 unemployment rate be 2.5%?",
 "gekauft": {
+"2-5d:2": "2026-12-21 07:16",
 "2-5d:3": "2026-12-20 06:15",
 "2-5d:5": "2026-12-20 06:15",
 "24h:2": "2026-12-18 18:52",
