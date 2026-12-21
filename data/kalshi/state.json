@@ -84,6 +84,44 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXAAAGASW-26DEC28-3.3400": {
+"antwort": "Above 3.3400",
+"event": "US gas prices this week",
+"event_ticker": "KXAAAGASW-26DEC28",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will average **gas prices** be above $3.3400?",
+"gekauft": {
+"24h:1": "2026-12-21 19:14",
+"24h:2": "2026-12-21 19:14",
+"24h:3": "2026-12-21 19:14",
+"24h:5": "2026-12-21 19:14"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-28T04:59",
+"seite": "ja",
+"start": "2026-12-21 19:14"
+},
+"KXAAAGASW-26DEC28-3.3800": {
+"antwort": "Above 3.3800",
+"event": "US gas prices this week",
+"event_ticker": "KXAAAGASW-26DEC28",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will average **gas prices** be above $3.3800?",
+"gekauft": {
+"24h:1": "2026-12-21 19:14",
+"24h:2": "2026-12-21 19:14",
+"24h:3": "2026-12-21 19:14",
+"24h:5": "2026-12-21 19:14"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-28T04:59",
+"seite": "nein",
+"start": "2026-12-21 19:14"
+},
 "KXACTBLUETOP-26DEC18-AOCA": {
 "antwort": "Alexandria Ocasio-Cortez",
 "event": "Who will be the top ActBlue fundraiser on Dec 18, 2026?",
@@ -198,7 +236,7 @@
 "event_ticker": "KXBBSINGLE-26DEC26FEL",
 "fav0": 67.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Feliz Navidad\" rank No. 51–74 on Billboard Hot 100?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -212,13 +250,55 @@
 "event_ticker": "KXBBSINGLE-26DEC26FEL",
 "fav0": 74.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Feliz Navidad\" rank No. 7–10 on Billboard Hot 100?",
 "gekauft": {},
 "kategorie": "Entertainment",
 "schliesst": "2026-12-21T15:00",
 "seite": "nein",
 "start": "2026-12-18 19:04"
+},
+"KXBBSINGLE-27JAN02ROC-1T2": {
+"antwort": "Rank 1 to 2",
+"event": "\"Rockin' Around The Christmas Tree\" · Billboard Hot 100 rank (Jan 2, 2027)",
+"event_ticker": "KXBBSINGLE-27JAN02ROC",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"Rockin' Around The Christmas Tree\" rank No. 1–2 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "nein",
+"start": "2026-12-21 19:14"
+},
+"KXBBSINGLE-27JAN02ROC-3T4": {
+"antwort": "Rank 3 to 4",
+"event": "\"Rockin' Around The Christmas Tree\" · Billboard Hot 100 rank (Jan 2, 2027)",
+"event_ticker": "KXBBSINGLE-27JAN02ROC",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"Rockin' Around The Christmas Tree\" rank No. 3–4 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "ja",
+"start": "2026-12-21 19:14"
+},
+"KXBBSINGLE-27JAN02UND-7T10": {
+"antwort": "Rank 7 to 10",
+"event": "\"Underneath the Tree\" · Billboard Hot 100 rank (Jan 2, 2027)",
+"event_ticker": "KXBBSINGLE-27JAN02UND",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"Underneath the Tree\" rank No. 7–10 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "ja",
+"start": "2026-12-21 19:14"
 },
 "KXBRENTD-26DEC2117-T87.50": {
 "antwort": "Above $87.50",
@@ -900,7 +980,7 @@
 "event_ticker": "KXRT-AVE",
 "fav0": 71.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Avengers: Doomsday Rotten Tomatoes score?",
 "gekauft": {
 "2-5d:1": "2026-12-18 00:49",
@@ -923,7 +1003,7 @@
 "event_ticker": "KXRT-AVE",
 "fav0": 69.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Avengers: Doomsday Rotten Tomatoes score?",
 "gekauft": {
 "2-5d:1": "2026-12-17 16:44",
@@ -946,7 +1026,7 @@
 "event_ticker": "KXRT-AVE",
 "fav0": 73.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Avengers: Doomsday Rotten Tomatoes score?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -960,7 +1040,7 @@
 "event_ticker": "KXRT-AVE",
 "fav0": 67.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Avengers: Doomsday Rotten Tomatoes score?",
 "gekauft": {
 "2-5d:2": "2026-12-16 16:09",
@@ -982,7 +1062,7 @@
 "event_ticker": "KXRT-AVE",
 "fav0": 70.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Avengers: Doomsday Rotten Tomatoes score?",
 "gekauft": {
 "24h:3": "2026-12-15 10:11",
@@ -999,7 +1079,7 @@
 "event_ticker": "KXRT-AVE",
 "fav0": 73.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Avengers: Doomsday Rotten Tomatoes score?",
 "gekauft": {
 "24h:3": "2026-12-15 10:11",
@@ -1016,7 +1096,7 @@
 "event_ticker": "KXRT-DUNE",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Dune: Part Three Rotten Tomatoes score?",
 "gekauft": {
 "2-5d:1": "2026-12-17 10:10",
@@ -1035,7 +1115,7 @@
 "event_ticker": "KXRT-DUNE",
 "fav0": 70.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Dune: Part Three Rotten Tomatoes score?",
 "gekauft": {
 "24h:2": "2026-12-16 04:47",
@@ -1046,6 +1126,112 @@
 "schliesst": "2026-12-21T15:00",
 "seite": "nein",
 "start": "2026-12-15 10:11"
+},
+"KXRT-JUM-40": {
+"antwort": "Above 40",
+"event": "Jumanji: Open World · Rotten Tomatoes score",
+"event_ticker": "KXRT-JUM",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Jumanji: Open World Rotten Tomatoes score?",
+"gekauft": {
+"24h:3": "2026-12-21 19:14",
+"24h:5": "2026-12-21 19:14"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "ja",
+"start": "2026-12-21 19:14"
+},
+"KXRT-JUM-55": {
+"antwort": "Above 55",
+"event": "Jumanji: Open World · Rotten Tomatoes score",
+"event_ticker": "KXRT-JUM",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Jumanji: Open World Rotten Tomatoes score?",
+"gekauft": {
+"24h:1": "2026-12-21 19:14",
+"24h:2": "2026-12-21 19:14",
+"24h:3": "2026-12-21 19:14",
+"24h:5": "2026-12-21 19:14"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "nein",
+"start": "2026-12-21 19:14"
+},
+"KXRT-MRI-75": {
+"antwort": "Above 75",
+"event": "Mr. Irrelevant · Rotten Tomatoes score",
+"event_ticker": "KXRT-MRI",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Mr. Irrelevant Rotten Tomatoes score?",
+"gekauft": {
+"24h:2": "2026-12-21 19:14",
+"24h:3": "2026-12-21 19:14",
+"24h:5": "2026-12-21 19:14"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "ja",
+"start": "2026-12-21 19:14"
+},
+"KXRT-WER-65": {
+"antwort": "Above 65",
+"event": "Werwulf · Rotten Tomatoes score",
+"event_ticker": "KXRT-WER",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Werwulf Rotten Tomatoes score?",
+"gekauft": {
+"24h:1": "2026-12-21 19:14",
+"24h:2": "2026-12-21 19:14",
+"24h:3": "2026-12-21 19:14",
+"24h:5": "2026-12-21 19:14"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "ja",
+"start": "2026-12-21 19:14"
+},
+"KXRT-WER-77": {
+"antwort": "Above 77",
+"event": "Werwulf · Rotten Tomatoes score",
+"event_ticker": "KXRT-WER",
+"fav0": 70.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Werwulf Rotten Tomatoes score?",
+"gekauft": {
+"24h:1": "2026-12-21 19:14",
+"24h:2": "2026-12-21 19:14",
+"24h:3": "2026-12-21 19:14",
+"24h:5": "2026-12-21 19:14"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "nein",
+"start": "2026-12-21 19:14"
+},
+"KXRTTV-HAR-75": {
+"antwort": "Above 75",
+"event": "Harry Potter and the Philosopher's Stone · Rotten Tomatoes score",
+"event_ticker": "KXRTTV-HAR",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "ja",
+"start": "2026-12-21 19:14"
 },
 "KXSILVERW-26DEC2413-T43.99": {
 "antwort": "Above $43.99",
@@ -1249,7 +1435,7 @@
 "event_ticker": "KXTRUMPPHOTO-26DEC20",
 "fav0": 73.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 6 between Dec 14, 2026 and Dec 20, 2026?",
 "gekauft": {
 "2-5d:5": "2026-12-17 21:23",
@@ -1260,6 +1446,38 @@
 "schliesst": "2026-12-21T15:00",
 "seite": "nein",
 "start": "2026-12-15 10:11"
+},
+"KXTRUMPPHOTO-26DEC27-4": {
+"antwort": "4",
+"event": "How many days will Trump be photographed this week? (12/21-12/27)",
+"event_ticker": "KXTRUMPPHOTO-26DEC27",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4 between Dec 21, 2026 and Dec 27, 2026?",
+"gekauft": {
+"24h:5": "2026-12-21 19:14"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-28T15:00",
+"seite": "nein",
+"start": "2026-12-21 19:14"
+},
+"KXTRUMPPHOTO-26DEC27-5": {
+"antwort": "5",
+"event": "How many days will Trump be photographed this week? (12/21-12/27)",
+"event_ticker": "KXTRUMPPHOTO-26DEC27",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 5 between Dec 21, 2026 and Dec 27, 2026?",
+"gekauft": {
+"24h:5": "2026-12-21 19:14"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-28T15:00",
+"seite": "nein",
+"start": "2026-12-21 19:14"
 },
 "KXTRUMPVH-26DEC25-T36.9": {
 "antwort": "Above 36.9%",
@@ -1434,7 +1652,7 @@
 "event_ticker": "KXYTVIEWSW-TAY26DEC20",
 "fav0": 67.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Taylor Swift have above 13.9M daily views at any point during December 14, 2026 - December 20, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
