@@ -241,6 +241,25 @@
 "seite": "ja",
 "start": "2026-12-18 22:54"
 },
+"KXBRENTW-26DEC2417-T86.99": {
+"antwort": "Above $86.99",
+"event": "Brent crude oil price on Dec 24, 2026 at 5:00 PM EST?",
+"event_ticker": "KXBRENTW-26DEC2417",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the brent crude oil close price be above 86.99 USD/Bbl on December 24, 2026 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:3": "2026-12-21 02:22",
+"2-5d:5": "2026-12-21 02:22",
+"24h:3": "2026-12-21 02:22",
+"24h:5": "2026-12-21 02:22"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-24T22:00",
+"seite": "ja",
+"start": "2026-12-21 02:22"
+},
 "KXBULLETBRAWL-26DEC19-HNAK": {
 "antwort": "Hikaru Nakamura",
 "event": "Bullet Brawl Winner: Dec 19",
@@ -594,6 +613,9 @@
 "fertig": false,
 "frage": "How many initial jobless claims will there be the week ending Dec 19, 2026?",
 "gekauft": {
+"2-5d:1": "2026-12-21 02:22",
+"2-5d:2": "2026-12-21 02:22",
+"2-5d:3": "2026-12-21 02:22",
 "2-5d:5": "2026-12-20 18:39",
 "24h:5": "2026-12-20 18:39"
 },
@@ -1034,9 +1056,11 @@
 "fertig": false,
 "frage": "Will the silver close price be above 43.99 USD/t.oz on December 24, 2026 at 1:45 PM EST?",
 "gekauft": {
+"2-5d:1": "2026-12-21 02:22",
 "2-5d:2": "2026-12-20 18:39",
 "2-5d:3": "2026-12-20 18:39",
 "2-5d:5": "2026-12-20 18:39",
+"24h:1": "2026-12-21 02:22",
 "24h:2": "2026-12-20 18:39",
 "24h:3": "2026-12-20 18:39",
 "24h:5": "2026-12-20 18:39"
@@ -1197,7 +1221,7 @@
 "event_ticker": "KXTRUMPGOLFD-26DEC18",
 "fav0": 65.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Trump not golf from Dec 18, 2026 to Dec 20, 2026?",
 "gekauft": {},
 "kategorie": "Politics",
