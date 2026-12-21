@@ -5,7 +5,7 @@
 "event": "\"Dune: Part Three\" Rotten Tomatoes Score?",
 "event_slug": "dune-part-three-rotten-tomatoes-score-20261221",
 "fav0": 73.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Dune: Part Three\" score at least 80 on the Rotten Tomatoes Tomatometer?",
 "gekauft": {
 "24h:1": "2026-12-16 04:44",
@@ -101,7 +101,7 @@
 "event": "\"Avengers: Doomsday\" Popcornmeter Score?",
 "event_slug": "avengers-doomsday-popcornmeter-score-20261221",
 "fav0": 72.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Avengers: Doomsday\" score at least 85 on the Rotten Tomatoes Popcornmeter?",
 "gekauft": {},
 "kategorie": "Movies",
@@ -114,7 +114,7 @@
 "event": "\"Avengers: Doomsday\" Popcornmeter Score?",
 "event_slug": "avengers-doomsday-popcornmeter-score-20261221",
 "fav0": 70.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Avengers: Doomsday\" score at least 90 on the Rotten Tomatoes Popcornmeter?",
 "gekauft": {},
 "kategorie": "Movies",
@@ -127,12 +127,86 @@
 "event": "\"Dune: Part Three\" Popcornmeter Score?",
 "event_slug": "dune-part-three-popcornmeter-score-20261221",
 "fav0": 70.4,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Dune: Part Three\" score at least 95 on the Rotten Tomatoes Popcornmeter?",
 "gekauft": {},
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-17 13:53"
+},
+"7298986": {
+"antwort": "70+",
+"enddatum": "2026-12-28T15:00",
+"event": "\"Werwulf\" Rotten Tomatoes Score?",
+"event_slug": "werwulf-rotten-tomatoes-score-20261228",
+"fav0": 69.0,
+"fertig": false,
+"frage": "Will \"Werwulf\" score at least 70 on the Rotten Tomatoes Tomatometer?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "ja",
+"start": "2026-12-21 16:24"
+},
+"7298988": {
+"antwort": "80+",
+"enddatum": "2026-12-28T15:00",
+"event": "\"Werwulf\" Rotten Tomatoes Score?",
+"event_slug": "werwulf-rotten-tomatoes-score-20261228",
+"fav0": 69.0,
+"fertig": false,
+"frage": "Will \"Werwulf\" score at least 80 on the Rotten Tomatoes Tomatometer?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-21 16:24"
+},
+"7344997": {
+"antwort": "1075T+",
+"enddatum": "2026-12-28T04:59",
+"event": "OpenRouter AI token usage Nov 30 to Dec 27, 2026?",
+"event_slug": "openrouter-ai-token-usage-nov-30-to-dec-27-2026",
+"fav0": 75.0,
+"fertig": false,
+"frage": "Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-21 16:24"
+},
+"7404157": {
+"antwort": "December 21–December 27",
+"enddatum": "2026-12-28T04:59",
+"event": "When will the next Claude Opus model (5.6+) be released?",
+"event_slug": "when-will-the-next-claude-opus-model-5pt6-be-released-20261127",
+"fav0": 65.5,
+"fertig": false,
+"frage": "Will the next Claude Opus model (5.6+) be released between December 21 and December 27, 2026?",
+"gekauft": {
+"24h:2": "2026-12-21 16:54",
+"24h:3": "2026-12-21 16:54",
+"24h:5": "2026-12-21 16:54"
+},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2026-12-21 16:24"
+},
+"7404160": {
+"antwort": "No release by December 27",
+"enddatum": "2026-12-28T04:59",
+"event": "When will the next Claude Opus model (5.6+) be released?",
+"event_slug": "when-will-the-next-claude-opus-model-5pt6-be-released-20261127",
+"fav0": 66.0,
+"fertig": false,
+"frage": "Will there be no next Claude Opus model (5.6+) release by December 27, 2026?",
+"gekauft": {
+"24h:1": "2026-12-21 16:54",
+"24h:2": "2026-12-21 16:54",
+"24h:3": "2026-12-21 16:54",
+"24h:5": "2026-12-21 16:54"
+},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-21 16:24"
 },
 "7491736": {
 "antwort": "<400m",
@@ -216,6 +290,21 @@
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-20 12:56"
+},
+"7663409": {
+"antwort": "80-85%",
+"enddatum": "2026-12-27T23:59",
+"event": "Serbia Presidential Election First Round: Saičić Vote Share? (Higher Strikes)",
+"event_slug": "serbia-presidential-election-first-round-radomir-saicic-vote-share-higher-strikes",
+"fav0": 73.0,
+"fertig": false,
+"frage": "Will Radomir Saičić receive between 80% and 85% of the vote in the first round of the 2026 Serbian presidential election?",
+"gekauft": {
+"24h:5": "2026-12-21 16:54"
+},
+"kategorie": "Serbia",
+"seite": "nein",
+"start": "2026-12-21 16:24"
 },
 "7663630": {
 "antwort": "Yoshinori Yamaguchi",
@@ -435,6 +524,40 @@
 "kategorie": "SpaceX",
 "seite": "ja",
 "start": "2026-12-17 00:40"
+},
+"7835209": {
+"antwort": "35-40%",
+"enddatum": "2026-12-28T04:59",
+"event": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
+"event_slug": "serbia-presidential-election-first-round-turnout-lower-strikes",
+"fav0": 74.5,
+"fertig": false,
+"frage": "Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?",
+"gekauft": {
+"24h:1": "2026-12-21 16:54",
+"24h:2": "2026-12-21 16:54",
+"24h:3": "2026-12-21 16:54",
+"24h:5": "2026-12-21 16:54"
+},
+"kategorie": "Serbia",
+"seite": "nein",
+"start": "2026-12-21 16:24"
+},
+"7835210": {
+"antwort": "40-45%",
+"enddatum": "2026-12-28T04:59",
+"event": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
+"event_slug": "serbia-presidential-election-first-round-turnout-lower-strikes",
+"fav0": 72.5,
+"fertig": false,
+"frage": "Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%?",
+"gekauft": {
+"24h:3": "2026-12-21 16:54",
+"24h:5": "2026-12-21 16:54"
+},
+"kategorie": "Serbia",
+"seite": "nein",
+"start": "2026-12-21 16:24"
 },
 "7862618": {
 "antwort": "355m-365m",
