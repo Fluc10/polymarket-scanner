@@ -179,7 +179,7 @@
 "event": "When will the next Claude Opus model (5.6+) be released?",
 "event_slug": "when-will-the-next-claude-opus-model-5pt6-be-released-20261127",
 "fav0": 65.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will the next Claude Opus model (5.6+) be released between December 21 and December 27, 2026?",
 "gekauft": {
 "24h:2": "2026-12-21 16:54",
@@ -196,7 +196,7 @@
 "event": "When will the next Claude Opus model (5.6+) be released?",
 "event_slug": "when-will-the-next-claude-opus-model-5pt6-be-released-20261127",
 "fav0": 66.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be no next Claude Opus model (5.6+) release by December 27, 2026?",
 "gekauft": {
 "24h:1": "2026-12-21 16:54",
@@ -346,7 +346,7 @@
 "event": "Next Claude Opus (5.6+) released by...?",
 "event_slug": "next-claude-opus-released-byptptpt-20260923144500000",
 "fav0": 65.5,
-"fertig": false,
+"fertig": true,
 "frage": "Next Claude Opus (5.6+) released by December 25, 2026?",
 "gekauft": {
 "24h:2": "2026-12-19 22:05",
@@ -363,7 +363,7 @@
 "event": "Next Claude Opus (5.6+) released by...?",
 "event_slug": "next-claude-opus-released-byptptpt-20260923144500000",
 "fav0": 68.5,
-"fertig": false,
+"fertig": true,
 "frage": "Next Claude Opus (5.6+) released by December 22, 2026?",
 "gekauft": {
 "2-5d:5": "2026-12-20 21:33",
@@ -515,7 +515,7 @@
 "event": "SpaceX Starship Flight Test 16?",
 "event_slug": "spacex-starship-flight-test-16",
 "fav0": 74.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will SpaceX Starship Flight Test 16 launch by December 21, 2026?",
 "gekauft": {
 "24h:3": "2026-12-17 03:14",
