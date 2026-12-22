@@ -308,7 +308,9 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will \"Underneath the Tree\" rank No. 7–10 on Billboard Hot 100?",
-"gekauft": {},
+"gekauft": {
+"24h:5": "2026-12-22 09:13"
+},
 "kategorie": "Entertainment",
 "schliesst": "2026-12-28T15:00",
 "seite": "ja",
@@ -490,6 +492,7 @@
 "fertig": false,
 "frage": "Will Diesel Price on December 28, 2026 be above $4.88?",
 "gekauft": {
+"24h:1": "2026-12-22 09:13",
 "24h:2": "2026-12-22 01:40",
 "24h:3": "2026-12-22 01:40",
 "24h:5": "2026-12-22 01:40"
@@ -809,7 +812,7 @@
 "event_ticker": "KXNETFLIXRANKMOVIE-26DEC21",
 "fav0": 73.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Dr. Seuss' The Grinch be Top US Netflix Movie on Dec 21, 2026?",
 "gekauft": {
 "2-5d:5": "2026-12-18 22:54"
@@ -825,7 +828,7 @@
 "event_ticker": "KXNETFLIXRANKMOVIE-26DEC21",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Give Me Some Sugah be Top US Netflix Movie on Dec 21, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -839,7 +842,7 @@
 "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC21",
 "fav0": 72.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Dr. Seuss' The Grinch be #2 Global Netflix Movie on Dec 21, 2026?",
 "gekauft": {
 "2-5d:5": "2026-12-17 10:10"
@@ -855,7 +858,7 @@
 "event_ticker": "KXNETFLIXRANKMOVIEGLOBAL2-26DEC21",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Ray Gunn be #2 Global Netflix Movie on Dec 21, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -869,7 +872,7 @@
 "event_ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC21",
 "fav0": 75.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Give Me Some Sugah be #2 US Netflix Movie on Dec 21, 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-17 16:44",
@@ -892,7 +895,7 @@
 "event_ticker": "KXNETFLIXTOPVIEWSMOVIE-26DEC21",
 "fav0": 72.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the #1 Movie on Netflix have at least 30 million views?",
 "gekauft": {
 "2-5d:1": "2026-12-17 16:44",
@@ -915,7 +918,7 @@
 "event_ticker": "KXNFLFFWEEKTOP-2026W15QBT5",
 "fav0": 68.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Anthony Richardson Sr.: Top 5 QB in fantasy points for Week 15?",
 "gekauft": {
 "2-5d:3": "2026-12-19 02:22",
@@ -933,7 +936,7 @@
 "event_ticker": "KXNFLFFWEEKTOP-2026W15QBT5",
 "fav0": 67.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Jordan Love: Top 5 QB in fantasy points for Week 15?",
 "gekauft": {
 "2-5d:2": "2026-12-19 02:22",
@@ -1520,6 +1523,9 @@
 "fertig": false,
 "frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4 between Dec 21, 2026 and Dec 27, 2026?",
 "gekauft": {
+"24h:1": "2026-12-22 09:13",
+"24h:2": "2026-12-22 09:13",
+"24h:3": "2026-12-22 09:13",
 "24h:5": "2026-12-21 19:14"
 },
 "kategorie": "Politics",
@@ -1621,6 +1627,23 @@
 "schliesst": "2026-12-18T14:59",
 "seite": "nein",
 "start": "2026-12-16 04:47"
+},
+"KXVHAPRPOTUS-26DEC25-B36.4": {
+"antwort": "36.3-36.5%",
+"event": "Trump's VoteHub approval rating on Dec 25, 2026?",
+"event_ticker": "KXVHAPRPOTUS-26DEC25",
+"fav0": 70.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Donald Trump's VoteHub approval polling average be between 36.3 and 36.5 at 10:00 AM ET on Dec 25, 2026?",
+"gekauft": {
+"2-5d:5": "2026-12-22 09:13",
+"24h:5": "2026-12-22 09:13"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-25T14:59",
+"seite": "nein",
+"start": "2026-12-22 09:13"
 },
 "KXWTI-26DEC2118-T80.49": {
 "antwort": "Above $80.49",
