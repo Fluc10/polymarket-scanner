@@ -147,6 +147,19 @@
 "seite": "ja",
 "start": "2026-12-21 16:24"
 },
+"7298987": {
+"antwort": "75+",
+"enddatum": "2026-12-28T15:00",
+"event": "\"Werwulf\" Rotten Tomatoes Score?",
+"event_slug": "werwulf-rotten-tomatoes-score-20261228",
+"fav0": 65.0,
+"fertig": false,
+"frage": "Will \"Werwulf\" score at least 75 on the Rotten Tomatoes Tomatometer?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "nein",
+"start": "2026-12-22 20:37"
+},
 "7298988": {
 "antwort": "80+",
 "enddatum": "2026-12-28T15:00",
@@ -300,7 +313,11 @@
 "fav0": 71.0,
 "fertig": false,
 "frage": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
-"gekauft": {},
+"gekauft": {
+"2-5d:2": "2026-12-22 20:50",
+"2-5d:3": "2026-12-22 20:50",
+"2-5d:5": "2026-12-22 20:50"
+},
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-20 12:56"
@@ -626,5 +643,47 @@
 "kategorie": "views",
 "seite": "ja",
 "start": "2026-12-20 12:56"
+},
+"7905787": {
+"antwort": "40–45M",
+"enddatum": "2026-12-29T04:59",
+"event": "# of views of MrBeast Gaming video week 1?",
+"event_slug": "of-views-of-mrbeast-gaming-video-week-1-20261218",
+"fav0": 72.5,
+"fertig": false,
+"frage": "Will MrBeast Gaming's next video get between 40 and 45 million views in week 1?",
+"gekauft": {},
+"kategorie": "views",
+"seite": "ja",
+"start": "2026-12-22 20:37"
+},
+"7967472": {
+"antwort": "$150M+",
+"enddatum": "2026-12-27T12:00",
+"event": "\"Avengers: Doomsday\" 2nd Weekend Box Office?",
+"event_slug": "avengers-doomsday-2nd-weekend-box-office",
+"fav0": 67.0,
+"fertig": false,
+"frage": "Will \"Avengers: Doomsday\" gross at least $150M on its 2nd weekend?",
+"gekauft": {
+"2-5d:5": "2026-12-22 20:50",
+"24h:5": "2026-12-22 20:50"
+},
+"kategorie": "Box Office",
+"seite": "nein",
+"start": "2026-12-22 20:37"
+},
+"7976328": {
+"antwort": "Ja",
+"enddatum": "2026-12-25T04:59",
+"event": "Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'?",
+"event_slug": "will-spotifys-top-song-on-december-24-2026-be-all-i-want-for-christmas-is-you",
+"fav0": 68.5,
+"fertig": false,
+"frage": "Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'?",
+"gekauft": {},
+"kategorie": "Music",
+"seite": "nein",
+"start": "2026-12-22 20:37"
 }
 }
