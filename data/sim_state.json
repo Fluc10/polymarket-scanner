@@ -160,6 +160,19 @@
 "seite": "nein",
 "start": "2026-12-21 16:24"
 },
+"7298998": {
+"antwort": "80+",
+"enddatum": "2026-12-28T15:00",
+"event": "\"Mr. Irrelevant\" Rotten Tomatoes Score?",
+"event_slug": "mr-irrelevant-rotten-tomatoes-score-20261228",
+"fav0": 71.0,
+"fertig": false,
+"frage": "Will \"Mr. Irrelevant\" score at least 80 on the Rotten Tomatoes Tomatometer?",
+"gekauft": {},
+"kategorie": "Movies",
+"seite": "ja",
+"start": "2026-12-22 14:41"
+},
 "7344997": {
 "antwort": "1075T+",
 "enddatum": "2026-12-28T04:59",
@@ -270,6 +283,7 @@
 "fertig": false,
 "frage": "Will \"Mr. Irrelevant\" Opening Weekend Box Office be between 6m and 8m?",
 "gekauft": {
+"2-5d:5": "2026-12-22 14:58",
 "24h:2": "2026-12-20 17:43",
 "24h:3": "2026-12-20 17:43",
 "24h:5": "2026-12-20 17:43"
