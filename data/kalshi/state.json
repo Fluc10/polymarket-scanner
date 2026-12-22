@@ -258,6 +258,20 @@
 "seite": "nein",
 "start": "2026-12-18 19:04"
 },
+"KXBBSINGLE-27JAN02FEL-21T30": {
+"antwort": "Rank 21 to 30",
+"event": "\"Feliz Navidad\" · Billboard Hot 100 rank (Jan 2, 2027)",
+"event_ticker": "KXBBSINGLE-27JAN02FEL",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"Feliz Navidad\" rank No. 21–30 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-28T15:00",
+"seite": "nein",
+"start": "2026-12-22 01:40"
+},
 "KXBBSINGLE-27JAN02ROC-1T2": {
 "antwort": "Rank 1 to 2",
 "event": "\"Rockin' Around The Christmas Tree\" · Billboard Hot 100 rank (Jan 2, 2027)",
@@ -306,7 +320,7 @@
 "event_ticker": "KXBRENTD-26DEC2117",
 "fav0": 65.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the brent crude oil close price be above 87.50 USD/Bbl on December 21, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:2": "2026-12-18 22:54",
@@ -330,8 +344,10 @@
 "fertig": false,
 "frage": "Will the brent crude oil close price be above 86.99 USD/Bbl on December 24, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:2": "2026-12-22 01:40",
 "2-5d:3": "2026-12-21 02:22",
 "2-5d:5": "2026-12-21 02:22",
+"24h:2": "2026-12-22 01:40",
 "24h:3": "2026-12-21 02:22",
 "24h:5": "2026-12-21 02:22"
 },
@@ -464,6 +480,24 @@
 "schliesst": "2026-12-21T04:59",
 "seite": "nein",
 "start": "2026-12-15 10:11"
+},
+"KXDIESELW-26DEC28-T4.88": {
+"antwort": "Above $4.88",
+"event": "Diesel prices this week",
+"event_ticker": "KXDIESELW-26DEC28",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Diesel Price on December 28, 2026 be above $4.88?",
+"gekauft": {
+"24h:2": "2026-12-22 01:40",
+"24h:3": "2026-12-22 01:40",
+"24h:5": "2026-12-22 01:40"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-28T04:59",
+"seite": "ja",
+"start": "2026-12-22 01:40"
 },
 "KXEIACRUDEW-26DEC16-T428": {
 "antwort": "Above 428 million barrels",
@@ -740,6 +774,20 @@
 "schliesst": "2026-12-17T23:29",
 "seite": "ja",
 "start": "2026-12-14 11:43"
+},
+"KXMISOINDW-18DEC26-T30": {
+"antwort": "Above $30/MWh",
+"event": "MISO Indiana Hub average real-time power price (Week 52)",
+"event_ticker": "KXMISOINDW-18DEC26",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "MISO Indiana Hub average power price above $30/MWh, Week 52?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-25T21:59",
+"seite": "nein",
+"start": "2026-12-22 01:40"
 },
 "KXNDAAHOUSE-26DEC-26DEC19": {
 "antwort": "Before Dec 19, 2026",
@@ -1262,7 +1310,7 @@
 "event_ticker": "KXSPACEXSTARSHIP-16",
 "fav0": 68.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will SpaceX launch another Starship before Dec 22, 2026?",
 "gekauft": {},
 "kategorie": "Science and Technology",
@@ -1327,7 +1375,7 @@
 "event_ticker": "KXTGAW-26DEC21",
 "fav0": 69.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the Treasury General Account closing balance for December 18, 2026 be above $900 billion?",
 "gekauft": {},
 "kategorie": "Economics",
@@ -1447,6 +1495,22 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXTRUMPPHOTO-26DEC27-3": {
+"antwort": "3",
+"event": "How many days will Trump be photographed this week? (12/21-12/27)",
+"event_ticker": "KXTRUMPPHOTO-26DEC27",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 3 between Dec 21, 2026 and Dec 27, 2026?",
+"gekauft": {
+"24h:5": "2026-12-22 01:40"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-28T15:00",
+"seite": "nein",
+"start": "2026-12-22 01:40"
+},
 "KXTRUMPPHOTO-26DEC27-4": {
 "antwort": "4",
 "event": "How many days will Trump be photographed this week? (12/21-12/27)",
@@ -1564,7 +1628,7 @@
 "event_ticker": "KXWTI-26DEC2118",
 "fav0": 65.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the WTI crude oil settlement price be above 80.49 USD/Bbl on Dec 21, 2026?",
 "gekauft": {
 "2-5d:5": "2026-12-19 22:21",
