@@ -256,6 +256,7 @@
 "fertig": false,
 "frage": "Will there be more than 200 transit calls through the Bab el-Mandeb Strait from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
+"24h:2": "2026-12-22 22:13",
 "24h:3": "2026-12-22 16:59",
 "24h:5": "2026-12-22 16:59"
 },
@@ -1122,6 +1123,8 @@
 "fertig": false,
 "frage": "Will there be more than 197 transit calls through the Panama Canal from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
+"24h:1": "2026-12-22 22:13",
+"24h:2": "2026-12-22 22:13",
 "24h:3": "2026-12-22 16:59",
 "24h:5": "2026-12-22 16:59"
 },
@@ -1529,7 +1532,7 @@
 "event_ticker": "KXTITLEDTUESTOP-26DEC22T3",
 "fav0": 71.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Titled Tuesday Top 3 Finishers on Dec 22, 2026: Alireza Firouzja",
 "gekauft": {},
 "kategorie": "Sports",
@@ -1543,7 +1546,7 @@
 "event_ticker": "KXTITLEDTUESTOP-26DEC22T3",
 "fav0": 65.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Titled Tuesday Top 3 Finishers on Dec 22, 2026: Hikaru Nakamura",
 "gekauft": {},
 "kategorie": "Sports",
@@ -1557,7 +1560,7 @@
 "event_ticker": "KXTITLEDTUESTOP-26DEC22T5",
 "fav0": 67.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Titled Tuesday Top 5 Finishers on Dec 22, 2026: Magnus Carlsen",
 "gekauft": {},
 "kategorie": "Sports",
