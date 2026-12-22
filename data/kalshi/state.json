@@ -230,6 +230,40 @@
 "seite": "ja",
 "start": "2026-12-18 06:48"
 },
+"KXBABELMANDEBWEEKLY-26DEC27-T185": {
+"antwort": "Above 185",
+"event": "Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27)",
+"event_ticker": "KXBABELMANDEBWEEKLY-26DEC27",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 185 transit calls through the Bab el-Mandeb Strait from Dec 21, 2026 to Dec 27, 2026?",
+"gekauft": {
+"24h:3": "2026-12-22 16:59",
+"24h:5": "2026-12-22 16:59"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "ja",
+"start": "2026-12-22 16:59"
+},
+"KXBABELMANDEBWEEKLY-26DEC27-T200": {
+"antwort": "Above 200",
+"event": "Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27)",
+"event_ticker": "KXBABELMANDEBWEEKLY-26DEC27",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 200 transit calls through the Bab el-Mandeb Strait from Dec 21, 2026 to Dec 27, 2026?",
+"gekauft": {
+"24h:3": "2026-12-22 16:59",
+"24h:5": "2026-12-22 16:59"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "nein",
+"start": "2026-12-22 16:59"
+},
 "KXBBSINGLE-26DEC26FEL-51T74": {
 "antwort": "Rank 51 to 74",
 "event": "\"Feliz Navidad\" · Billboard Hot 100 rank (Dec 26, 2026)",
@@ -441,7 +475,7 @@
 "event_ticker": "KXCLAUDE-SONNET56",
 "fav0": 67.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Anthropic release Sonnet 5.6 or higher before Dec 25, 2026?",
 "gekauft": {},
 "kategorie": "Science and Technology",
@@ -657,13 +691,34 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXGOLDW-26DEC2413-T3562.99": {
+"antwort": "Above $3562.99",
+"event": "Gold price on Dec 24, 2026 at 1:45 PM EST?",
+"event_ticker": "KXGOLDW-26DEC2413",
+"fav0": 71.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3562.99 USD/t.oz on December 24, 2026 at 1:45 PM EST?",
+"gekauft": {
+"2-5d:2": "2026-12-22 16:59",
+"2-5d:3": "2026-12-22 16:59",
+"2-5d:5": "2026-12-22 16:59",
+"24h:2": "2026-12-22 16:59",
+"24h:3": "2026-12-22 16:59",
+"24h:5": "2026-12-22 16:59"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-24T18:45",
+"seite": "ja",
+"start": "2026-12-22 16:59"
+},
 "KXGOODHOPEWEEKLY-26DEC20-T500": {
 "antwort": "Above 500",
 "event": "Traffic through the Cape of Good Hope? (12/14 - 12/20)",
 "event_ticker": "KXGOODHOPEWEEKLY-26DEC20",
 "fav0": 66.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 500 transit calls through the Cape of Good Hope from Dec 14, 2026 to Dec 20, 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -671,13 +726,27 @@
 "seite": "nein",
 "start": "2026-12-19 18:38"
 },
+"KXHORMUZMAX-26DEC27-DEC21": {
+"antwort": "December 21",
+"event": "Peak Strait of Hormuz traffic day? (12/21 - 12/27)",
+"event_ticker": "KXHORMUZMAX-26DEC27",
+"fav0": 65.8,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will December 21 be the day with the most transit calls through the Strait of Hormuz (12/21 - 12/27)?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "nein",
+"start": "2026-12-22 16:59"
+},
 "KXHORMUZPEAK-26DEC20-T5": {
 "antwort": "Above 5",
 "event": "Peak traffic through the Strait of Hormuz? (12/14 - 12/20)",
 "event_ticker": "KXHORMUZPEAK-26DEC20",
 "fav0": 70.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 5 from Dec 14, 2026 to Dec 20, 2026?",
 "gekauft": {
 "24h:5": "2026-12-16 04:47"
@@ -693,7 +762,7 @@
 "event_ticker": "KXHORMUZPEAK-26DEC20",
 "fav0": 71.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 7 from Dec 14, 2026 to Dec 20, 2026?",
 "gekauft": {
 "2-5d:5": "2026-12-17 16:44"
@@ -709,7 +778,7 @@
 "event_ticker": "KXHORMUZWEEKLY-26DEC20",
 "fav0": 68.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 17 transit calls through the Strait of Hormuz from Dec 14, 2026 to Dec 20, 2026?",
 "gekauft": {
 "24h:2": "2026-12-16 16:09",
@@ -720,6 +789,20 @@
 "schliesst": "2026-12-22T15:00",
 "seite": "ja",
 "start": "2026-12-16 04:47"
+},
+"KXHORMUZZERO-28JAN01-B261222": {
+"antwort": "Before Dec 22, 2026",
+"event": "Will the Strait of Hormuz have zero transits again?",
+"event_ticker": "KXHORMUZZERO-28JAN01",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the Strait of Hormuz have a zero-transit day before Dec 22, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T13:59",
+"seite": "nein",
+"start": "2026-12-22 16:59"
 },
 "KXJOBLESSCLAIMS-26DEC23-180000": {
 "antwort": "At least 180,000",
@@ -971,7 +1054,7 @@
 "event_ticker": "KXPANAMAWEEKLY-26DEC20",
 "fav0": 66.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 193 transit calls through the Panama Canal from Dec 14, 2026 to Dec 20, 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-17 16:44",
@@ -994,7 +1077,7 @@
 "event_ticker": "KXPANAMAWEEKLY-26DEC20",
 "fav0": 73.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 197 transit calls through the Panama Canal from Dec 14, 2026 to Dec 20, 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-17 16:44",
@@ -1010,6 +1093,42 @@
 "schliesst": "2026-12-22T15:00",
 "seite": "nein",
 "start": "2026-12-16 04:47"
+},
+"KXPANAMAWEEKLY-26DEC27-T193": {
+"antwort": "Above 193",
+"event": "Traffic through the Panama Canal? (12/21 - 12/27)",
+"event_ticker": "KXPANAMAWEEKLY-26DEC27",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 193 transit calls through the Panama Canal from Dec 21, 2026 to Dec 27, 2026?",
+"gekauft": {
+"24h:1": "2026-12-22 16:59",
+"24h:2": "2026-12-22 16:59",
+"24h:3": "2026-12-22 16:59",
+"24h:5": "2026-12-22 16:59"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "ja",
+"start": "2026-12-22 16:59"
+},
+"KXPANAMAWEEKLY-26DEC27-T197": {
+"antwort": "Above 197",
+"event": "Traffic through the Panama Canal? (12/21 - 12/27)",
+"event_ticker": "KXPANAMAWEEKLY-26DEC27",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 197 transit calls through the Panama Canal from Dec 21, 2026 to Dec 27, 2026?",
+"gekauft": {
+"24h:3": "2026-12-22 16:59",
+"24h:5": "2026-12-22 16:59"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "nein",
+"start": "2026-12-22 16:59"
 },
 "KXPJMWESTW-11DEC26-T40": {
 "antwort": "Above $40/MWh",
@@ -1327,7 +1446,7 @@
 "event_ticker": "KXSUEZWEEKLY-26DEC20",
 "fav0": 69.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 295 transit calls through the Suez Canal from Dec 14, 2026 to Dec 20, 2026?",
 "gekauft": {
 "2-5d:2": "2026-12-19 22:21",
@@ -1348,7 +1467,7 @@
 "event_ticker": "KXSUEZWEEKLY-26DEC20",
 "fav0": 67.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 305 transit calls through the Suez Canal from Dec 14, 2026 to Dec 20, 2026?",
 "gekauft": {
 "24h:5": "2026-12-16 23:09"
@@ -1358,13 +1477,31 @@
 "seite": "ja",
 "start": "2026-12-16 04:47"
 },
+"KXSUEZWEEKLY-26DEC27-T300": {
+"antwort": "Above 300",
+"event": "Traffic through the Suez Canal? (12/21 - 12/27)",
+"event_ticker": "KXSUEZWEEKLY-26DEC27",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 300 transit calls through the Suez Canal from Dec 21, 2026 to Dec 27, 2026?",
+"gekauft": {
+"24h:2": "2026-12-22 16:59",
+"24h:3": "2026-12-22 16:59",
+"24h:5": "2026-12-22 16:59"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "ja",
+"start": "2026-12-22 16:59"
+},
 "KXTAIWANSTRAITWEEKLY-26DEC20-T1550": {
 "antwort": "Above 1,550",
 "event": "Traffic through the Taiwan Strait? (12/14 - 12/20)",
 "event_ticker": "KXTAIWANSTRAITWEEKLY-26DEC20",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 1550 transit calls through the Taiwan Strait from Dec 14, 2026 to Dec 20, 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -1386,6 +1523,48 @@
 "seite": "nein",
 "start": "2026-12-17 16:44"
 },
+"KXTITLEDTUESTOP-26DEC22T3-AFIR": {
+"antwort": "Alireza Firouzja",
+"event": "Titled Tuesday Top 3 Finishers: Dec 22",
+"event_ticker": "KXTITLEDTUESTOP-26DEC22T3",
+"fav0": 71.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Titled Tuesday Top 3 Finishers on Dec 22, 2026: Alireza Firouzja",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2026-12-29T16:00",
+"seite": "nein",
+"start": "2026-12-22 16:59"
+},
+"KXTITLEDTUESTOP-26DEC22T3-HNAK": {
+"antwort": "Hikaru Nakamura",
+"event": "Titled Tuesday Top 3 Finishers: Dec 22",
+"event_ticker": "KXTITLEDTUESTOP-26DEC22T3",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Titled Tuesday Top 3 Finishers on Dec 22, 2026: Hikaru Nakamura",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2026-12-29T16:00",
+"seite": "nein",
+"start": "2026-12-22 16:59"
+},
+"KXTITLEDTUESTOP-26DEC22T5-MCAR": {
+"antwort": "Magnus Carlsen",
+"event": "Titled Tuesday Top 5 Finishers: Dec 22",
+"event_ticker": "KXTITLEDTUESTOP-26DEC22T5",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Titled Tuesday Top 5 Finishers on Dec 22, 2026: Magnus Carlsen",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2026-12-29T16:00",
+"seite": "nein",
+"start": "2026-12-22 16:59"
+},
 "KXTOKENUSE-26DEC21-T342": {
 "antwort": "Above 342T tokens",
 "event": "OpenRouter token usage in Dec 14–20, 2026",
@@ -1399,6 +1578,20 @@
 "schliesst": "2026-12-21T04:59",
 "seite": "nein",
 "start": "2026-12-19 02:22"
+},
+"KXTOKENUSE-26DEC28-T277": {
+"antwort": "Above 277T tokens",
+"event": "OpenRouter token usage in Dec 21–27, 2026",
+"event_ticker": "KXTOKENUSE-26DEC28",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will OpenRouter token usage for Dec 21–27, 2026 be above 277T tokens?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2026-12-28T04:59",
+"seite": "nein",
+"start": "2026-12-22 16:59"
 },
 "KXTOPALBUM-26DEC26-MER": {
 "antwort": "Merry Christmas",
@@ -1442,6 +1635,10 @@
 "fertig": false,
 "frage": "Will there be at least 4 presidential actions in the week of Dec 20, 2026?",
 "gekauft": {
+"2-5d:1": "2026-12-22 16:59",
+"2-5d:2": "2026-12-22 16:59",
+"2-5d:3": "2026-12-22 16:59",
+"2-5d:5": "2026-12-22 16:59",
 "24h:1": "2026-12-20 22:35",
 "24h:2": "2026-12-20 22:35",
 "24h:3": "2026-12-20 22:35",
@@ -1600,6 +1797,20 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXTSAW-26DEC27-A2.50": {
+"antwort": "Above 2.5 million",
+"event": "TSA avg check-ins from Dec 21 to 27, 2026?",
+"event_ticker": "KXTSAW-26DEC27",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will more than 2500000 people be **screened by the TSA** on average this week?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-28T04:59",
+"seite": "ja",
+"start": "2026-12-22 16:59"
+},
 "KXVHAPRPOTUS-26DEC18-B36.1": {
 "antwort": "36.0-36.2%",
 "event": "Trump's VoteHub approval rating on Dec 18, 2026?",
@@ -1669,7 +1880,7 @@
 "event_ticker": "KXYTVIEWSW-DRA26DEC20",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Drake have above 14M daily views at any point during December 14, 2026 - December 20, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -1683,7 +1894,7 @@
 "event_ticker": "KXYTVIEWSW-KAT26DEC20",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will KATSEYE have above 20M daily views at any point during December 14, 2026 - December 20, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -1697,7 +1908,7 @@
 "event_ticker": "KXYTVIEWSW-POS26DEC20",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Post Malone have above 7M daily views at any point during December 14, 2026 - December 20, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -1711,7 +1922,7 @@
 "event_ticker": "KXYTVIEWSW-TAT26DEC20",
 "fav0": 73.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Tate McRae have above 3.9M daily views at any point during December 14, 2026 - December 20, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -1725,7 +1936,7 @@
 "event_ticker": "KXYTVIEWSW-TAT26DEC20",
 "fav0": 73.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Tate McRae have above 4M daily views at any point during December 14, 2026 - December 20, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
