@@ -23229,7 +23229,7 @@ This market will resolve once IMF PortWa",KXSUEZWEEKLY-26DEC27-T315,KXSUEZWEEKLY
 The total is the sum of the daily figures for every date in the period. Daily figures are the total transit calls by container, dry bulk, roll-on/roll-off, general cargo, and tanker ships that IMF PortWatch publishes for each date.
 
 This market will resolve once IMF ",KXHORMUZWEEKLY-26DEC27-T25,KXHORMUZWEEKLY,Traffic through the Strait of Hormuz? (12/21 - 12/27),"Will there be more than 25 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026?",Above 25,2026-12-29T15:00,Politics,"If the number of transit calls through the Strait of Hormuz as reported by the IMF PortWatch is above 25 from Dec 21, 2026 to Dec 27, 2026, then the market resolves to Yes. | The total is calculated by summing daily counts from Dec 21, 2026 to Dec 27, 2026."
-2026-12-20 12:48,7928626|KXBABELMANDEBWEEKLY-26DEC27-T195,kalshi,0.553,aehnlich,0,1.42,7928626,ship-traffic-through-the-bab-el-mandeb-strait-week-of-december-21,Ship traffic through the Bab el-Mandeb Strait week of December 21?,Will 195+ ships transit the Bab el-Mandeb Strait week of December 21?,195+,2026-12-28T04:59,Oil,"https://portwatch.imf.org/pages/6b1814d64903461b98144a6cc25eb79c | This market will resolve to “Yes” if the total number of transit calls through the Bab el-Mandeb Strait from December 21, 2026 to December 27, 2026, according to IMF PortWatch, is at least the number specified in the title. Otherwise, this market will resolve to “No”.
+2026-12-20 12:48,7928626|KXBABELMANDEBWEEKLY-26DEC27-T195,beide,0.553,aehnlich,0,1.42,7928626,ship-traffic-through-the-bab-el-mandeb-strait-week-of-december-21,Ship traffic through the Bab el-Mandeb Strait week of December 21?,Will 195+ ships transit the Bab el-Mandeb Strait week of December 21?,195+,2026-12-28T04:59,Oil,"https://portwatch.imf.org/pages/6b1814d64903461b98144a6cc25eb79c | This market will resolve to “Yes” if the total number of transit calls through the Bab el-Mandeb Strait from December 21, 2026 to December 27, 2026, according to IMF PortWatch, is at least the number specified in the title. Otherwise, this market will resolve to “No”.
 
 The total is the sum of the daily figures for every date in the period. Daily figures are the total transit calls by container, dry bulk, roll-on/roll-off, general cargo, and tanker ships that IMF PortWatch publishes for each date.
 
@@ -29911,7 +29911,7 @@ The resolution source for this market is Binance, specifically the XRP/USDT ""Cl
 
 Please note that this market is about the price according to Binance XRP/USD",KXXRPD-26DEC2517-T0.7599,KXXRPD," XRP price at Dec 25, 2026 at 5pm EST?
 ","Ripple price at Dec 25, 2026 at 5pm EST?",$0.75991 or above,2026-12-25T22:00,Crypto,"If the simple average of the sixty seconds of CF Benchmarks' Ripple-Dollar Real Time Index (XRPUSD_RTI) before 5 PM EST is above 0.7599 at 5 PM EST on Dec 25, 2026, then the market resolves to Yes. | The market resolves based on a simple average of the CF Benchmarks index for the 60 seconds prior to the specified time. The price must meet the criterion at exactly the specified time on the target date. If no data is available or incomplete at the expiration time, affected strikes resolve to No. For cryptocurrencies with multiple versions, the Exchange will specify which version or ticker is bei"
-2026-12-22 14:32,7928724|KXAPRPOTUS-26DEC25-37.6,kalshi,0.456,aehnlich,0,0.54,7928724,trump-approval-rating-on-december-25,Trump approval rating on December 25?,"Will Trump's approval rating be between 37.5 and 37.9 on December 25, 2026?",37.5–37.9,2026-12-26T04:59,Trump,"https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating | This market will resolve according to Donald Trump's approval rating as reported by RealClearPolling at 5:00 PM ET on December 25, 2026.
+2026-12-22 14:32,7928724|KXAPRPOTUS-26DEC25-37.6,beide,0.456,aehnlich,0,0.54,7928724,trump-approval-rating-on-december-25,Trump approval rating on December 25?,"Will Trump's approval rating be between 37.5 and 37.9 on December 25, 2026?",37.5–37.9,2026-12-26T04:59,Trump,"https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating | This market will resolve according to Donald Trump's approval rating as reported by RealClearPolling at 5:00 PM ET on December 25, 2026.
 
 This market's resolution source will be RealClearPolling's presidential job approval poll average, https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating, specifically the value in the ""Approve"" column of the ""RCP Average"" row of the table titled ""President Trump Job Approval"" as displayed at 5:00 PM ET on the resolution date. Any updates or revisions to the ",KXAPRPOTUS-26DEC25-37.6,KXAPRPOTUS,"Trump's approval rating on Dec 25, 2026?",Will the President's approval rating be between 37.5 and 37.7 according to RealClearPolitics?,37.5 to 37.7,2026-12-25T16:00,Politics,"If the President's approval rating is between 37.5 and 37.7% at 11:00 AM ET on December 25, 2026 according to RealClearPolitics, then the market resolves to Yes. | The market will determine at 11:00 AM ET on Dec 25, 2026."
 2026-12-22 14:32,7348611|KXRAINXMASEVE-24DEC26-ORD,kalshi,0.609,eng,1,0.25,7348611,where-will-it-snow-on-christmas-2026,Where will it snow on Christmas 2026?,Will it snow in Chicago on Christmas 2026?,Chicago,2026-12-25T12:00,SNOW,"https://forecast.weather.gov/product.php?site=NWS&issuedby=ORD&product=CLI&format=CI&version=1&glossary=0 | This market will resolve to ""Yes"" if the National Weather Service Daily Climate Report (CLI) for Chicago O'Hare International Airport headed ""CLIMATE SUMMARY FOR DECEMBER 25 2026"" and issued on December 26, 2026 reports a ""YESTERDAY"" value under ""SNOWFALL (IN)"" of 0.1 or more. Otherwise, this market will resolve to ""No"". A trace (""T"") or a missing value (""MM"") counts as less than 0.1.
@@ -29985,7 +29985,7 @@ Kalshi is not affiliated, associated, authorized, endorsed by, or in any way off
 That report covers the full day of December 25, 2026. CLI reports issued on December 25, 2026, which",KXNBAGAME-26DEC23CLEWAS-CLE,KXNBAGAME,Cleveland vs Washington,Cleveland wins,Cleveland,2026-12-26T00:00,Sports,"If Cleveland wins the Cleveland vs Washington Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the Cleveland vs Washington game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
 
 Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trade"
-2026-12-22 14:32,7975502|KXNBBGAME-26DEC231730MOGUNIC-UNIC,kalshi,0.991,aehnlich,1,5.0,7975502,bknbb-ec-mog-2026-12-23,EC Uniao Corinthians vs. Mogi das Cruzes,EC Uniao Corinthians vs. Mogi das Cruzes,EC Uniao Corinthians,2026-12-30T22:30,Sports,"https://lnb.com.br/nbb/ | This market refers to the NBB game between EC Uniao Corinthians and Mogi das Cruzes, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event).
+2026-12-22 14:32,7975502|KXNBBGAME-26DEC231730MOGUNIC-UNIC,beide,0.991,aehnlich,1,5.0,7975502,bknbb-ec-mog-2026-12-23,EC Uniao Corinthians vs. Mogi das Cruzes,EC Uniao Corinthians vs. Mogi das Cruzes,EC Uniao Corinthians,2026-12-30T22:30,Sports,"https://lnb.com.br/nbb/ | This market refers to the NBB game between EC Uniao Corinthians and Mogi das Cruzes, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event).
 
 This market will resolve to ""EC Uniao Corinthians"" if EC Uniao Corinthians wins the game.
 
@@ -33492,7 +33492,7 @@ The qualifying value is the lowest temperature reported in the hourly temperatur
 Reading weather data
 Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
 Use caution when interpreting p"
-2026-12-23 06:28,7873164|KXUAEPLTOTAL-26DEC23AJMWAS-3,kalshi,0.738,aehnlich,1,2.0,7873164,uae1-ajm-aw-2026-12-23-more-markets,Ajman Club vs. Al Wasl FC - More Markets,Ajman Club vs. Al Wasl FC: O/U 2.5,O/U 2.5,2026-12-23T15:35,Sports,"https://uaeproleague.ae/ | In the upcoming UAE Pro League match between Ajman Club and Al Wasl FC, originally scheduled for Wednesday, December 23, 2026 at 10:35 AM ET (as of creation of the first market related to the event):
+2026-12-23 06:28,7873164|KXUAEPLTOTAL-26DEC23AJMWAS-3,beide,0.738,aehnlich,1,2.0,7873164,uae1-ajm-aw-2026-12-23-more-markets,Ajman Club vs. Al Wasl FC - More Markets,Ajman Club vs. Al Wasl FC: O/U 2.5,O/U 2.5,2026-12-23T15:35,Sports,"https://uaeproleague.ae/ | In the upcoming UAE Pro League match between Ajman Club and Al Wasl FC, originally scheduled for Wednesday, December 23, 2026 at 10:35 AM ET (as of creation of the first market related to the event):
 
 This market will resolve to ""Over"" if Ajman Club and Al Wasl FC combine to score 3 or more goals in this match.
 
@@ -33515,7 +33515,7 @@ Accelerated resolution:",KXEGYPLTOTAL-26DEC23MASGOU-2,KXEGYPLTOTAL,Al Masry vs E
 
 If the match begins play and is suspended or abandoned and does not resume within 48 hours of the originally scheduled kickoff, any market whose outcome is already certain s"
 2026-12-23 06:28,7873488|KXUAEPLGAME-26DEC23AJMWAS-WAS,kalshi,0.583,aehnlich,1,2.0,7873488,uae1-ajm-aw-2026-12-23-halftime-result,Ajman Club vs. Al Wasl FC - Halftime Result,Al Wasl FC leading at halftime?,Al Wasl FC,2026-12-23T15:35,Sports," | In the upcoming UAE Pro League match between Ajman Club and Al Wasl FC, originally scheduled for Wednesday, December 23, 2026 at 10:35 AM ET (as of creation of the first market related to the event): If Al Wasl FC leads at halftime, this market will resolve to ""Yes"". Otherwise, this market will resolve to ""No"". This market refers only to the outcome within the first half of regulation. Second-half goals, extra time, and penalty shootouts are excluded if played. If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that ",KXUAEPLGAME-26DEC23AJMWAS-WAS,KXUAEPLGAME,Ajman vs Al Wasl,Al Wasl wins,Al Wasl,2026-12-25T15:35,Sports,"If Al Wasl wins the Ajman vs Al Wasl professional UAE Pro League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | The following market refers to the Ajman vs Al Wasl professional UAE Pro League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties). If the game ends in a tie, the market called ""Tie"" resolves to Yes. If the game is cancelled or rescheduled to over 48 hours away, the market will resolve to a "
-2026-12-23 06:28,7999001|KXKLSGAME-26DEC230930KOLOKK-OKK,kalshi,0.988,aehnlich,1,5.0,7999001,bkkls-okk-kk4-2026-12-23,OKK Beograd vs. KK Kolubara LA 2003,OKK Beograd vs. KK Kolubara LA 2003,OKK Beograd,2026-12-30T14:30,Sports,"https://kls.rs/ | This market refers to the KLS game between OKK Beograd and KK Kolubara LA 2003, originally scheduled for Wednesday, December 23, 2026 at 9:30 AM ET (as of creation of the first market related to the event).
+2026-12-23 06:28,7999001|KXKLSGAME-26DEC230930KOLOKK-OKK,beide,0.988,aehnlich,1,5.0,7999001,bkkls-okk-kk4-2026-12-23,OKK Beograd vs. KK Kolubara LA 2003,OKK Beograd vs. KK Kolubara LA 2003,OKK Beograd,2026-12-30T14:30,Sports,"https://kls.rs/ | This market refers to the KLS game between OKK Beograd and KK Kolubara LA 2003, originally scheduled for Wednesday, December 23, 2026 at 9:30 AM ET (as of creation of the first market related to the event).
 
 This market will resolve to ""OKK Beograd"" if OKK Beograd wins the game.
 
@@ -33652,3 +33652,881 @@ This market will resolve to ""Anthony Susanto"" if Anthony Susanto is the offici
 If the match does not begin due to a walkover, withdrawal, or cancellation, this market will resolve to the last fair market price.
 
 ",KXITFMATCH-26DEC22TAKSUS-SUS,KXITFMATCH,Takahata vs Susanto,Anthony Susanto wins,Anthony Susanto,2026-12-30T01:30,Sports,"If Anthony Susanto wins the Riku Takahata vs Anthony Susanto professional men's tennis match in the 2026 M15 Bali Round of 32, then the market resolves to Yes. | If the tennis match is cancelled prior to the first point being played, or if either player withdraws prior to the first point (a walkover, in which no point is played), both markets resolve to $0.50 per contract. If the match begins (at least one point is played) and ends by retirement, default, or disqualification, the player recorded by the official governing body as the winner of the match will resolve to Yes. If the tennis match "
+2026-12-23 14:15,1353326|KXMXCPICOREYOY-27JAN07-T4.1,polymarket,0.369,schwach,0,1.71,1353326,mexico-annual-inflation-2026,Mexico Annual Inflation 2026,Will Mexico’s 2026 Annual Inflation be between 4.50% and 4.99%?,4.50% to 4.99%,2027-01-09T04:59,Inflation,"https://en.www.inegi.org.mx/app/saladeprensa/ | This is a market about the variation of consumer prices in Mexico over the 12-month period ending December 2026, as reported by the Mexican National Institute of Statistics and Geography (INEGI).
+
+This market will resolve according to the percentage change in Mexico’s Consumer Price Index over the 12-month period ending December 2026 (annual inflation for the month of December 2026), according to the monthly INEGI National Consumer Price Index (INPC) report for the specified month.
+
+The resolution source for this market will be the INEGI INPC rep",KXMXCPICOREYOY-27JAN07-T4.1,KXMXCPICOREYOY,Mexico core inflation rate YoY for December,Will Mexico’s full-month annual core inflation rate for December 2026 be above 4.1%?,Above 4.1%,2027-01-07T11:59,Economics,"If Mexico’s full-month annual core inflation rate for December 2026 is above 4.1%, then the market resolves to Yes. | The annual rate compares the core component of Mexico’s National Consumer Price Index (INPC) for December 2026 with its level in the same month one year earlier. INEGI also publishes a separate reading for the first half of each month. The full-month rate is used at its published precision."
+2026-12-23 14:15,5176882|KXCHINAAI-26DEC31-MOON,beide,0.791,eng,1,0.58,5176882,second-best-chinese-ai-company-end-of-december-2026,Second-Best Chinese AI Company end of December?,Will Moonshot be the second-best Chinese AI company at the end of December 2026?,Moonshot,2027-01-01T04:59,AI," | This market will resolve according to the second-highest ranked primarily Chinese company based on the arena.ai Text Arena (Overall) when the table under the ""Leaderboard"" tab filtered for ""Labs"" is checked on December 31, 2026, 12:00 PM ET.
+
+Chinese Companies include but are not limited to Alibaba, Moonshot, Baidu, Z.ai, Xiaomi, DeepSeek, ByteDance, MiniMax, Meituan, Tencent, and StepFun. Companies not headquartered in China or not primarily owned or operating within the Chinese technology ecosystem are not considered primarily Chinese.
+
+Results from the ""Lab Rank"" column under the ""Text A",KXCHINAAI-26DEC31-MOON,KXCHINAAI,Top Chinese AI company on December 31st,Top Chinese AI company on December 31st?,Moonshot,2026-12-31T15:00,Science and Technology,"If Moonshot is the Highest Ranked Chinese AI Company model on Arena AI Text Score (Remove Style Control) on Dec 31, 2026 at 10:00am ET, then the market resolves to Yes. | Qualifying Chinese AI companies are defined as a company whose global or primary operational headquarters is located in mainland China.
+
+Tied rankings shall be resolved using the publisher's official tie-breaking methodology; if none exists, all tied entities share the highest rank among them.
+
+If multiple candidates are tied for a given rank, then their Contracts will resolve to $1/(the number of candidates tied), rounded do"
+2026-12-23 14:15,7330456|KXFEAR-27JAN08-GREE,polymarket,0.6,aehnlich,0,6.67,7330456,fear-greed-index-on-january-8-2027,Fear & Greed Index on January 8?,Will the Fear & Greed Index be between 45 and 55 on January 8?,45–55,2027-01-09T04:59,Stocks,"https://www.cnn.com/markets/fear-and-greed | This market will resolve according to the CNN Fear & Greed Index closing value for January 8, 2027.
+
+The closing value is the value shown for January 8, 2027 in the ""Timeline"" tab (the historical chart) of the Fear & Greed Index at https://www.cnn.com/markets/fear-and-greed at the time CNN first shows a value for the next trading day after January 8, 2027. Changes CNN makes to the value for January 8, 2027 after that time are not considered, unless the value shown at that time was clearly erroneous, in which case the correction paragraph below appli",KXFEAR-27JAN08-GREE,KXFEAR,"Fear & Greed Index on Jan 8, 2027?","Fear & Greed Index on Jan 8, 2027?",Greed,2027-01-15T21:00,Financials,"If the value at 4:00 PM ET on Jan 8, 2027 is Greed, then the market resolves to Yes. | "
+2026-12-23 14:15,7866370|KXETHD-26DEC2317-T2209.99,polymarket,0.377,schwach,0,0.21,7866370,ethereum-above-on-december-23-2026,Ethereum above ___ on December 23?,"Will the price of Ethereum be above $1,500 on December 23?","1,500",2026-12-23T17:00,Ethereum,"https://www.binance.com/en/trade/ETH_USDT | This market will resolve to ""Yes"" if the Binance 1 minute candle for ETH/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title has a final ""Close"" price higher than the price specified in the title. Otherwise, this market will resolve to ""No"".
+
+The resolution source for this market is Binance, specifically the ETH/USDT ""Close"" prices currently available at https://www.binance.com/en/trade/ETH_USDT with ""1m"" and ""Candles"" selected on the top bar.
+
+Please note that this market is about the price according to Binance ETH/USD",KXETHD-26DEC2317-T2209.99,KXETHD,"ETH price on Dec 23, 2026 at 5pm EST?","Ethereum price at Dec 23, 2026 at 5pm EST?","$2,210 or above",2026-12-23T22:00,Crypto,"If the simple average of the sixty seconds of CF Benchmarks' Ethereum Real-Time Index (ERTI) before 5 PM EST is above 2209.99 at 5 PM EST on Dec 23, 2026, then the market resolves to Yes. | Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices."
+2026-12-23 14:15,7866388|KXETHD-26DEC2317-T2209.99,polymarket,0.377,schwach,0,0.21,7866388,ethereum-price-on-december-23-2026,Ethereum price on December 23?,"Will the price of Ethereum be between $1,400 and $1,500 on December 23?","1,400-1,500",2026-12-23T17:00,Ethereum,"https://www.binance.com/en/trade/ETH_USDT | This market will resolve according to the final ""Close"" price of the Binance 1 minute candle for ETH/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title. Otherwise, this market will resolve to ""No"".
+
+The resolution source for this market is Binance, specifically the ETH/USDT ""Close"" prices currently available at https://www.binance.com/en/trade/ETH_USDT with ""1m"" and ""Candles"" selected on the top bar.
+
+If the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.
+
+P",KXETHD-26DEC2317-T2209.99,KXETHD,"ETH price on Dec 23, 2026 at 5pm EST?","Ethereum price at Dec 23, 2026 at 5pm EST?","$2,210 or above",2026-12-23T22:00,Crypto,"If the simple average of the sixty seconds of CF Benchmarks' Ethereum Real-Time Index (ERTI) before 5 PM EST is above 2209.99 at 5 PM EST on Dec 23, 2026, then the market resolves to Yes. | Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices."
+2026-12-23 14:15,7872938|KXUAEPLGAME-26DEC23AJMWAS-WAS,polymarket,0.404,schwach,0,2.0,7872938,uae1-ajm-aw-2026-12-23,Ajman Club vs. Al Wasl FC,Will Al Wasl FC win on 2026-12-23?,Al Wasl FC,2026-12-23T15:35,Sports,"https://uaeproleague.ae/ | In the upcoming UAE Pro League match between Ajman Club and Al Wasl FC, originally scheduled for Wednesday, December 23, 2026 at 10:35 AM ET (as of creation of the first market related to the event):
+If Al Wasl FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally s",KXUAEPLGAME-26DEC23AJMWAS-WAS,KXUAEPLGAME,Ajman vs Al Wasl,Al Wasl wins,Al Wasl,2026-12-25T15:35,Sports,"If Al Wasl wins the Ajman vs Al Wasl professional UAE Pro League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | The following market refers to the Ajman vs Al Wasl professional UAE Pro League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties). If the game ends in a tie, the market called ""Tie"" resolves to Yes. If the game is cancelled or rescheduled to over 48 hours away, the market will resolve to a "
+2026-12-23 14:15,7927438|KXEGYPLGAME-26DEC23ZAMGAI-GAI,polymarket,0.456,aehnlich,1,2.0,7927438,egy1-zas-teg-2026-12-23,Zamalek SC vs. Tala'ea El Gaish SC,Will Zamalek SC vs. Tala'ea El Gaish SC end in a draw?,Draw (Zamalek SC vs. Tala'ea El Gaish SC),2026-12-23T18:00,Sports,"https://www.efa.com.eg/ | In the upcoming Egypt Egyptian Premier League match between Zamalek SC and Tala'ea El Gaish SC, originally scheduled for Wednesday, December 23, 2026 at 1:00 PM ET (as of creation of the first market related to the event):
+If the match ends in a draw, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not with",KXEGYPLGAME-26DEC23ZAMGAI-GAI,KXEGYPLGAME,Zamalek vs El Gaish,El Gaish wins,El Gaish,2026-12-25T18:00,Sports,"If El Gaish wins the Zamalek vs El Gaish professional Egyptian Premier League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | The following market refers to the Zamalek vs El Gaish professional Egyptian Premier League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties). If the game ends in a tie, the market called ""Tie"" resolves to Yes. If the game is cancelled or rescheduled to over 48 hours away, the "
+2026-12-23 14:15,7928634|KXPANAMAWEEKLY-26DEC27-T190,beide,0.54,aehnlich,0,1.42,7928634,ship-traffic-through-the-panama-canal-week-of-december-21,Ship traffic through the Panama Canal week of December 21?,Will 190+ ships transit the Panama Canal week of December 21?,190+,2026-12-28T04:59,trade,"https://portwatch.imf.org/pages/44d73fd00bbc4f73a16d46d5beb11b4d | This market will resolve to “Yes” if the total number of transit calls through the Panama Canal from December 21, 2026 to December 27, 2026, according to IMF PortWatch, is at least the number specified in the title. Otherwise, this market will resolve to “No”.
+
+The total is the sum of the daily figures for every date in the period. Daily figures are the total transit calls by container, dry bulk, roll-on/roll-off, general cargo, and tanker ships that IMF PortWatch publishes for each date.
+
+This market will resolve once IMF Port",KXPANAMAWEEKLY-26DEC27-T190,KXPANAMAWEEKLY,Traffic through the Panama Canal? (12/21 - 12/27),"Will there be more than 190 transit calls through the Panama Canal from Dec 21, 2026 to Dec 27, 2026?",Above 190,2026-12-29T15:00,Politics,"If the number of transit calls through the Panama Canal as reported by the IMF PortWatch is above 190 from Dec 21, 2026 to Dec 27, 2026, then the market resolves to Yes. | The total is calculated by summing daily counts from Dec 21, 2026 to Dec 27, 2026."
+2026-12-23 14:15,7942769|KXEGYPLTOTAL-26DEC23SMOPYR-3,beide,0.678,aehnlich,1,2.0,7942769,egy1-sms-pyf-2026-12-23-more-markets,Smouha SC vs. Pyramids FC - More Markets,Smouha SC vs. Pyramids FC: O/U 2.5,O/U 2.5,2026-12-23T18:00,Sports,"https://www.efa.com.eg/ | In the upcoming Egypt Egyptian Premier League match between Smouha SC and Pyramids FC, originally scheduled for Wednesday, December 23, 2026 at 1:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Smouha SC and Pyramids FC combine to score 3 or more goals in this match.
+
+If the combined total is fewer than 3 goals, this market will resolve to ""Under"".
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+
+Accelerated resolution: This",KXEGYPLTOTAL-26DEC23SMOPYR-3,KXEGYPLTOTAL,Smouha vs Pyramids: Total Goals,Will over 2.5 goals be scored?,Over 2.5 goals scored,2026-12-25T18:00,Sports,"If over 2.5 goals are scored in the Smouha vs Pyramids professional Egyptian Premier League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | If the match is cancelled before kickoff or kickoff is delayed by more than 48 hours from its originally scheduled time, this market settles at the fair market price.
+
+If the match begins play and is suspended or abandoned and does not resume within 48 hours of the originally scheduled kickoff, any market whose outcome is already certain set"
+2026-12-23 14:15,7942776|KXEGYPLBTTS-26DEC23SMOPYR-BTTS,polymarket,0.744,aehnlich,1,2.0,7942776,egy1-sms-pyf-2026-12-23-more-markets,Smouha SC vs. Pyramids FC - More Markets,Smouha SC vs. Pyramids FC: Both Teams to Score,Both Teams to Score,2026-12-23T18:00,Sports,"https://www.efa.com.eg/ | In the upcoming Egypt Egyptian Premier League match between Smouha SC and Pyramids FC, originally scheduled for Wednesday, December 23, 2026 at 1:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Yes"" if both Smouha SC and Pyramids FC each score at least one goal during the match.
+
+This market will resolve to ""No"" if either team fails to score (i.e., if one or both teams finish with zero goals).
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if ",KXEGYPLBTTS-26DEC23SMOPYR-BTTS,KXEGYPLBTTS,Smouha vs Pyramids: BTTS,Both Teams To Score,Both Teams To Score,2026-12-25T18:00,Sports,"If Smouha and Pyramids both score a goal in the Smouha vs Pyramids Egyptian Premier League match originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | Own goals count towards the team awarded the goal.
+
+If the match is cancelled before kickoff or kickoff is delayed by more than 48 hours from its originally scheduled time, this market settles at the fair market price.
+
+If the match begins play and is suspended or abandoned and does not resume within 48 hours of the originally scheduled kickoff, an"
+2026-12-23 14:15,7947601|KXBTCPRICE-30000-26DEC27,polymarket,0.411,schwach,0,0.5,7947601,bitcoin-above-on-december-27-2026,Bitcoin above ___ on December 27?,"Will the price of Bitcoin be above $48,000 on December 27?","48,000",2026-12-27T17:00,Bitcoin,"https://www.binance.com/en/trade/BTC_USDT | This market will resolve to ""Yes"" if the Binance 1 minute candle for BTC/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title has a final ""Close"" price higher than the price specified in the title. Otherwise, this market will resolve to ""No"".
+
+The resolution source for this market is Binance, specifically the BTC/USDT ""Close"" prices currently available at https://www.binance.com/en/trade/BTC_USDT with ""1m"" and ""Candles"" selected on the top bar.
+
+Please note that this market is about the price according to Binance BTC/USD",KXBTCPRICE-30000-26DEC27,KXBTCPRICE,When will Bitcoin fall below $30k?,"Will Bitcoin be below $30,000 by Dec 27, 2026 at 11:59 PM ET?","By Dec 27, 2026",2026-12-28T04:59,Crypto,"If the Bitcoin spot price according to the CF Bitcoin Real-Time Index is below $30000 starting Dec 16, 2026 and before Dec 27, 2026 at 11:59 PM ET, then the market resolves to Yes. | The market resolves based on the CF Bitcoin Real-Time Index (BRTI) using a trimmed mean calculation. The resolution value is calculated by taking all BRTI values for each minute from market issuance until the specified time on the target date, removing the top 20% and bottom 20% of values, then averaging the remaining 60% of values. If the BRTI crosses the threshold at any point during the measurement period (trig"
+2026-12-23 14:15,7950015|KXSLGREECEGAME-26DEC23OLYAEK-OLY,polymarket,0.36,schwach,0,2.0,7950015,gre1-oly-aek-2026-12-23-more-markets,Olympiacos Piraeus vs. AEK Athens - More Markets,Spread: Olympiacos Piraeus (-1.5),Olympiacos Piraeus (-1.5),2026-12-23T18:00,Sports,"https://www.slgr.gr/ | In the upcoming Greece Super League match between Olympiacos Piraeus and AEK Athens, originally scheduled for Wednesday, December 23, 2026 at 1:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Olympiacos Piraeus"" if Olympiacos Piraeus wins the match by 2 or more goals.
+
+Otherwise, this market will resolve to ""AEK Athens"".
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+
+If the match is canceled, delayed, postponed, suspended or otherwise",KXSLGREECEGAME-26DEC23OLYAEK-OLY,KXSLGREECEGAME,Olympiacos vs AEK Athens,Olympiacos wins,Olympiacos,2026-12-25T18:00,Sports,"If Olympiacos wins the Olympiacos vs AEK Athens professional Greece Super League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | The following market refers to the Olympiacos vs AEK Athens professional Greece Super League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties). If the game ends in a tie, the market called ""Tie"" resolves to Yes. If the game is cancelled or rescheduled to over 48 hours away, "
+2026-12-23 14:15,7966344|KXBTCEVENT-28DEC260930-T4800000,polymarket,0.351,schwach,0,0.1,7966344,bitcoin-price-on-december-28-2026,Bitcoin price on December 28?,"Will the price of Bitcoin be between $46,000 and $48,000 on December 28?","46,000-48,000",2026-12-28T17:00,Bitcoin,"https://www.binance.com/en/trade/BTC_USDT | This market will resolve according to the final ""Close"" price of the Binance 1 minute candle for BTC/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title. Otherwise, this market will resolve to ""No"".
+
+The resolution source for this market is Binance, specifically the BTC/USDT ""Close"" prices currently available at https://www.binance.com/en/trade/BTC_USDT with ""1m"" and ""Candles"" selected on the top bar.
+
+If the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.
+
+P",KXBTCEVENT-28DEC260930-T4800000,KXBTCEVENT,Bitcoin at 9:30am ET · US advance trade report,Will Bitcoin be above $48000 on Dec 28 at 9:30am ET?,Above $48000,2026-12-28T14:30,Crypto,"If the simple average of CF Benchmarks' Bitcoin Real-Time Index (BRTI) over the 60 seconds immediately before 9:30am EST on Dec 28, 2026 is above $48000 per bitcoin, then the market resolves to Yes. | Settlement uses the simple average of CF Benchmarks' Bitcoin Real-Time Index (BRTI) over the 60 seconds immediately before the specified observation time. If data are unavailable or incomplete at expiration, affected markets resolve to No."
+2026-12-23 14:15,7978843|KXHIGHCLTFM-26DEC23-T18.9,polymarket,0.445,schwach,0,0.63,7978843,highest-temperature-in-istanbul-on-december-24-2026,Highest temperature in Istanbul on December 24?,Will the highest temperature in Istanbul be 12°C on December 24?,12°C,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=LTFM&format=raw&date=2026-12-25T00:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at Istanbul Airport (LTFM) on 24 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Istanbul Airport (LTFM) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nominal",KXHIGHCLTFM-26DEC23-T18.9,KXHIGHCLTFM,"Highest temperature in Istanbul on Dec 23, 2026?","Will the maximum temperature in Istanbul on Dec 23, 2026 be 19° or above?",19° or above,2026-12-23T20:59,Climate and Weather,"If the maximum temperature recorded at Istanbul (LTFM) for Dec 23, 2026 is greater than 18.9°C according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting preliminary Weather C"
+2026-12-23 14:15,7978895|KXLOWCEGLL-26DEC23-T8.9,polymarket,0.745,eng,1,0.5,7978895,lowest-temperature-in-london-on-december-24-2026,Lowest temperature in London on December 24?,Will the lowest temperature in London be 9°C on December 24?,9°C,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=EGLC&format=raw&date=2026-12-25T03:00:00Z&hours=30 | This market will resolve to the temperature range that contains the lowest temperature reported at London City Airport (EGLC) on 24 Dec '26.
+
+The qualifying value is the lowest temperature reported in the hourly temperature remark of any routine (METAR) observation for London City Airport (EGLC) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nom",KXLOWCEGLL-26DEC23-T8.9,KXLOWCEGLL,"Lowest temperature in London on Dec 23, 2026?","Will the minimum temperature in London on Dec 23, 2026 be 9° or above?",9° or above,2026-12-23T23:59,Climate and Weather,"If the minimum temperature recorded at London (EGLL) for Dec 23, 2026 is greater than 8.9°C according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting preliminary Weather Comp"
+2026-12-23 14:15,7979029|KXLOWCVHHH-26DEC23-T21.9,polymarket,0.482,aehnlich,0,0.83,7979029,lowest-temperature-in-hong-kong-on-december-24-2026,Lowest temperature in Hong Kong on December 24?,Will the lowest temperature in Hong Kong be 19°C on December 24?,19°C,2026-12-24T12:00,Weather," | This market will resolve to the temperature range that contains the lowest temperature recorded by the Hong Kong Observatory in degrees Celsius on 24 Dec '26.
+
+The resolution source for this market will be information from the Hong Kong Observatory, specifically the ""Absolute Daily Min (deg. C)"" the specified date once information is finalized in the relevant ""Daily Extract"", available here: https://www.weather.gov.hk/en/cis/climat.htm
+
+In the event that there is no data for the observation date by 11:59 PM ET on the seventh day following the observation date, this market will resolve to th",KXLOWCVHHH-26DEC23-T21.9,KXLOWCVHHH,"Lowest temperature in Hong Kong on Dec 23, 2026?","Will the minimum temperature in Hong Kong on Dec 23, 2026 be 22° or above?",22° or above,2026-12-23T15:59,Climate and Weather,"If the minimum temperature recorded at Hong Kong (VHHH) for Dec 23, 2026 is greater than 21.9°C according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting preliminary Weather "
+2026-12-23 14:15,7980160|KXHIGHTSEA-26DEC23-B44.5,polymarket,0.435,schwach,1,0.17,7980160,highest-temperature-in-dallas-on-december-24-2026,Highest temperature in Dallas on December 24?,Will the highest temperature in Dallas be between 44°F and 45°F on December 24?,44°F to 45°F,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KDAL&format=raw&date=2026-12-25T09:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at Dallas Love Field (KDAL) on 24 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Dallas Love Field (KDAL) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nomin",KXHIGHTSEA-26DEC23-B44.5,KXHIGHTSEA,"Highest temperature in Seattle on Dec 23, 2026?","Will the maximum temperature be 44-45° on Dec 23, 2026?",44° to 45°,2026-12-24T07:59,Climate and Weather,"If the maximum temperature recorded at Seattle (CLISEA) for Dec 23, 2026, is between 44-45° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting preli"
+2026-12-23 14:15,7980217|KXHIGHTBOS-26DEC23-T51,polymarket,0.445,schwach,1,0.29,7980217,highest-temperature-in-houston-on-december-24-2026,Highest temperature in Houston on December 24?,Will the highest temperature in Houston be between 50°F and 51°F on December 24?,50°F to 51°F,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KHOU&format=raw&date=2026-12-25T09:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at William P. Hobby Airport (KHOU) on 24 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for William P. Hobby Airport (KHOU) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued",KXHIGHTBOS-26DEC23-T51,KXHIGHTBOS,"Highest temperature in Boston on Dec 23, 2026?","Will the maximum temperature be <51° on Dec 23, 2026?",50° or below,2026-12-24T04:59,Climate and Weather,"If the maximum temperature recorded at Boston (CLIBOS) for Dec 23, 2026, is less than 51° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting prelimi"
+2026-12-23 14:15,7981064|KXHIGHCSBGR-26DEC23-B35.95,polymarket,0.417,schwach,0,0.38,7981064,highest-temperature-in-sao-paulo-on-december-24-2026,Highest temperature in Sao Paulo on December 24?,Will the highest temperature in Sao Paulo be 35°C on December 24?,35°C,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=SBGR&format=raw&date=2026-12-25T06:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at Sao Paulo-Guarulhos International Airport (SBGR) on 24 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Sao Paulo-Guarulhos International Airport (SBGR) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other repor",KXHIGHCSBGR-26DEC23-B35.95,KXHIGHCSBGR,"Highest temperature in São Paulo on Dec 23, 2026?","Will the maximum temperature in São Paulo on Dec 23, 2026 be between 35° and 36.9°, inclusive?",35° to 36.9°,2026-12-24T02:59,Climate and Weather,"If the maximum temperature recorded at São Paulo (SBGR) for Dec 23, 2026 is between 35 and 36.9°C according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting preliminary Weathe"
+2026-12-23 14:15,7981087|KXHIGHCEBBR-26DEC23-T13.9,polymarket,0.354,schwach,1,0.54,7981087,highest-temperature-in-toronto-on-december-24-2026,Highest temperature in Toronto on December 24?,Will the highest temperature in Toronto be 14°C on December 24?,14°C,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=CYYZ&format=raw&date=2026-12-25T08:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at Toronto Pearson Intl Airport (CYYZ) on 24 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Toronto Pearson Intl Airport (CYYZ) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including on",KXHIGHCEBBR-26DEC23-T13.9,KXHIGHCEBBR,"Highest temperature in Brussels on Dec 23, 2026?","Will the maximum temperature in Brussels on Dec 23, 2026 be 14° or above?",14° or above,2026-12-23T22:59,Climate and Weather,"If the maximum temperature recorded at Brussels (EBBR) for Dec 23, 2026 is greater than 13.9°C according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting preliminary Weather C"
+2026-12-23 14:15,8001195|KXHIGHCEGLL-26DEC23-B14.95,polymarket,0.499,aehnlich,0,1.5,8001195,highest-temperature-in-london-on-december-25-2026,Highest temperature in London on December 25?,Will the highest temperature in London be 14°C on December 25?,14°C,2026-12-25T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=EGLC&format=raw&date=2026-12-26T03:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at London City Airport (EGLC) on 25 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for London City Airport (EGLC) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the n",KXHIGHCEGLL-26DEC23-B14.95,KXHIGHCEGLL,"Highest temperature in London on Dec 23, 2026?","Will the maximum temperature in London on Dec 23, 2026 be between 14° and 15.9°, inclusive?",14° to 15.9°,2026-12-23T23:59,Climate and Weather,"If the maximum temperature recorded at London (EGLL) for Dec 23, 2026 is between 14 and 15.9°C according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting preliminary Weather C"
+2026-12-23 14:15,8003968|KXHIGHAUS-26DEC23-B65.5,polymarket,0.517,aehnlich,0,1.25,8003968,highest-temperature-in-austin-on-december-25-2026,Highest temperature in Austin on December 25?,Will the highest temperature in Austin be between 64°F and 65°F on December 25?,64°F to 65°F,2026-12-25T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KAUS&format=raw&date=2026-12-26T09:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at Austin-Bergstrom International Airport (KAUS) on 25 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Austin-Bergstrom International Airport (KAUS) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is r",KXHIGHAUS-26DEC23-B65.5,KXHIGHAUS,"Highest temperature in Austin on Dec 23, 2026?","Will the maximum temperature be 65-66° on Dec 23, 2026?",65° to 66°,2026-12-24T05:59,Climate and Weather,"If the maximum temperature recorded at Austin (CLIAUS) for Dec 23, 2026, is between 65-66° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting prelim"
+2026-12-23 14:15,3004798|KXNFLFFLEADERTOP-27WRT5-CWATSON9,kalshi,0.5,aehnlich,0,5.63,3004798,pro-football-2026-27-receiving-yards-leader-20260715211950725,Pro Football: 2026-27 Receiving Yards Leader,Will Christian Watson finish the 2026-27 NFL regular season with the most receiving yards?,Christian Watson,2027-01-12T23:59,NFL,"https://polymarket.com/_next/image?url=https%3A%2F%2Fpolymarket-upload.s3.us-east-2.amazonaws.com%2Ffootball-logo.png&w=256&q=75 | This market will resolve in favor of the player that finishes the 2026-27 NFL regular season with the most receiving yards.
+
+In the event of a tie, this market will resolve in favor of the tied player with more receiving touchdowns during the 2026-27 NFL regular season. If a tie still persists, this market will resolve in favor of the player with a higher yards per reception average during the 2026-27 NFL regular season. If a tie still persists, this market will re",KXNFLFFLEADERTOP-27WRT5-CWATSON9,KXNFLFFLEADERTOP,Top 5 Fantasy WR,Will Christian Watson be a top 5 fantasy WR in the 2026-27 Pro Football regular season?,Christian Watson,2027-01-18T15:00,Sports,"If Christian Watson finishes top 5 in scoring among wide receivers for the 2026-27 Pro Football regular season, then the market resolves to Yes. | If Sleeper ranks wide receivers with the same score in distinct places at expiration, use those places. If a tie remains at the Top 5 cutoff, count $1 for each qualifying place still open and divide that amount equally among all wide receivers in the tie, including any without a listed contract. Round each Yes payout down to the nearest cent. Each No contract pays $1 minus the rounded Yes payout.
+
+For example, if three wide receivers remain tied for"
+2026-12-23 14:15,7973111|KXNCAAFSPREAD-27JAN01IOWAND-ND6,kalshi,0.556,aehnlich,0,2.0,7973111,cfb-iowa-nd-2027-01-01,Iowa vs. Notre Dame,Iowa vs. Notre Dame: O/U 63.5,O/U 63.5,2027-01-01T17:00,Sports,"http://collegefootballplayoff.com | This market refers to the college football game between Iowa and Notre Dame, originally scheduled for January 1, 2027, 12:00 PM ET (as of creation of the first market related to the event).
+
+This market will resolve to ""Over"" if Iowa and Notre Dame combine to score 64 or more points in this game. If the combined total is fewer than 64 points, this market will resolve to ""Under"".
+
+Overtime is included if played.
+
+If the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled d",KXNCAAFSPREAD-27JAN01IOWAND-ND6,KXNCAAFSPREAD,Iowa vs Notre Dame: Spread,Notre Dame wins by over 5.5 points,Notre Dame wins by over 5.5 points,2027-01-03T17:00,Sports,"If Notre Dame wins by more than 5.5 points in the Iowa vs Notre Dame college football game originally scheduled for Jan 1, 2027, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their resp"
+2026-12-23 14:15,7476661|KXRAINNYCM-26DEC-9,kalshi,0.38,schwach,0,0.0,7476661,precipitation-in-nyc-in-december-20270307,Precipitation in NYC in December?,Will NYC have more than 6 inches of precipitation in December?,">6""",2027-01-01T04:59,Science," | This market will resolve according to the total precipitation in inches in Central Park, New York City between December 1 and December 31, 2026, 11:59PM ET according to the National Oceanic and Atmospheric Administration (NOAA).
+
+If the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.
+
+The resolution source for this market will be NOAA, specifically the figure for December 2026 when the ""Monthly summarized data"" for ""Central Park NY"" is selected with the variable set to ""Precipitation"" at the https://www.weather.gov/wrh/climate?wf",KXRAINNYCM-26DEC-9,KXRAINNYCM,Rain in NYC in Dec 2026?,Rain in NYC in Dec 2026?,Above 9 inches,2027-01-01T04:59,Climate and Weather,"If the total precipitation at Central Park, New York City in Dec 2026 is strictly greater than 9 inches, then the market resolves to Yes. | "
+2026-12-23 14:15,7780507|KXWTIDIRY-26DEC31H1430-T85,kalshi,0.405,schwach,0,0.4,7780507,what-price-will-wti-hit-in-december-2026,What will WTI Crude Oil (WTI) hit in December 2026?,Will WTI Crude Oil (WTI) hit (LOW) $30 in December?,↓ $30,2027-01-01T04:59,Finance,"https://app.pyth.com/explore/Commodities.Index.UWTI%2FUSD | This market will resolve to ""Yes"" if, at any point after market creation and during a Pyth market session of December 2026, any Pyth 1-minute candle for the Active Month of US WTI crude oil (CL) futures (denoted by Pyth as ""UWTI"") has a final ""High"" or ""Low"" price equal to or beyond (above for ↑ High Prices, below for ↓ Low Prices) the listed price. Otherwise, this market will resolve to ""No"".
+
+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@",KXWTIDIRY-26DEC31H1430-T85,KXWTIDIRY,WTI price at year end?,"Will the price of WTI oil be above 85 on December 31, 2026 at 02:30 PM EST?",85 or above,2026-12-31T19:30,Commodities,"If the settlement price of WTI Crude Oil on December 31, 2026 at 02:30 PM EST is above 85 USD/Bbl, then the market resolves to Yes. | Settlement is based on the February 2027 contract released on December 31, 2026."
+2026-12-23 14:15,8004438|KXWT20MATCH-26DEC301100INDRSA-RSA,kalshi,0.44,schwach,1,0.5,8004438,crint-zaf-gbr-2026-12-26,Test Match: South Africa vs England,Will South Africa win?,South Africa,2027-01-02T08:00,Sports,"https://www.espncricinfo.com/ | This market refers to the South Africa vs England cricket match, originally scheduled for Saturday, December 26, 2026 at 3:00 AM ET (as of creation of the first market related to the event).
+
+This market will resolve to the team that wins the match. If the match ends in a draw or a tie, this market will resolve to ""Draw"".
+
+If the match is canceled before it begins, or is abandoned before the toss occurs, this market will resolve to the last fair market price, even if a team is awarded the match or advances.
+
+If the match is delayed more than five days from its o",KXWT20MATCH-26DEC301100INDRSA-RSA,KXWT20MATCH,South Africa vs India,South Africa wins,South Africa,2027-01-01T20:00,Sports,"If South Africa wins the South Africa vs India women's professional India Women Tour of South Africa T20s cricket match originally scheduled for Dec 30, 2026 at 11:00 AM EST, then the market resolves to Yes. | If the South Africa vs India women's professional India Women Tour of South Africa T20s cricket match originally scheduled for Dec 30, 2026 at 11:00 AM EST ends in a tie, draw, no result (NR), abandonment, or cancellation, and no official winner is declared, all markets will resolve to $0.50.
+In the event of a forfeit, disqualification, or concession:
+  If it occurs before the match begi"
+2026-12-23 14:15,8005641|KXEFLL1GAME-26DEC29WIGNOC-NOC,kalshi,0.413,schwach,0,2.0,8005641,el1-wig-not-2026-12-29-more-markets,Wigan Athletic FC vs. Notts County FC - More Markets,Wigan Athletic FC vs. Notts County FC: O/U 8.5,O/U 8.5,2026-12-29T19:45,Sports,"https://www.efl.com/ | In the upcoming League One match between Wigan Athletic FC and Notts County FC, originally scheduled for Tuesday, December 29, 2026 at 2:45 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Wigan Athletic FC and Notts County FC combine to score 9 or more goals in this match.
+
+If the combined total is fewer than 9 goals, this market will resolve to ""Under"".
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+
+Accelerated resolution: This",KXEFLL1GAME-26DEC29WIGNOC-NOC,KXEFLL1GAME,Wigan vs Notts,Notts wins,Notts,2026-12-31T19:45,Sports,"If Notts wins the Wigan vs Notts professional EFL League One soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | The following market refers to the Wigan vs Notts professional EFL League One soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties). If the game ends in a tie, the market called ""Tie"" resolves to Yes. If the game is cancelled or rescheduled to over 48 hours away, the market will resolve to a fair p"
+2026-12-23 14:15,8004438|KXWT20MATCH-26DEC291100INDRSA-RSA,kalshi,0.44,schwach,1,1.5,8004438,crint-zaf-gbr-2026-12-26,Test Match: South Africa vs England,Will South Africa win?,South Africa,2027-01-02T08:00,Sports,"https://www.espncricinfo.com/ | This market refers to the South Africa vs England cricket match, originally scheduled for Saturday, December 26, 2026 at 3:00 AM ET (as of creation of the first market related to the event).
+
+This market will resolve to the team that wins the match. If the match ends in a draw or a tie, this market will resolve to ""Draw"".
+
+If the match is canceled before it begins, or is abandoned before the toss occurs, this market will resolve to the last fair market price, even if a team is awarded the match or advances.
+
+If the match is delayed more than five days from its o",KXWT20MATCH-26DEC291100INDRSA-RSA,KXWT20MATCH,South Africa vs India,South Africa wins,South Africa,2026-12-31T20:00,Sports,"If South Africa wins the South Africa vs India women's professional India Women Tour of South Africa T20s cricket match originally scheduled for Dec 29, 2026 at 11:00 AM EST, then the market resolves to Yes. | If the South Africa vs India women's professional India Women Tour of South Africa T20s cricket match originally scheduled for Dec 29, 2026 at 11:00 AM EST ends in a tie, draw, no result (NR), abandonment, or cancellation, and no official winner is declared, all markets will resolve to $0.50.
+In the event of a forfeit, disqualification, or concession:
+  If it occurs before the match begi"
+2026-12-23 14:15,7981923|KXRAINWKND-26DEC26-MIA,kalshi,0.387,schwach,1,3.42,7981923,where-will-it-rain-on-december-23-2026,Where will it rain on December 23?,"Will it rain in Miami, FL on December 23?","Miami, FL",2026-12-24T19:00,Weather,"https://forecast.weather.gov/product.php?site=NWS&product=CLI&issuedby=MIA | This market will resolve to ""Yes"" if Miami, FL records measurable precipitation on December 23, 2026. Otherwise, this market will resolve to ""No"".
+
+Measurable precipitation means 0.01 inches or more as reported by the PRECIPITATION (IN) figure in the NWS Daily Climate Report (CLI) for the city's station.
+
+A report of trace (""T"") does not qualify.
+
+The PRECIPITATION (IN) figure measures total liquid-equivalent precipitation and does not distinguish between precipitation types.
+
+The observation period is the NWS climate",KXRAINWKND-26DEC26-MIA,KXRAINWKND,Where will it rain this weekend (Dec 26 - Dec 27)?,"Will it rain in Miami between Dec 26 and Dec 27, 2026?",Miami,2026-12-28T05:00,Climate and Weather,"If the total precipitation at CLIMIA in Miami on any day within December 26, 2026 through December 27, 2026 is strictly greater than 0 inches, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market as reported by the Weather Company.
+
+Reading weather data
+Data for CLIMIA can be found at https://weather.com/kalshi.
+“Trace” amounts (T) and missing daily precipitation values are counted as 0 inches. "
+2026-12-23 14:15,7298990|KXRT-WER-65,kalshi,0.515,aehnlich,0,0.0,7298990,werwulf-rotten-tomatoes-score-20261228,"""Werwulf"" Rotten Tomatoes Score?","Will ""Werwulf"" score at least 90 on the Rotten Tomatoes Tomatometer?",90+,2026-12-28T15:00,Movies," | This market will resolve to ""Yes"" if the displayed Rotten Tomatoes ""All Critics"" Tomatometer score for Werwulf is at least equal to the specified number at 10:00 AM ET on December 28, 2026. Otherwise, this market will resolve to ""No"".
+
+If, for any reason, the resolution data is unavailable at this market's specified end time, the resolution source will be checked until the relevant data is available. This market will resolve to ""No"" if no data is available by January 1, 2027, 11:59 PM ET.",KXRT-WER-65,KXRT,Werwulf · Rotten Tomatoes score,Werwulf Rotten Tomatoes score?,Above 65,2026-12-28T15:00,Entertainment,"If Werwulf has a Tomatometer score of above 65 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes. | The ""Fresh!"" and ""Certified Fresh!"" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve ""Above 75"" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.
+
+This market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate an endorsement o"
+2026-12-23 14:15,7351304|KXRT-ANG-20,kalshi,0.664,aehnlich,0,0.0,7351304,the-angry-birds-movie-3-rotten-tomatoes-score-20261228,"""The Angry Birds Movie 3"" Rotten Tomatoes Score?","Will ""The Angry Birds Movie 3"" score at least 35 on the Rotten Tomatoes Tomatometer?",35+,2026-12-28T15:00,Movies," | This market will resolve to ""Yes"" if the displayed Rotten Tomatoes ""All Critics"" Tomatometer score for The Angry Birds Movie 3 is at least equal to the specified number at 10:00 AM ET on December 28, 2026. Otherwise, this market will resolve to ""No"".
+
+If, for any reason, the resolution data is unavailable at this market's specified end time, the resolution source will be checked until the relevant data is available. This market will resolve to ""No"" if no data is available by January 1, 2027, 11:59 PM ET.",KXRT-ANG-20,KXRT,The Angry Birds Movie 3 · Rotten Tomatoes score,The Angry Birds Movie 3 Rotten Tomatoes score?,Above 20,2026-12-28T15:00,Entertainment,"If The Angry Birds Movie 3 has a Tomatometer score of above 20 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes. | The ""Fresh!"" and ""Certified Fresh!"" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve ""Above 75"" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.
+
+This market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate "
+2026-12-23 14:15,7974425|KXNHLGAME-26DEC26WPGMIN-WPG,kalshi,0.502,aehnlich,1,2.0,7974425,nhl-wpg-min-2026-12-26,Winnipeg Jets vs. Minnesota Wild,Winnipeg Jets vs. Minnesota Wild,Winnipeg Jets,2026-12-27T00:00,Sports,"https://www.nhl.com/scores | In the upcoming NHL game between Winnipeg Jets and Minnesota Wild, originally scheduled for Saturday, December 26, 2026 at 7:00 PM ET (as of creation of the first market related to the event):
+If the Winnipeg Jets win, the market will resolve to ""Winnipeg Jets"".
+If the Minnesota Wild win, the market will resolve to ""Minnesota Wild"".
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not st",KXNHLGAME-26DEC26WPGMIN-WPG,KXNHLGAME,Winnipeg vs Minnesota,Winnipeg wins,Winnipeg,2026-12-29T00:00,Sports,"If Winnipeg wins the Winnipeg vs Minnesota NHL game originally scheduled for Dec 26, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, both markets will resolve to a fair price."
+2026-12-23 14:15,8004438|KXWT20MATCH-26DEC261100INDRSA-RSA,kalshi,0.44,schwach,1,4.5,8004438,crint-zaf-gbr-2026-12-26,Test Match: South Africa vs England,Will South Africa win?,South Africa,2027-01-02T08:00,Sports,"https://www.espncricinfo.com/ | This market refers to the South Africa vs England cricket match, originally scheduled for Saturday, December 26, 2026 at 3:00 AM ET (as of creation of the first market related to the event).
+
+This market will resolve to the team that wins the match. If the match ends in a draw or a tie, this market will resolve to ""Draw"".
+
+If the match is canceled before it begins, or is abandoned before the toss occurs, this market will resolve to the last fair market price, even if a team is awarded the match or advances.
+
+If the match is delayed more than five days from its o",KXWT20MATCH-26DEC261100INDRSA-RSA,KXWT20MATCH,South Africa vs India,South Africa wins,South Africa,2026-12-28T20:00,Sports,"If South Africa wins the South Africa vs India women's professional India Women Tour of South Africa T20s cricket match originally scheduled for Dec 26, 2026 at 11:00 AM EST, then the market resolves to Yes. | If the South Africa vs India women's professional India Women Tour of South Africa T20s cricket match originally scheduled for Dec 26, 2026 at 11:00 AM EST ends in a tie, draw, no result (NR), abandonment, or cancellation, and no official winner is declared, all markets will resolve to $0.50.
+In the event of a forfeit, disqualification, or concession:
+  If it occurs before the match begi"
+2026-12-23 14:15,7926101|KXEFLL2GAME-26DEC26SALGRI-GRI,kalshi,0.561,aehnlich,1,2.0,7926101,el2-sal-gri-2026-12-26-halftime-result,Salford City FC vs. Grimsby Town FC - Halftime Result,Grimsby Town FC leading at halftime?,Grimsby Town FC,2026-12-26T15:00,Sports," | In the upcoming League Two match between Salford City FC and Grimsby Town FC, originally scheduled for Saturday, December 26, 2026 at 10:00 AM ET (as of creation of the first market related to the event): If Grimsby Town FC leads at halftime, this market will resolve to ""Yes"". Otherwise, this market will resolve to ""No"". This market refers only to the outcome within the first half of regulation. Second-half goals, extra time, and penalty shootouts are excluded if played. If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stop",KXEFLL2GAME-26DEC26SALGRI-GRI,KXEFLL2GAME,Salford vs Grimsby Town,Grimsby Town wins,Grimsby Town,2026-12-28T15:00,Sports,"If Grimsby Town wins the Salford vs Grimsby Town professional EFL League Two soccer game originally scheduled for Dec 26, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | The following market refers to the Salford vs Grimsby Town professional EFL League Two soccer game originally scheduled for Dec 26, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties). If the game ends in a tie, the market called ""Tie"" resolves to Yes. If the game is cancelled or rescheduled to over 48 hours away, the market"
+2026-12-23 14:15,7983720|KXEFLCHAMPIONSHIPGAME-26DEC26BOLBUR-BUR,kalshi,0.536,aehnlich,1,2.0,7983720,elc-bol-bur-2026-12-26-first-to-score,Bolton Wanderers FC vs. Burnley FC - First Team to Score,Burnley FC to score first vs. Bolton Wanderers FC?,Burnley FC,2026-12-26T12:30,Sports," | In the upcoming EFL Championship match between Bolton Wanderers FC and Burnley FC, originally scheduled for Saturday, December 26, 2026 at 7:30 AM ET (as of creation of the first market related to the event): This market will resolve to ""Bolton Wanderers FC"" if Bolton Wanderers FC is the first to score. This market will resolve to ""Burnley FC"" if Burnley FC is the first to score. If neither team scores, this market will resolve to ""Neither"". This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played. If this market's ",KXEFLCHAMPIONSHIPGAME-26DEC26BOLBUR-BUR,KXEFLCHAMPIONSHIPGAME,Bolton vs Burnley,Burnley wins,Burnley,2026-12-28T12:30,Sports,"If Burnley wins the Bolton vs Burnley professional EFL Championship soccer game originally scheduled for Dec 26, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | The following market refers to the Bolton vs Burnley professional EFL Championship soccer game originally scheduled for Dec 26, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties). If the game ends in a tie, the market called ""Tie"" resolves to Yes. If the game is cancelled or rescheduled to over 48 hours away, the market will resolve"
+2026-12-23 14:15,7003357|KXPERFORM-NFLXMAS26-SAB,kalshi,0.84,eng,1,0.42,7003357,who-will-be-in-the-2026-nfl-christmas-day-halftime-show,Who will be in the 2026 NFL Christmas Day halftime show?,Will Sabrina Carpenter appear at the 2026 NFL Christmas Day halftime show?,Sabrina Carpenter,2026-12-26T04:59,Music," | Netflix's NFL Christmas Day games are scheduled to be played on December 25, 2026.
+
+This market will resolve to “Yes” if the listed person appears in a Netflix NFL Christmas Day Halftime Show. Otherwise, this market will resolve to “No”.
+
+A person will be considered to appear in a Netflix NFL Christmas Day Halftime Show if they appear live and in person on the official broadcast within one of the following areas: i) the field of play, including the end zones; ii) any surrounding field-level areas below the first level of stands, such as the sidelines, areas behind the end zones, and tunnels",KXPERFORM-NFLXMAS26-SAB,KXPERFORM,NFL Christmas Day halftime show: Who will perform,Will Sabrina Carpenter perform at any 2026 NFL Christmas Day halftime show?,Sabrina Carpenter,2026-12-26T15:00,Entertainment,"If Sabrina Carpenter performs (or it is announced that they will perform) at any 2026 NFL Christmas Day halftime show during the official event timeframe, then the market resolves to Yes. | Additional clarification(s):
+
+Sabrina Carpenter appears on stage or in the official broadcast or stream; AND
+
+Sabrina Carpenter actively and perceptibly contributes to a musical performance by singing (including audible lead or backing vocals), rapping, playing a musical instrument, DJ-ing, or conducting a live band; AND
+
+Is either a scheduled performer, a guest appearance during another artist's set, or is"
+2026-12-23 14:15,8001188|KXJBLEAGUEGAME-26DEC260005DRASHL-DRA,kalshi,0.494,aehnlich,1,5.0,8001188,bkjpn-shi-hir-2026-12-26,Shiga Lakestars vs. Hiroshima Dragonflies,Shiga Lakestars vs. Hiroshima Dragonflies,Shiga Lakestars,2027-01-02T05:05,Sports,"https://www.bleague.jp/en/ | This market refers to the Japan B League game between Shiga Lakestars and Hiroshima Dragonflies, originally scheduled for Saturday, December 26, 2026 at 12:05 AM ET (as of creation of the first market related to the event).
+
+This market will resolve to ""Shiga Lakestars"" if Shiga Lakestars wins the game.
+
+This market will resolve to ""Hiroshima Dragonflies"" if Hiroshima Dragonflies wins the game.
+
+Overtime is included if played.
+
+If the game ends in a tie and is officially recorded as a tie with no further play, this market will resolve 50-50.
+
+If the game is cancele",KXJBLEAGUEGAME-26DEC260005DRASHL-DRA,KXJBLEAGUEGAME,Hiroshima Dragonflies vs Shiga Lakestars,Hiroshima Dragonflies wins,Hiroshima Dragonflies,2026-12-28T05:05,Sports,"If Hiroshima Dragonflies wins the Hiroshima Dragonflies vs Shiga Lakestars men's professional Japan B.League Premier basketball game originally scheduled for Dec 26, 2026 at 12:05 AM EST, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any wa"
+2026-12-23 14:15,7981359|KXJBLEAGUEGAME-26DEC250505GCTLEV-GCT,kalshi,0.494,aehnlich,1,5.0,7981359,bkjpn-lev-gun-2026-12-25,Levanga Hokkaido vs. Gunma Crane Thunders,Levanga Hokkaido vs. Gunma Crane Thunders,Levanga Hokkaido,2027-01-01T10:05,Sports,"https://www.bleague.jp/en/ | This market refers to the Japan B League game between Levanga Hokkaido and Gunma Crane Thunders, originally scheduled for Friday, December 25, 2026 at 5:05 AM ET (as of creation of the first market related to the event).
+
+This market will resolve to ""Levanga Hokkaido"" if Levanga Hokkaido wins the game.
+
+This market will resolve to ""Gunma Crane Thunders"" if Gunma Crane Thunders wins the game.
+
+Overtime is included if played.
+
+If the game ends in a tie and is officially recorded as a tie with no further play, this market will resolve 50-50.
+
+If the game is canceled, ",KXJBLEAGUEGAME-26DEC250505GCTLEV-GCT,KXJBLEAGUEGAME,Gunma Crane Thunders vs Levanga Hokkaido,Gunma Crane Thunders wins,Gunma Crane Thunders,2026-12-27T10:05,Sports,"If Gunma Crane Thunders wins the Gunma Crane Thunders vs Levanga Hokkaido men's professional Japan B.League Premier basketball game originally scheduled for Dec 25, 2026 at 5:05 AM EST, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way "
+2026-12-23 14:15,7981167|KXLOWTSEA-26DEC23-T35,kalshi,0.367,schwach,0,0.17,7981167,lowest-temperature-in-los-angeles-on-december-24-2026,Lowest temperature in Los Angeles on December 24?,Will the lowest temperature in Los Angeles be 35°F or below on December 24?,35°F or below,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KLAX&format=raw&date=2026-12-25T11:00:00Z&hours=30 | This market will resolve to the temperature range that contains the lowest temperature reported at Los Angeles International Airport (KLAX) on 24 Dec '26.
+
+The qualifying value is the lowest temperature reported in the hourly temperature remark of any routine (METAR) observation for Los Angeles International Airport (KLAX) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, incl",KXLOWTSEA-26DEC23-T35,KXLOWTSEA,"Lowest temperature in Seattle on Dec 23, 2026?","Will the minimum temperature be >35° on Dec 23, 2026?",36° or above,2026-12-24T07:59,Climate and Weather,"If the minimum temperature recorded at Seattle (CLISEA) for Dec 23, 2026, is greater than 35° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting pre"
+2026-12-23 14:15,7981169|KXLOWTSATX-26DEC23-B38.5,kalshi,0.43,schwach,1,0.25,7981169,lowest-temperature-in-los-angeles-on-december-24-2026,Lowest temperature in Los Angeles on December 24?,Will the lowest temperature in Los Angeles be between 38°F and 39°F on December 24?,38°F to 39°F,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KLAX&format=raw&date=2026-12-25T11:00:00Z&hours=30 | This market will resolve to the temperature range that contains the lowest temperature reported at Los Angeles International Airport (KLAX) on 24 Dec '26.
+
+The qualifying value is the lowest temperature reported in the hourly temperature remark of any routine (METAR) observation for Los Angeles International Airport (KLAX) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, incl",KXLOWTSATX-26DEC23-B38.5,KXLOWTSATX,"Lowest temperature in San Antonio on Dec 23, 2026?","Will the minimum temperature be 38-39° on Dec 23, 2026?",38° to 39°,2026-12-24T05:59,Climate and Weather,"If the minimum temperature recorded at San Antonio (CLISAT) for Dec 23, 2026, is between 38-39° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting p"
+2026-12-23 14:15,8003996|KXLOWTNOLA-26DEC23-T50,kalshi,0.466,aehnlich,1,1.25,8003996,lowest-temperature-in-miami-on-december-25-2026,Lowest temperature in Miami on December 25?,Will the lowest temperature in Miami be between 50°F and 51°F on December 25?,50°F to 51°F,2026-12-25T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-12-26T08:00:00Z&hours=30 | This market will resolve to the temperature range that contains the lowest temperature reported at Miami Intl Airport (KMIA) on 25 Dec '26.
+
+The qualifying value is the lowest temperature reported in the hourly temperature remark of any routine (METAR) observation for Miami Intl Airport (KMIA) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nomin",KXLOWTNOLA-26DEC23-T50,KXLOWTNOLA,"Lowest temperature in New Orleans on Dec 23, 2026?","Will the minimum temperature be >50° on Dec 23, 2026?",51° or above,2026-12-24T05:59,Climate and Weather,"If the minimum temperature recorded at New Orleans (CLIMSY) for Dec 23, 2026, is greater than 50° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting"
+2026-12-23 14:15,8006016|KXLOWTLAX-26DEC23-B44.5,kalshi,0.698,eng,1,1.17,8006016,lowest-temperature-in-los-angeles-on-december-25-2026,Lowest temperature in Los Angeles on December 25?,Will the lowest temperature in Los Angeles be between 44°F and 45°F on December 25?,44°F to 45°F,2026-12-25T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KLAX&format=raw&date=2026-12-26T11:00:00Z&hours=30 | This market will resolve to the temperature range that contains the lowest temperature reported at Los Angeles International Airport (KLAX) on 25 Dec '26.
+
+The qualifying value is the lowest temperature reported in the hourly temperature remark of any routine (METAR) observation for Los Angeles International Airport (KLAX) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, incl",KXLOWTLAX-26DEC23-B44.5,KXLOWTLAX,"Lowest temperature in Los Angeles on Dec 23, 2026?","Will the minimum temperature be 44-45° on Dec 23, 2026?",44° to 45°,2026-12-24T07:59,Climate and Weather,"If the minimum temperature recorded at Los Angeles (CLILAX) for Dec 23, 2026, is between 44-45° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting p"
+2026-12-23 14:15,7981167|KXLOWTDAL-26DEC23-B35.5,kalshi,0.373,schwach,0,0.25,7981167,lowest-temperature-in-los-angeles-on-december-24-2026,Lowest temperature in Los Angeles on December 24?,Will the lowest temperature in Los Angeles be 35°F or below on December 24?,35°F or below,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KLAX&format=raw&date=2026-12-25T11:00:00Z&hours=30 | This market will resolve to the temperature range that contains the lowest temperature reported at Los Angeles International Airport (KLAX) on 24 Dec '26.
+
+The qualifying value is the lowest temperature reported in the hourly temperature remark of any routine (METAR) observation for Los Angeles International Airport (KLAX) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, incl",KXLOWTDAL-26DEC23-B35.5,KXLOWTDAL,"Lowest temperature in Dallas on Dec 23, 2026?","Will the minimum temperature be 35-36° on Dec 23, 2026?",35° to 36°,2026-12-24T05:59,Climate and Weather,"If the minimum temperature recorded at Dallas (CLIDFW) for Dec 23, 2026, is between 35-36° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting prelim"
+2026-12-23 14:15,7980176|KXHIGHTATL-26DEC23-B67.5,kalshi,0.474,aehnlich,0,0.29,7980176,highest-temperature-in-atlanta-on-december-24-2026,Highest temperature in Atlanta on December 24?,Will the highest temperature in Atlanta be between 68°F and 69°F on December 24?,68°F to 69°F,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KATL&format=raw&date=2026-12-25T08:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at Hartsfield-Jackson International Airport (KATL) on 24 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Hartsfield-Jackson International Airport (KATL) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report ",KXHIGHTATL-26DEC23-B67.5,KXHIGHTATL,"Highest temperature in Atlanta on Dec 23, 2026?","Will the maximum temperature be 67-68° on Dec 23, 2026?",67° to 68°,2026-12-24T04:59,Climate and Weather,"If the maximum temperature recorded at Atlanta (CLIATL) for Dec 23, 2026, is between 67-68° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting preli"
+2026-12-23 14:15,8003916|KXHIGHNY-26DEC23-B62.5,kalshi,0.588,aehnlich,1,1.29,8003916,highest-temperature-in-nyc-on-december-25-2026,Highest temperature in NYC on December 25?,Will the highest temperature in New York City be between 62°F and 63°F on December 25?,62°F to 63°F,2026-12-25T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KLGA&format=raw&date=2026-12-26T08:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at LaGuardia Airport (KLGA) on 25 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for LaGuardia Airport (KLGA) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nomin",KXHIGHNY-26DEC23-B62.5,KXHIGHNY,"Highest temperature in New York City on Dec 23, 2026?","Will the maximum temperature be 62-63° on Dec 23, 2026?",62° to 63°,2026-12-24T04:59,Climate and Weather,"If the maximum temperature recorded at New York City (CLINYC) for Dec 23, 2026, is between 62-63° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting"
+2026-12-23 14:15,7980184|KXHIGHMIA-26DEC23-B81.5,kalshi,0.472,aehnlich,0,0.29,7980184,highest-temperature-in-miami-on-december-24-2026,Highest temperature in Miami on December 24?,Will the highest temperature in Miami be between 82°F and 83°F on December 24?,82°F to 83°F,2026-12-24T12:00,Weather,"https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-12-25T08:00:00Z&hours=30 | This market will resolve to the temperature range that contains the highest temperature reported at Miami Intl Airport (KMIA) on 24 Dec '26.
+
+The qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Miami Intl Airport (KMIA) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nom",KXHIGHMIA-26DEC23-B81.5,KXHIGHMIA,"Highest temperature in Miami on Dec 23, 2026?","Will the maximum temperature be 81-82° on Dec 23, 2026?",81° to 82°,2026-12-24T04:59,Climate and Weather,"If the maximum temperature recorded at Miami (CLIMIA) for Dec 23, 2026, is between 81-82° fahrenheit according to The Weather Company, then the market resolves to Yes. | Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.
+
+Reading weather data
+Preliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.
+Use caution when interpreting prelimi"
+2026-12-23 14:15,7961996|KXCBAGAME-26DEC240635QINBRF-BRF,kalshi,0.982,aehnlich,1,5.0,7961996,bkcba-bei2-qin-2026-12-24,Beijing Royal Fighters vs. Qingdao Eagles,Beijing Royal Fighters vs. Qingdao Eagles,Beijing Royal Fighters,2026-12-31T11:35,Sports,"https://www.flashscore.com/basketball/china/cba | This market refers to the CBA game between Beijing Royal Fighters and Qingdao Eagles, originally scheduled for Thursday, December 24, 2026 at 6:35 AM ET (as of creation of the first market related to the event).
+
+This market will resolve to ""Beijing Royal Fighters"" if Beijing Royal Fighters wins the game.
+
+This market will resolve to ""Qingdao Eagles"" if Qingdao Eagles wins the game.
+
+Overtime is included if played.
+
+If the game ends in a tie and is officially recorded as a tie with no further play, this market will resolve 50-50.
+
+If the game i",KXCBAGAME-26DEC240635QINBRF-BRF,KXCBAGAME,Qingdao Eagles vs Beijing Royal Fighters,Beijing Royal Fighters wins,Beijing Royal Fighters,2026-12-26T11:35,Sports,"If Beijing Royal Fighters wins the Qingdao Eagles vs Beijing Royal Fighters men's professional China CBA basketball game originally scheduled for Dec 24, 2026 at 6:35 AM EST, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially "
+2026-12-23 14:15,8010005|KXTHAIL1GAME-26DEC24PATCHO-TIE,kalshi,0.47,aehnlich,0,2.0,8010005,tha1-pat-cho-2026-12-24-more-markets,Pattani FC vs. Chonburi FC - More Markets,Pattani FC vs. Chonburi FC: O/U 8.5,O/U 8.5,2026-12-24T11:00,Sports,"https://thaileague.co.th/ | In the upcoming Thai League 1 match between Pattani FC and Chonburi FC, originally scheduled for Thursday, December 24, 2026 at 6:00 AM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Pattani FC and Chonburi FC combine to score 9 or more goals in this match.
+
+If the combined total is fewer than 9 goals, this market will resolve to ""Under"".
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+
+Accelerated resolution: This market may r",KXTHAIL1GAME-26DEC24PATCHO-TIE,KXTHAIL1GAME,Pattani FC vs Chonburi,Tie is the result,Tie,2026-12-26T11:00,Sports,"If Tie is the result of the Pattani FC vs Chonburi professional Thai League 1 soccer game originally scheduled for Dec 24, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | The following market refers to the Pattani FC vs Chonburi professional Thai League 1 soccer game originally scheduled for Dec 24, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties). If the game ends in a tie, the market called ""Tie"" resolves to Yes. If the game is cancelled or rescheduled to over 48 hours away, the market "
+2026-12-23 14:15,7966261|KXNBLGAME-26DEC240300PERA36-PER,kalshi,0.784,aehnlich,0,2.0,7966261,bknbl-ade-per-2026-12-24,Adelaide 36ers vs. Perth Wildcats,Adelaide 36ers vs. Perth Wildcats: O/U 190.5,O/U 190.5,2026-12-24T08:00,Sports,"https://www.nbl.com.au/ | This market refers to the NBL game between Adelaide 36ers and Perth Wildcats, originally scheduled for Thursday, December 24, 2026 at 3:00 AM ET (as of creation of the first market related to the event).
+
+This market will resolve to ""Over"" if Adelaide 36ers and Perth Wildcats combine to score 191 or more points in this game. If the combined total is fewer than 191 points, this market will resolve to ""Under"".
+
+Overtime is included if played.
+
+Accelerated resolution: This market may resolve to ""Over"" before the game has concluded once Adelaide 36ers and Perth Wildcats h",KXNBLGAME-26DEC240300PERA36-PER,KXNBLGAME,Perth Wildcats vs Adelaide 36ers,Perth Wildcats wins,Perth Wildcats,2026-12-26T08:00,Sports,"If Perth Wildcats wins the Perth Wildcats vs Adelaide 36ers men's professional Australia NBL basketball game originally scheduled for Dec 24, 2026 at 3:00 AM EST, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected wi"
+2026-12-23 14:15,7829894|KXTRUTHSOCIALD-26DEC23-T5,kalshi,0.46,aehnlich,0,1.5,7829894,donald-trump-of-truth-social-posts-december-18-december-25-2026,"Donald Trump # Truth Social posts December 18 - December 25, 2026?","Will Donald Trump post 200+ Truth Social posts from December 18 to December 25, 2026?",200+,2026-12-25T17:00,Trump,"https://truthsocial.com/@realDonaldTrump | This market will resolve according to the number of times Donald Trump (@realDonaldTrump), posts on Truth Social between December 18, 12:00 PM ET and December 25, 2026, 12:00 PM ET.
+
+For the purposes of this market, only main feed posts, quote posts and reposts will count.
+
+Replies will NOT count towards the total - however, replies which are recorded on the main feed will be counted by the tracker.
+
+Deleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).
+
+The resolution source for this market ",KXTRUTHSOCIALD-26DEC23-T5,KXTRUTHSOCIALD,"Trump Truth Social posts on Dec 23, 2026?","Will Donald Trump make below 5 Truth Social posts on Dec 23, 2026?",<5,2026-12-24T04:59,Politics,"If the number of Truth Social posts by Donald Trump on Dec 23, 2026 is below 5, then the market resolves to Yes. | How this is resolved
+
+The observation period begins at 12:00:00 AM ET on Dec 23, 2026 and ends at 11:59:59 PM ET on Dec 23, 2026.
+The primary resolution source for this market is Roll Call.
+In the event that Roll Call data is unavailable or inaccurate, alternative sources may be used at Kalshi's discretion.
+
+Payout criteria
+
+Truths, ReTruths, and Quote Truths are included in the total count.
+Replies are included if captured by Roll Call.
+""Between"" is inclusive of the lower and upp"
+2026-12-23 14:15,7829894|KXTRUTHSOCIALD-26DEC23-B7,kalshi,0.46,aehnlich,0,1.5,7829894,donald-trump-of-truth-social-posts-december-18-december-25-2026,"Donald Trump # Truth Social posts December 18 - December 25, 2026?","Will Donald Trump post 200+ Truth Social posts from December 18 to December 25, 2026?",200+,2026-12-25T17:00,Trump,"https://truthsocial.com/@realDonaldTrump | This market will resolve according to the number of times Donald Trump (@realDonaldTrump), posts on Truth Social between December 18, 12:00 PM ET and December 25, 2026, 12:00 PM ET.
+
+For the purposes of this market, only main feed posts, quote posts and reposts will count.
+
+Replies will NOT count towards the total - however, replies which are recorded on the main feed will be counted by the tracker.
+
+Deleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).
+
+The resolution source for this market ",KXTRUTHSOCIALD-26DEC23-B7,KXTRUTHSOCIALD,"Trump Truth Social posts on Dec 23, 2026?","Will Donald Trump make between 5 and 9 Truth Social posts on Dec 23, 2026?",5-9,2026-12-24T04:59,Politics,"If the number of Truth Social posts by Donald Trump on Dec 23, 2026 is between 5 and 9, then the market resolves to Yes. | How this is resolved
+
+The observation period begins at 12:00:00 AM ET on Dec 23, 2026 and ends at 11:59:59 PM ET on Dec 23, 2026.
+The primary resolution source for this market is Roll Call.
+In the event that Roll Call data is unavailable or inaccurate, alternative sources may be used at Kalshi's discretion.
+
+Payout criteria
+
+Truths, ReTruths, and Quote Truths are included in the total count.
+Replies are included if captured by Roll Call.
+""Between"" is inclusive of the lower"
+2026-12-23 14:15,7736273|KXNCAAFTOTAL-26DEC23LIBUNM-40,kalshi,0.479,aehnlich,0,2.0,7736273,cfb-librty-nmx-2026-12-23,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 62.5,O/U 62.5,2026-12-24T02:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Liberty and New Mexico, originally scheduled for Wednesday, December 23, 2026 at 9:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Liberty and New Mexico combine to score 63 or more points in this game.
+
+If the combined total is less than 63, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisio",KXNCAAFTOTAL-26DEC23LIBUNM-40,KXNCAAFTOTAL,Liberty vs New Mexico: Total Points,Full Game: Over 39.5 points scored,Over 39.5 points,2026-12-26T02:00,Sports,"If the teams collectively score more than 39.5 points in the Liberty vs New Mexico college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the propert"
+2026-12-23 14:15,7736269|KXNCAAFTOTAL-26DEC23LIBUNM-55,kalshi,0.798,aehnlich,1,2.0,7736269,cfb-librty-nmx-2026-12-23,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 54.5,O/U 54.5,2026-12-24T02:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Liberty and New Mexico, originally scheduled for Wednesday, December 23, 2026 at 9:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Liberty and New Mexico combine to score 55 or more points in this game.
+
+If the combined total is less than 55, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisio",KXNCAAFTOTAL-26DEC23LIBUNM-55,KXNCAAFTOTAL,Liberty vs New Mexico: Total Points,Full Game: Over 54.5 points scored,Over 54.5 points,2026-12-26T02:00,Sports,"If the teams collectively score more than 54.5 points in the Liberty vs New Mexico college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the propert"
+2026-12-23 14:15,7736273|KXNCAAFTEAMRSHYDS-26DEC23LIBUNM-UNM150,kalshi,0.476,aehnlich,0,2.0,7736273,cfb-librty-nmx-2026-12-23,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 62.5,O/U 62.5,2026-12-24T02:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Liberty and New Mexico, originally scheduled for Wednesday, December 23, 2026 at 9:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Liberty and New Mexico combine to score 63 or more points in this game.
+
+If the combined total is less than 63, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisio",KXNCAAFTEAMRSHYDS-26DEC23LIBUNM-UNM150,KXNCAAFTEAMRSHYDS,Liberty vs New Mexico: Team Rushing Yards,New Mexico: 150+ rushing yards,New Mexico: 150+,2026-12-26T02:00,Sports,"If New Mexico records 150+ rushing yards in the Liberty vs New Mexico college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | This market resolves based on the number of rushing yards recorded by New Mexico during the Liberty vs New Mexico college football game originally scheduled for Dec 23, 2026. Any rushing yards recorded in the first or second overtime periods count toward a team's total. Successful 2-point conversions, including those in overtime, do not count for this market. If the game is postponed but begins within 48 hours of its originally sc"
+2026-12-23 14:15,7736273|KXNCAAFSPREAD-26DEC23LIBUNM-LIB8,kalshi,0.528,aehnlich,0,2.0,7736273,cfb-librty-nmx-2026-12-23,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 62.5,O/U 62.5,2026-12-24T02:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Liberty and New Mexico, originally scheduled for Wednesday, December 23, 2026 at 9:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Liberty and New Mexico combine to score 63 or more points in this game.
+
+If the combined total is less than 63, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisio",KXNCAAFSPREAD-26DEC23LIBUNM-LIB8,KXNCAAFSPREAD,Liberty vs New Mexico: Spread,Liberty wins by over 7.5 points,Liberty wins by over 7.5 points,2026-12-26T02:00,Sports,"If Liberty wins by more than 7.5 points in the Liberty vs New Mexico college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their res"
+2026-12-23 14:15,7736273|KXNCAAFSPREAD-26DEC23LIBUNM-UNM4,kalshi,0.528,aehnlich,0,2.0,7736273,cfb-librty-nmx-2026-12-23,Liberty vs. New Mexico,Liberty vs. New Mexico: O/U 62.5,O/U 62.5,2026-12-24T02:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Liberty and New Mexico, originally scheduled for Wednesday, December 23, 2026 at 9:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Liberty and New Mexico combine to score 63 or more points in this game.
+
+If the combined total is less than 63, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisio",KXNCAAFSPREAD-26DEC23LIBUNM-UNM4,KXNCAAFSPREAD,Liberty vs New Mexico: Spread,New Mexico wins by over 3.5 points,New Mexico wins by over 3.5 points,2026-12-26T02:00,Sports,"If New Mexico wins by more than 3.5 points in the Liberty vs New Mexico college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their "
+2026-12-23 14:15,8001054|KXNBASTLPROT-26DEC23HOUPHI-HOUATHOMPSON1-1,kalshi,0.356,schwach,0,2.0,8001054,nba-hou-phi-2026-12-23,Rockets vs. 76ers,Amen Thompson: Steals O/U 2.5,Amen Thompson: Steals O/U 2.5,2026-12-24T00:30,Sports,"https://www.nba.com/ | In the upcoming NBA game between Rockets and 76ers, originally scheduled for Wednesday, December 23, 2026 at 7:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Yes"" if Amen Thompson records more than 2.5 steals during the game.
+
+This market will resolve to ""No"" if Amen Thompson records 2.5 steals or fewer during the game.
+
+The entire game including all overtime periods will be considered.
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome ",KXNBASTLPROT-26DEC23HOUPHI-HOUATHOMPSON1-1,KXNBASTLPROT,Houston vs Philadelphia: Steals,Amen Thompson: 1+ steals,Amen Thompson: 1+,2026-12-26T00:30,Sports,"If Amen Thompson records 1+ steals in the Houston vs Philadelphia Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Important Information: This Contract is designated as protected. If the individual player enters the game during the first half of the game but does not enter the game after the conclusion of the first half, including any overtime period, this Contract resolves to the fair price prior to the opening tip of the game unless the player records the required number of steals, in which case this Contract settles based on actual statistics. If"
+2026-12-23 14:15,8001054|KXNBASTL-26DEC23HOUPHI-HOUATHOMPSON1-1,kalshi,0.356,schwach,0,2.0,8001054,nba-hou-phi-2026-12-23,Rockets vs. 76ers,Amen Thompson: Steals O/U 2.5,Amen Thompson: Steals O/U 2.5,2026-12-24T00:30,Sports,"https://www.nba.com/ | In the upcoming NBA game between Rockets and 76ers, originally scheduled for Wednesday, December 23, 2026 at 7:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Yes"" if Amen Thompson records more than 2.5 steals during the game.
+
+This market will resolve to ""No"" if Amen Thompson records 2.5 steals or fewer during the game.
+
+The entire game including all overtime periods will be considered.
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome ",KXNBASTL-26DEC23HOUPHI-HOUATHOMPSON1-1,KXNBASTL,Houston vs Philadelphia: Steals,Amen Thompson: 1+ steals,Amen Thompson: 1+,2026-12-26T00:30,Sports,"If Amen Thompson records 1+ steals in the Houston vs Philadelphia Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's steals recorded.
+
+Statistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.
+
+If the game is postponed but begins within 48 hours of its origina"
+2026-12-23 14:15,8000929|KXNBAPTSPROT-26DEC23HOUPHI-PHIKCALDWELLPOPE1-10,kalshi,0.411,schwach,0,2.0,8000929,nba-hou-phi-2026-12-23,Rockets vs. 76ers,Kentavious Caldwell-Pope: Points O/U 14.5,Kentavious Caldwell-Pope: Points O/U 14.5,2026-12-24T00:30,Sports,"https://www.nba.com/ | In the upcoming NBA game between Rockets and 76ers, originally scheduled for Wednesday, December 23, 2026 at 7:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Yes"" if Kentavious Caldwell-Pope scores more than 14.5 points during the game.
+
+This market will resolve to ""No"" if Kentavious Caldwell-Pope scores 14.5 points or fewer during the game.
+
+The entire game including all overtime periods will be considered.
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before aban",KXNBAPTSPROT-26DEC23HOUPHI-PHIKCALDWELLPOPE1-10,KXNBAPTSPROT,Houston vs Philadelphia: Points,Kentavious Caldwell-Pope: 10+ points,Kentavious Caldwell-Pope: 10+,2026-12-26T00:30,Sports,"If Kentavious Caldwell-Pope records 10+ points in the Houston vs Philadelphia Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Important Information: This Contract is designated as protected. If the individual player enters the game during the first half of the game but does not enter the game after the conclusion of the first half, including any overtime period, this Contract resolves to the fair price prior to the opening tip of the game unless the player records the required number of points, in which case this Contract settles based on actual st"
+2026-12-23 14:15,7996660|KXNBAPTS-26DEC23UTANYK-UTAJJACKSON20-10,kalshi,0.366,schwach,0,2.0,7996660,nba-uta-nyk-2026-12-23,Jazz vs. Knicks,Jaren Jackson Jr.: Points O/U 24.5,Jaren Jackson Jr.: Points O/U 24.5,2026-12-24T00:30,Sports,"https://www.nba.com/ | In the upcoming NBA game between Jazz and Knicks, originally scheduled for Wednesday, December 23, 2026 at 7:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Yes"" if Jaren Jackson Jr. scores more than 24.5 points during the game.
+
+This market will resolve to ""No"" if Jaren Jackson Jr. scores 24.5 points or fewer during the game.
+
+The entire game including all overtime periods will be considered.
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that ou",KXNBAPTS-26DEC23UTANYK-UTAJJACKSON20-10,KXNBAPTS,Utah vs New York: Points,Jaren Jackson Jr.: 10+ points,Jaren Jackson Jr.: 10+,2026-12-26T00:30,Sports,"If Jaren Jackson Jr. records 10+ points in the Utah vs New York Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's points recorded.
+
+Statistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.
+
+If the game is postponed but begins within 48 hours of its originall"
+2026-12-23 14:15,8000826|KXNBAPTS-26DEC23HOUPHI-PHITMAXEY0-30,kalshi,0.35,schwach,0,0.1,8000826,nba-phi-lal-2026-12-25,76ers vs. Lakers,Tyrese Maxey: Points O/U 25.5,Tyrese Maxey: Points O/U 25.5,2026-12-25T22:00,Sports,"https://www.nba.com/ | In the upcoming NBA game between 76ers and Lakers, originally scheduled for Friday, December 25, 2026 at 5:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Yes"" if Tyrese Maxey scores more than 25.5 points during the game.
+
+This market will resolve to ""No"" if Tyrese Maxey scores 25.5 points or fewer during the game.
+
+The entire game including all overtime periods will be considered.
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will s",KXNBAPTS-26DEC23HOUPHI-PHITMAXEY0-30,KXNBAPTS,Houston vs Philadelphia: Points,Tyrese Maxey: 30+ points,Tyrese Maxey: 30+,2026-12-26T00:30,Sports,"If Tyrese Maxey records 30+ points in the Houston vs Philadelphia Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's points recorded.
+
+Statistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.
+
+If the game is postponed but begins within 48 hours of its origina"
+2026-12-23 14:15,7997531|KXNBAAST-26DEC23HOUPHI-PHIVEDGECOMBE77-4,kalshi,0.36,schwach,0,2.0,7997531,nba-hou-phi-2026-12-23,Rockets vs. 76ers,VJ Edgecombe: Assists O/U 7.5,VJ Edgecombe: Assists O/U 7.5,2026-12-24T00:30,Sports,"https://www.nba.com/ | In the upcoming NBA game between Rockets and 76ers, originally scheduled for Wednesday, December 23, 2026 at 7:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Yes"" if VJ Edgecombe records more than 7.5 assists during the game.
+
+This market will resolve to ""No"" if VJ Edgecombe records 7.5 assists or fewer during the game.
+
+The entire game including all overtime periods will be considered.
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome ",KXNBAAST-26DEC23HOUPHI-PHIVEDGECOMBE77-4,KXNBAAST,Houston vs Philadelphia: Assists,VJ Edgecombe: 4+ assists,VJ Edgecombe: 4+,2026-12-26T00:30,Sports,"If VJ Edgecombe records 4+ assists in the Houston vs Philadelphia Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's assists recorded.
+
+Statistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.
+
+If the game is postponed but begins within 48 hours of its origin"
+2026-12-23 14:15,7997531|KXNBAAST-26DEC23HOUPHI-PHIVEDGECOMBE77-6,kalshi,0.36,schwach,0,2.0,7997531,nba-hou-phi-2026-12-23,Rockets vs. 76ers,VJ Edgecombe: Assists O/U 7.5,VJ Edgecombe: Assists O/U 7.5,2026-12-24T00:30,Sports,"https://www.nba.com/ | In the upcoming NBA game between Rockets and 76ers, originally scheduled for Wednesday, December 23, 2026 at 7:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Yes"" if VJ Edgecombe records more than 7.5 assists during the game.
+
+This market will resolve to ""No"" if VJ Edgecombe records 7.5 assists or fewer during the game.
+
+The entire game including all overtime periods will be considered.
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome ",KXNBAAST-26DEC23HOUPHI-PHIVEDGECOMBE77-6,KXNBAAST,Houston vs Philadelphia: Assists,VJ Edgecombe: 6+ assists,VJ Edgecombe: 6+,2026-12-26T00:30,Sports,"If VJ Edgecombe records 6+ assists in the Houston vs Philadelphia Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's assists recorded.
+
+Statistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.
+
+If the game is postponed but begins within 48 hours of its origin"
+2026-12-23 14:15,8007114|KXITFMATCH-26DEC23DHATAG-DHA,kalshi,0.746,eng,1,0.0,8007114,itf-dhamne1-taguch1-2026-12-24,M15 Bali: Manas Dhamne vs Ryotaro Taguchi,M15 Bali: Manas Dhamne vs Ryotaro Taguchi,Manas Dhamne,2026-12-31T00:30,Tennis,"https://www.itftennis.com/en/tournament-calendar/ | This market refers to the tennis match between Manas Dhamne and Ryotaro Taguchi in the M15 Bali, Main Draw, originally scheduled for December 23, 2026 at 7:30PM ET.
+
+This market will resolve to ""Manas Dhamne"" if Manas Dhamne is the official winner of the match against Ryotaro Taguchi.
+
+This market will resolve to ""Ryotaro Taguchi"" if Ryotaro Taguchi is the official winner of the match against Manas Dhamne.
+
+If the match does not begin due to a walkover, withdrawal, or cancellation, this market will resolve to the last fair market price.
+
+If a",KXITFMATCH-26DEC23DHATAG-DHA,KXITFMATCH,Dhamne vs Taguchi,Manas Dhamne wins,Manas Dhamne,2026-12-31T00:30,Sports,"If Manas Dhamne wins the Manas Dhamne vs Ryotaro Taguchi professional men's tennis match in the 2026 M15 Bali Round of 16, then the market resolves to Yes. | If the tennis match is cancelled prior to the first point being played, or if either player withdraws prior to the first point (a walkover, in which no point is played), both markets resolve to $0.50 per contract. If the match begins (at least one point is played) and ends by retirement, default, or disqualification, the player recorded by the official governing body as the winner of the match will resolve to Yes. If the tennis match is d"
+2026-12-23 14:15,8009539|KXNBAAST-26DEC23CHAORL-CHADSCHRODERPG-4,kalshi,0.416,schwach,0,2.0,8009539,nba-cha-orl-2026-12-23,Hornets vs. Magic,Dennis Schröder: Assists O/U 2.5,Dennis Schröder: Assists O/U 2.5,2026-12-24T00:00,Sports,"https://www.nba.com/ | In the upcoming NBA game between Hornets and Magic, originally scheduled for Wednesday, December 23, 2026 at 7:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Yes"" if Dennis Schröder records more than 2.5 assists during the game.
+
+This market will resolve to ""No"" if Dennis Schröder records 2.5 assists or fewer during the game.
+
+The entire game including all overtime periods will be considered.
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that ou",KXNBAAST-26DEC23CHAORL-CHADSCHRODERPG-4,KXNBAAST,Charlotte vs Orlando: Assists,Dennis Schröder: 4+ assists,Dennis Schröder: 4+,2026-12-26T00:00,Sports,"If Dennis Schröder records 4+ assists in the Charlotte vs Orlando Pro Basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Note: If a player is inactive, or active but never takes the court, the market settles to a fair price. Once a player enters the game the market settles based on the player's assists recorded.
+
+Statistics are considered final as of Expiration. If the official stats are corrected after the game ends but before Expiration, the contract will settle on the corrected figures.
+
+If the game is postponed but begins within 48 hours of its origin"
+2026-12-23 14:15,7992720|KXNCAAMBSPREAD-26DEC23MARQBUT-MARQ3,kalshi,0.376,schwach,0,2.0,7992720,cbb-marq-butl-2026-12-23,Marquette Golden Eagles vs. Butler Bulldogs,Marquette Golden Eagles vs. Butler Bulldogs: O/U 146.5,O/U 146.5,2026-12-23T23:00,Sports,"https://www.ncaa.com/ | In the upcoming CBB game between Marquette Golden Eagles and Butler Bulldogs, originally scheduled for Wednesday, December 23, 2026 at 6:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if the Marquette Golden Eagles and Butler Bulldogs combine to score 147 or more points in this game.
+
+If the combined total is less than 147, this market will resolve to ""Under"".
+
+The result will be determined based on the final score including any overtime periods.
+
+If this market's outcome was definitively determined under its rule",KXNCAAMBSPREAD-26DEC23MARQBUT-MARQ3,KXNCAAMBSPREAD,Marquette vs Butler: Spread,Marquette wins by over 2.5 points,Marquette wins by over 2.5 points,2026-12-25T23:00,Sports,"If Marquette wins by more than 2.5 points in the Marquette vs Butler men's college basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademar"
+2026-12-23 14:15,7976148|KXNBBGAME-26DEC231800OSABOT-BOT,kalshi,0.979,aehnlich,1,5.0,7976148,bknbb-bot-bas-2026-12-23,Botafogo vs. Basquete Osasco,Botafogo vs. Basquete Osasco,Botafogo,2026-12-30T23:00,Sports,"https://lnb.com.br/nbb/ | This market refers to the NBB game between Botafogo and Basquete Osasco, originally scheduled for Wednesday, December 23, 2026 at 6:00 PM ET (as of creation of the first market related to the event).
+
+This market will resolve to ""Botafogo"" if Botafogo wins the game.
+
+This market will resolve to ""Basquete Osasco"" if Basquete Osasco wins the game.
+
+Overtime is included if played.
+
+If the game ends in a tie and is officially recorded as a tie with no further play, this market will resolve 50-50.
+
+If the game is canceled, delayed, postponed, suspended or otherwise resched",KXNBBGAME-26DEC231800OSABOT-BOT,KXNBBGAME,Basquete Osasco vs Botafogo,Botafogo wins,Botafogo,2026-12-25T23:00,Sports,"If Botafogo wins the Basquete Osasco vs Botafogo men's professional NBB Brazil basketball game originally scheduled for Dec 23, 2026 at 6:00 PM EST, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governi"
+2026-12-23 14:15,7976158|KXNBBGAME-26DEC231800OSABOT-OSA,kalshi,0.587,aehnlich,0,2.0,7976158,bknbb-bot-bas-2026-12-23,Botafogo vs. Basquete Osasco,Botafogo vs. Basquete Osasco: O/U 158.5,O/U 158.5,2026-12-23T23:00,Sports,"https://lnb.com.br/nbb/ | This market refers to the NBB game between Botafogo and Basquete Osasco, originally scheduled for Wednesday, December 23, 2026 at 6:00 PM ET (as of creation of the first market related to the event).
+
+This market will resolve to ""Over"" if Botafogo and Basquete Osasco combine to score 159 or more points in this game. If the combined total is fewer than 159 points, this market will resolve to ""Under"".
+
+Overtime is included if played.
+
+Accelerated resolution: This market may resolve to ""Over"" before the game has concluded once Botafogo and Basquete Osasco have combined t",KXNBBGAME-26DEC231800OSABOT-OSA,KXNBBGAME,Basquete Osasco vs Botafogo,Basquete Osasco wins,Basquete Osasco,2026-12-25T23:00,Sports,"If Basquete Osasco wins the Basquete Osasco vs Botafogo men's professional NBB Brazil basketball game originally scheduled for Dec 23, 2026 at 6:00 PM EST, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the "
+2026-12-23 14:15,7712861|KXNCAAFTOTAL-26DEC23UTSAAFA-46,kalshi,0.845,aehnlich,1,2.0,7712861,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force: O/U 45.5,O/U 45.5,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if UTSA and Air Force combine to score 46 or more points in this game.
+
+If the combined total is less than 46, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply",KXNCAAFTOTAL-26DEC23UTSAAFA-46,KXNCAAFTOTAL,UTSA vs Air Force: Total Points,Full Game: Over 45.5 points scored,Over 45.5 points,2026-12-25T22:30,Sports,"If the teams collectively score more than 45.5 points in the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of"
+2026-12-23 14:15,7712875|KXNCAAFTOTAL-26DEC23UTSAAFA-61,kalshi,0.507,aehnlich,0,2.0,7712875,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force: O/U 73.5,O/U 73.5,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if UTSA and Air Force combine to score 74 or more points in this game.
+
+If the combined total is less than 74, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply",KXNCAAFTOTAL-26DEC23UTSAAFA-61,KXNCAAFTOTAL,UTSA vs Air Force: Total Points,Full Game: Over 60.5 points scored,Over 60.5 points,2026-12-25T22:30,Sports,"If the teams collectively score more than 60.5 points in the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of"
+2026-12-23 14:15,7712857|KXNCAAFTEAMTOTAL-26DEC23UTSAAFA-AFA38,kalshi,0.878,aehnlich,1,2.0,7712857,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force: O/U 37.5,O/U 37.5,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if UTSA and Air Force combine to score 38 or more points in this game.
+
+If the combined total is less than 38, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply",KXNCAAFTEAMTOTAL-26DEC23UTSAAFA-AFA38,KXNCAAFTEAMTOTAL,UTSA vs Air Force: Team Total,Air Force over 37.5 points scored,Air Force over 37.5 points,2026-12-25T22:30,Sports,"If Air Force scores over 37.5 points in the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective"
+2026-12-23 14:15,7712875|KXNCAAFSPREAD-26DEC23UTSAAFA-AFA18,kalshi,0.547,aehnlich,0,2.0,7712875,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force: O/U 73.5,O/U 73.5,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if UTSA and Air Force combine to score 74 or more points in this game.
+
+If the combined total is less than 74, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply",KXNCAAFSPREAD-26DEC23UTSAAFA-AFA18,KXNCAAFSPREAD,UTSA vs Air Force: Spread,Air Force wins by over 17.5 points,Air Force wins by over 17.5 points,2026-12-25T22:30,Sports,"If Air Force wins by more than 17.5 points in the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their resp"
+2026-12-23 14:15,7712875|KXNCAAFSPREAD-26DEC23UTSAAFA-AFA4,kalshi,0.547,aehnlich,0,2.0,7712875,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force: O/U 73.5,O/U 73.5,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if UTSA and Air Force combine to score 74 or more points in this game.
+
+If the combined total is less than 74, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply",KXNCAAFSPREAD-26DEC23UTSAAFA-AFA4,KXNCAAFSPREAD,UTSA vs Air Force: Spread,Air Force wins by over 3.5 points,Air Force wins by over 3.5 points,2026-12-25T22:30,Sports,"If Air Force wins by more than 3.5 points in the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respe"
+2026-12-23 14:15,7712875|KXNCAAFSPREAD-26DEC23UTSAAFA-AFA3,kalshi,0.547,aehnlich,0,2.0,7712875,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force: O/U 73.5,O/U 73.5,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if UTSA and Air Force combine to score 74 or more points in this game.
+
+If the combined total is less than 74, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply",KXNCAAFSPREAD-26DEC23UTSAAFA-AFA3,KXNCAAFSPREAD,UTSA vs Air Force: Spread,Air Force wins by over 2.5 points,Air Force wins by over 2.5 points,2026-12-25T22:30,Sports,"If Air Force wins by more than 2.5 points in the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respe"
+2026-12-23 14:15,7712824|KXNCAAFFIRSTTDTEAM-26DEC23UTSAAFA-UTSA,kalshi,0.704,aehnlich,1,2.0,7712824,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force,UTSA,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+This market will resolve to ""UTSA"" if UTSA win the game.
+This market will resolve to ""Air Force"" if Air Force win the game.
+Overtime is included if played.
+If the game ends in a tie, this market will resolve 50-50.
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the follow",KXNCAAFFIRSTTDTEAM-26DEC23UTSAAFA-UTSA,KXNCAAFFIRSTTDTEAM,UTSA vs Air Force: First Team to Score a TD,UTSA scores first TD,UTSA,2026-12-25T22:30,Sports,"If UTSA scores the first touchdown in the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | This market resolves based on the team that scores the first touchdown in the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026. All touchdowns count for this market, including offensive, defensive, and special teams. If the first touchdown of the game is recorded in overtime, then the market for that team still resolves to Yes. If neither team scores a touchdown in the full game (including overtime), then the ma"
+2026-12-23 14:15,7712875|KXNCAAF1HSPREAD-26DEC23UTSAAFA-AFA14,kalshi,0.478,aehnlich,0,2.0,7712875,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force: O/U 73.5,O/U 73.5,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if UTSA and Air Force combine to score 74 or more points in this game.
+
+If the combined total is less than 74, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply",KXNCAAF1HSPREAD-26DEC23UTSAAFA-AFA14,KXNCAAF1HSPREAD,UTSA vs Air Force: 1st Half Spread,Air Force wins 1H by over 13.5 points,Air Force wins by over 13.5 points,2026-12-25T22:30,Sports,"If Air Force wins by more than 13.5 points in the 1st half of the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Note: Only points scored during the 1st half of play count towards this market. If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officiall"
+2026-12-23 14:15,7712875|KXNCAAF1H-26DEC23UTSAAFA-AFA,kalshi,0.492,aehnlich,0,2.0,7712875,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force: O/U 73.5,O/U 73.5,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if UTSA and Air Force combine to score 74 or more points in this game.
+
+If the combined total is less than 74, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply",KXNCAAF1H-26DEC23UTSAAFA-AFA,KXNCAAF1H,UTSA vs Air Force: 1st Half Winner,Air Force wins the 1st half,Air Force,2026-12-25T22:30,Sports,"If Air Force wins the 1st half of the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Note: Only points scored during the 1st half of play count towards this market. If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governi"
+2026-12-23 14:15,7712875|KXNCAAF1H-26DEC23UTSAAFA-UTSA,kalshi,0.492,aehnlich,0,2.0,7712875,cfb-utsa-airf-2026-12-23,UTSA vs. Air Force,UTSA vs. Air Force: O/U 73.5,O/U 73.5,2026-12-23T22:30,Sports,"https://www.ncaa.com/ | In the upcoming college football game between UTSA and Air Force, originally scheduled for Wednesday, December 23, 2026 at 5:30 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if UTSA and Air Force combine to score 74 or more points in this game.
+
+If the combined total is less than 74, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply",KXNCAAF1H-26DEC23UTSAAFA-UTSA,KXNCAAF1H,UTSA vs Air Force: 1st Half Winner,UTSA wins the 1st half,UTSA,2026-12-25T22:30,Sports,"If UTSA wins the 1st half of the UTSA vs Air Force college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | Note: Only points scored during the 1st half of play count towards this market. If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing Le"
+2026-12-23 14:15,7866399|KXBTCD-26DEC2317-T47499.99,kalshi,0.376,schwach,0,0.21,7866399,bitcoin-above-on-december-23-2026,Bitcoin above ___ on December 23?,"Will the price of Bitcoin be above $52,000 on December 23?","52,000",2026-12-23T17:00,Bitcoin,"https://www.binance.com/en/trade/BTC_USDT | This market will resolve to ""Yes"" if the Binance 1 minute candle for BTC/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title has a final ""Close"" price higher than the price specified in the title. Otherwise, this market will resolve to ""No"".
+
+The resolution source for this market is Binance, specifically the BTC/USDT ""Close"" prices currently available at https://www.binance.com/en/trade/BTC_USDT with ""1m"" and ""Candles"" selected on the top bar.
+
+Please note that this market is about the price according to Binance BTC/USD",KXBTCD-26DEC2317-T47499.99,KXBTCD,"BTC price on Dec 23, 2026 at 5pm EST?","Bitcoin price on Dec 23, 2026?","$47,500 or above",2026-12-23T22:00,Crypto,"If the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 5 PM EST is above 47499.99 at 5 PM EST on Dec 23, 2026, then the market resolves to Yes. | Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices."
+2026-12-23 14:15,7992892|KXNCAAMBTOTAL-26DEC23OHIORMU-155,kalshi,0.396,schwach,0,2.0,7992892,cbb-ohio-robms-2026-12-23,Ohio Bobcats vs. Robert Morris Colonials,Ohio Bobcats vs. Robert Morris Colonials: O/U 116.5,O/U 116.5,2026-12-23T19:00,Sports,"https://www.ncaa.com/ | In the upcoming CBB game between Ohio Bobcats and Robert Morris Colonials, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if the Ohio Bobcats and Robert Morris Colonials combine to score 117 or more points in this game.
+
+If the combined total is less than 117, this market will resolve to ""Under"".
+
+The result will be determined based on the final score including any overtime periods.
+
+If this market's outcome was definitively determined under its rules by t",KXNCAAMBTOTAL-26DEC23OHIORMU-155,KXNCAAMBTOTAL,Ohio vs Robert Morris: Point Total,Full Game: Over 154.5 points scored,Over 154.5 points,2026-12-25T19:00,Sports,"If over 154.5 total points are scored in the Ohio vs Robert Morris men's college basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks"
+2026-12-23 14:15,7992892|KXNCAAMBSPREAD-26DEC23OHIORMU-RMU2,kalshi,0.42,schwach,0,2.0,7992892,cbb-ohio-robms-2026-12-23,Ohio Bobcats vs. Robert Morris Colonials,Ohio Bobcats vs. Robert Morris Colonials: O/U 116.5,O/U 116.5,2026-12-23T19:00,Sports,"https://www.ncaa.com/ | In the upcoming CBB game between Ohio Bobcats and Robert Morris Colonials, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if the Ohio Bobcats and Robert Morris Colonials combine to score 117 or more points in this game.
+
+If the combined total is less than 117, this market will resolve to ""Under"".
+
+The result will be determined based on the final score including any overtime periods.
+
+If this market's outcome was definitively determined under its rules by t",KXNCAAMBSPREAD-26DEC23OHIORMU-RMU2,KXNCAAMBSPREAD,Ohio vs Robert Morris: Spread,Robert Morris wins by over 1.5 points,Robert Morris wins by over 1.5 points,2026-12-25T19:00,Sports,"If Robert Morris wins by more than 1.5 points in the Ohio vs Robert Morris men's college basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All tr"
+2026-12-23 14:15,7992892|KXNCAAMBSPREAD-26DEC23OHIORMU-OHIO11,kalshi,0.42,schwach,0,2.0,7992892,cbb-ohio-robms-2026-12-23,Ohio Bobcats vs. Robert Morris Colonials,Ohio Bobcats vs. Robert Morris Colonials: O/U 116.5,O/U 116.5,2026-12-23T19:00,Sports,"https://www.ncaa.com/ | In the upcoming CBB game between Ohio Bobcats and Robert Morris Colonials, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if the Ohio Bobcats and Robert Morris Colonials combine to score 117 or more points in this game.
+
+If the combined total is less than 117, this market will resolve to ""Under"".
+
+The result will be determined based on the final score including any overtime periods.
+
+If this market's outcome was definitively determined under its rules by t",KXNCAAMBSPREAD-26DEC23OHIORMU-OHIO11,KXNCAAMBSPREAD,Ohio vs Robert Morris: Spread,Ohio wins by over 10.5 points,Ohio wins by over 10.5 points,2026-12-25T19:00,Sports,"If Ohio wins by more than 10.5 points in the Ohio vs Robert Morris men's college basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks"
+2026-12-23 14:15,7712807|KXNCAAFTOTAL-26DEC23ULLJVST-40,kalshi,0.602,aehnlich,1,2.0,7712807,cfb-loulaf-jaxst-2026-12-23,Louisiana vs. Jacksonville State,Louisiana vs. Jacksonville State: O/U 39.5,O/U 39.5,2026-12-23T19:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Louisiana and Jacksonville State, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Louisiana and Jacksonville State combine to score 40 or more points in this game.
+
+If the combined total is less than 40, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the followin",KXNCAAFTOTAL-26DEC23ULLJVST-40,KXNCAAFTOTAL,Louisiana vs Jacksonville St.: Total Points,Full Game: Over 39.5 points scored,Over 39.5 points,2026-12-25T19:00,Sports,"If the teams collectively score more than 39.5 points in the Louisiana vs Jacksonville St. college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the"
+2026-12-23 14:15,7712823|KXNCAAFTOTAL-26DEC23ULLJVST-43,kalshi,0.361,schwach,0,2.0,7712823,cfb-loulaf-jaxst-2026-12-23,Louisiana vs. Jacksonville State,Louisiana vs. Jacksonville State: O/U 71.5,O/U 71.5,2026-12-23T19:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Louisiana and Jacksonville State, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Louisiana and Jacksonville State combine to score 72 or more points in this game.
+
+If the combined total is less than 72, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the followin",KXNCAAFTOTAL-26DEC23ULLJVST-43,KXNCAAFTOTAL,Louisiana vs Jacksonville St.: Total Points,Full Game: Over 42.5 points scored,Over 42.5 points,2026-12-25T19:00,Sports,"If the teams collectively score more than 42.5 points in the Louisiana vs Jacksonville St. college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the"
+2026-12-23 14:15,7712823|KXNCAAFTEAMTOTAL-26DEC23ULLJVST-ULL21,kalshi,0.379,schwach,0,2.0,7712823,cfb-loulaf-jaxst-2026-12-23,Louisiana vs. Jacksonville State,Louisiana vs. Jacksonville State: O/U 71.5,O/U 71.5,2026-12-23T19:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Louisiana and Jacksonville State, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Louisiana and Jacksonville State combine to score 72 or more points in this game.
+
+If the combined total is less than 72, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the followin",KXNCAAFTEAMTOTAL-26DEC23ULLJVST-ULL21,KXNCAAFTEAMTOTAL,Louisiana vs Jacksonville St.: Team Total,Louisiana over 20.5 points scored,Louisiana over 20.5 points,2026-12-25T19:00,Sports,"If Louisiana scores over 20.5 points in the Louisiana vs Jacksonville St. college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of thei"
+2026-12-23 14:15,7712823|KXNCAAFSPREAD-26DEC23ULLJVST-ULL12,kalshi,0.398,schwach,0,2.0,7712823,cfb-loulaf-jaxst-2026-12-23,Louisiana vs. Jacksonville State,Louisiana vs. Jacksonville State: O/U 71.5,O/U 71.5,2026-12-23T19:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Louisiana and Jacksonville State, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Louisiana and Jacksonville State combine to score 72 or more points in this game.
+
+If the combined total is less than 72, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the followin",KXNCAAFSPREAD-26DEC23ULLJVST-ULL12,KXNCAAFSPREAD,Louisiana vs Jacksonville St.: Spread,Louisiana wins by over 11.5 points,Louisiana wins by over 11.5 points,2026-12-25T19:00,Sports,"If Louisiana wins by more than 11.5 points in the Louisiana vs Jacksonville St. college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property o"
+2026-12-23 14:15,7712823|KXNCAAFSPREAD-26DEC23ULLJVST-JVST3,kalshi,0.398,schwach,0,2.0,7712823,cfb-loulaf-jaxst-2026-12-23,Louisiana vs. Jacksonville State,Louisiana vs. Jacksonville State: O/U 71.5,O/U 71.5,2026-12-23T19:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Louisiana and Jacksonville State, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Louisiana and Jacksonville State combine to score 72 or more points in this game.
+
+If the combined total is less than 72, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the followin",KXNCAAFSPREAD-26DEC23ULLJVST-JVST3,KXNCAAFSPREAD,Louisiana vs Jacksonville St.: Spread,Jacksonville St. wins by over 2.5 points,Jacksonville St. wins by over 2.5 points,2026-12-25T19:00,Sports,"If Jacksonville St. wins by more than 2.5 points in the Louisiana vs Jacksonville St. college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the prop"
+2026-12-23 14:15,7712823|KXNCAAFSPREAD-26DEC23ULLJVST-JVST5,kalshi,0.398,schwach,0,2.0,7712823,cfb-loulaf-jaxst-2026-12-23,Louisiana vs. Jacksonville State,Louisiana vs. Jacksonville State: O/U 71.5,O/U 71.5,2026-12-23T19:00,Sports,"https://www.ncaa.com/ | In the upcoming college football game between Louisiana and Jacksonville State, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Louisiana and Jacksonville State combine to score 72 or more points in this game.
+
+If the combined total is less than 72, this market will resolve to ""Under"".
+
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the followin",KXNCAAFSPREAD-26DEC23ULLJVST-JVST5,KXNCAAFSPREAD,Louisiana vs Jacksonville St.: Spread,Jacksonville St. wins by over 4.5 points,Jacksonville St. wins by over 4.5 points,2026-12-25T19:00,Sports,"If Jacksonville St. wins by more than 4.5 points in the Louisiana vs Jacksonville St. college football game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the prop"
+2026-12-23 14:15,7868513|KXFIBACHAMPGAME-26DEC231400SPSRAS-SPS,kalshi,0.466,aehnlich,1,5.0,7868513,bkcl-sc-spa-2026-12-23,SC RASTA Vechta vs. Spartak Subotica,SC RASTA Vechta vs. Spartak Subotica,SC RASTA Vechta,2026-12-30T19:00,Sports,"https://www.championsleague.basketball/ | In the upcoming Basketball Champions League game between SC RASTA Vechta and Spartak Subotica, originally scheduled for Wednesday, December 23, 2026 at 2:00 PM ET (as of creation of the first market related to the event):
+If the SC RASTA Vechta win, the market will resolve to ""SC RASTA Vechta"".
+If the Spartak Subotica win, the market will resolve to ""Spartak Subotica"".
+If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result prov",KXFIBACHAMPGAME-26DEC231400SPSRAS-SPS,KXFIBACHAMPGAME,Spartak Subotica vs Rasta Vechta,Spartak Subotica wins,Spartak Subotica,2026-12-25T19:00,Sports,"If Spartak Subotica wins the Spartak Subotica vs Rasta Vechta men's professional FIBA Champions League basketball game originally scheduled for Dec 23, 2026 at 2:00 PM EST, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially co"
+2026-12-23 14:15,7942805|KXEGYPLTOTAL-26DEC23ZAMGAI-2,kalshi,0.66,aehnlich,1,2.0,7942805,egy1-zas-teg-2026-12-23-more-markets,Zamalek SC vs. Tala'ea El Gaish SC - More Markets,Zamalek SC vs. Tala'ea El Gaish SC: O/U 1.5,O/U 1.5,2026-12-23T18:00,Sports,"https://www.efa.com.eg/ | In the upcoming Egypt Egyptian Premier League match between Zamalek SC and Tala'ea El Gaish SC, originally scheduled for Wednesday, December 23, 2026 at 1:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Zamalek SC and Tala'ea El Gaish SC combine to score 2 or more goals in this match.
+
+If the combined total is fewer than 2 goals, this market will resolve to ""Under"".
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+
+Accelerate",KXEGYPLTOTAL-26DEC23ZAMGAI-2,KXEGYPLTOTAL,Zamalek vs El Gaish: Total Goals,Will over 1.5 goals be scored?,Over 1.5 goals scored,2026-12-25T18:00,Sports,"If over 1.5 goals are scored in the Zamalek vs El Gaish professional Egyptian Premier League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | If the match is cancelled before kickoff or kickoff is delayed by more than 48 hours from its originally scheduled time, this market settles at the fair market price.
+
+If the match begins play and is suspended or abandoned and does not resume within 48 hours of the originally scheduled kickoff, any market whose outcome is already certain se"
+2026-12-23 14:15,7942805|KXEGYPLSPREAD-26DEC23ZAMGAI-ZAM2,kalshi,0.658,aehnlich,1,2.0,7942805,egy1-zas-teg-2026-12-23-more-markets,Zamalek SC vs. Tala'ea El Gaish SC - More Markets,Zamalek SC vs. Tala'ea El Gaish SC: O/U 1.5,O/U 1.5,2026-12-23T18:00,Sports,"https://www.efa.com.eg/ | In the upcoming Egypt Egyptian Premier League match between Zamalek SC and Tala'ea El Gaish SC, originally scheduled for Wednesday, December 23, 2026 at 1:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Zamalek SC and Tala'ea El Gaish SC combine to score 2 or more goals in this match.
+
+If the combined total is fewer than 2 goals, this market will resolve to ""Under"".
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+
+Accelerate",KXEGYPLSPREAD-26DEC23ZAMGAI-ZAM2,KXEGYPLSPREAD,Zamalek vs El Gaish: Spread,Zamalek wins by more than 1.5 goals?,Zamalek wins by more than 1.5 goals,2026-12-25T18:00,Sports,"If Zamalek wins by more than 1.5 goals in the Zamalek vs El Gaish professional Egyptian Premier League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | If the match is cancelled before kickoff or kickoff is delayed by more than 48 hours from its originally scheduled time, this market settles at the fair market price.
+
+If the match begins play and is suspended or abandoned and does not resume within 48 hours of the originally scheduled kickoff, any market whose outcome is already "
+2026-12-23 14:15,7994547|KXNCAAMBSPREAD-26DEC23NJITWAG-WAG10,kalshi,0.397,schwach,0,2.0,7994547,cbb-njit-wag-2026-12-23,NJIT Highlanders vs. Wagner Seahawks,NJIT Highlanders vs. Wagner Seahawks: O/U 131.5,O/U 131.5,2026-12-23T18:00,Sports,"https://www.ncaa.com/ | In the upcoming CBB game between NJIT Highlanders and Wagner Seahawks, originally scheduled for Wednesday, December 23, 2026 at 1:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if the NJIT Highlanders and Wagner Seahawks combine to score 132 or more points in this game.
+
+If the combined total is less than 132, this market will resolve to ""Under"".
+
+The result will be determined based on the final score including any overtime periods.
+
+If this market's outcome was definitively determined under its rules by the liste",KXNCAAMBSPREAD-26DEC23NJITWAG-WAG10,KXNCAAMBSPREAD,NJIT vs Wagner: Spread,Wagner wins by over 9.5 points,Wagner wins by over 9.5 points,2026-12-25T18:00,Sports,"If Wagner wins by more than 9.5 points in the NJIT vs Wagner men's college basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logo"
+2026-12-23 14:15,7994547|KXNCAAMBSPREAD-26DEC23NJITWAG-WAG7,kalshi,0.397,schwach,0,2.0,7994547,cbb-njit-wag-2026-12-23,NJIT Highlanders vs. Wagner Seahawks,NJIT Highlanders vs. Wagner Seahawks: O/U 131.5,O/U 131.5,2026-12-23T18:00,Sports,"https://www.ncaa.com/ | In the upcoming CBB game between NJIT Highlanders and Wagner Seahawks, originally scheduled for Wednesday, December 23, 2026 at 1:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if the NJIT Highlanders and Wagner Seahawks combine to score 132 or more points in this game.
+
+If the combined total is less than 132, this market will resolve to ""Under"".
+
+The result will be determined based on the final score including any overtime periods.
+
+If this market's outcome was definitively determined under its rules by the liste",KXNCAAMBSPREAD-26DEC23NJITWAG-WAG7,KXNCAAMBSPREAD,NJIT vs Wagner: Spread,Wagner wins by over 6.5 points,Wagner wins by over 6.5 points,2026-12-25T18:00,Sports,"If Wagner wins by more than 6.5 points in the NJIT vs Wagner men's college basketball game originally scheduled for Dec 23, 2026, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logo"
+2026-12-23 14:15,7942775|KXEGYPLGAME-26DEC23SMOPYR-TIE,kalshi,0.401,schwach,0,2.0,7942775,egy1-sms-pyf-2026-12-23-more-markets,Smouha SC vs. Pyramids FC - More Markets,Smouha SC vs. Pyramids FC: O/U 8.5,O/U 8.5,2026-12-23T18:00,Sports,"https://www.efa.com.eg/ | In the upcoming Egypt Egyptian Premier League match between Smouha SC and Pyramids FC, originally scheduled for Wednesday, December 23, 2026 at 1:00 PM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Smouha SC and Pyramids FC combine to score 9 or more goals in this match.
+
+If the combined total is fewer than 9 goals, this market will resolve to ""Under"".
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+
+Accelerated resolution: This",KXEGYPLGAME-26DEC23SMOPYR-TIE,KXEGYPLGAME,Smouha vs Pyramids,Tie is the result,Tie,2026-12-25T18:00,Sports,"If Tie is the result of the Smouha vs Pyramids professional Egyptian Premier League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | The following market refers to the Smouha vs Pyramids professional Egyptian Premier League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties). If the game ends in a tie, the market called ""Tie"" resolves to Yes. If the game is cancelled or rescheduled to over 48 hours away,"
+2026-12-23 14:15,7873166|KXUAEPLTOTAL-26DEC23AJMWAS-5,kalshi,0.737,aehnlich,1,2.0,7873166,uae1-ajm-aw-2026-12-23-more-markets,Ajman Club vs. Al Wasl FC - More Markets,Ajman Club vs. Al Wasl FC: O/U 4.5,O/U 4.5,2026-12-23T15:35,Sports,"https://uaeproleague.ae/ | In the upcoming UAE Pro League match between Ajman Club and Al Wasl FC, originally scheduled for Wednesday, December 23, 2026 at 10:35 AM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Ajman Club and Al Wasl FC combine to score 5 or more goals in this match.
+
+If the combined total is fewer than 5 goals, this market will resolve to ""Under"".
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+
+Accelerated resolution: This market may r",KXUAEPLTOTAL-26DEC23AJMWAS-5,KXUAEPLTOTAL,Ajman vs Al Wasl: Total Goals,Will over 4.5 goals be scored?,Over 4.5 goals scored,2026-12-25T15:35,Sports,"If over 4.5 goals are scored in the Ajman vs Al Wasl professional UAE Pro League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | If the match is cancelled before kickoff or kickoff is delayed by more than 48 hours from its originally scheduled time, this market settles at the fair market price.
+
+If the match begins play and is suspended or abandoned and does not resume within 48 hours of the originally scheduled kickoff, any market whose outcome is already certain settles on tha"
+2026-12-23 14:15,7873164|KXUAEPLSPREAD-26DEC23AJMWAS-WAS3,kalshi,0.735,aehnlich,1,2.0,7873164,uae1-ajm-aw-2026-12-23-more-markets,Ajman Club vs. Al Wasl FC - More Markets,Ajman Club vs. Al Wasl FC: O/U 2.5,O/U 2.5,2026-12-23T15:35,Sports,"https://uaeproleague.ae/ | In the upcoming UAE Pro League match between Ajman Club and Al Wasl FC, originally scheduled for Wednesday, December 23, 2026 at 10:35 AM ET (as of creation of the first market related to the event):
+
+This market will resolve to ""Over"" if Ajman Club and Al Wasl FC combine to score 3 or more goals in this match.
+
+If the combined total is fewer than 3 goals, this market will resolve to ""Under"".
+
+This market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.
+
+Accelerated resolution: This market may r",KXUAEPLSPREAD-26DEC23AJMWAS-WAS3,KXUAEPLSPREAD,Ajman vs Al Wasl: Spread,Al Wasl wins by more than 2.5 goals?,Al Wasl wins by more than 2.5 goals,2026-12-25T15:35,Sports,"If Al Wasl wins by more than 2.5 goals in the Ajman vs Al Wasl professional UAE Pro League soccer game originally scheduled for Dec 23, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes. | If the match is cancelled before kickoff or kickoff is delayed by more than 48 hours from its originally scheduled time, this market settles at the fair market price.
+
+If the match begins play and is suspended or abandoned and does not resume within 48 hours of the originally scheduled kickoff, any market whose outcome is already certain sett"
+2026-12-23 14:15,7935161|KXEUROLEAGUESPREAD-26DEC231100PANDUB-DUB7,kalshi,0.524,aehnlich,0,2.0,7935161,euroleague-dubai-panathin-2026-12-23,BC Dubai vs. Panathinaikos,BC Dubai vs. Panathinaikos: O/U 168.5,O/U 168.5,2026-12-23T16:00,Sports,"https://www.euroleaguebasketball.net/euroleague/ | This market refers to the Euroleague Basketball game between BC Dubai and Panathinaikos, originally scheduled for Wednesday, December 23, 2026 at 11:00 AM ET (as of creation of the first market related to the event).
+
+This market will resolve to ""Over"" if BC Dubai and Panathinaikos combine to score 169 or more points in this game. If the combined total is fewer than 169 points, this market will resolve to ""Under"".
+
+Overtime is included if played.
+
+Accelerated resolution: This market may resolve to ""Over"" before the game has concluded once BC D",KXEUROLEAGUESPREAD-26DEC231100PANDUB-DUB7,KXEUROLEAGUESPREAD,Panathinaikos BC vs Dubai Basketball: Spread,Dubai Basketball wins by over 6.5 points,Dubai Basketball wins by over 6.5 points,2026-12-25T16:00,Sports,"If Dubai Basketball wins by more than 6.5 points in the Panathinaikos BC vs Dubai Basketball men's professional EuroLeague basketball game originally scheduled for Dec 23, 2026 at 11:00 AM EST, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price. This market includes overtime.
+
+Kalshi is not affiliated, associated, "
+2026-12-23 14:15,7999001|KXKLSGAME-26DEC230930KOLOKK-KOL,kalshi,0.493,aehnlich,1,5.0,7999001,bkkls-okk-kk4-2026-12-23,OKK Beograd vs. KK Kolubara LA 2003,OKK Beograd vs. KK Kolubara LA 2003,OKK Beograd,2026-12-30T14:30,Sports,"https://kls.rs/ | This market refers to the KLS game between OKK Beograd and KK Kolubara LA 2003, originally scheduled for Wednesday, December 23, 2026 at 9:30 AM ET (as of creation of the first market related to the event).
+
+This market will resolve to ""OKK Beograd"" if OKK Beograd wins the game.
+
+This market will resolve to ""KK Kolubara LA 2003"" if KK Kolubara LA 2003 wins the game.
+
+Overtime is included if played.
+
+If the game ends in a tie and is officially recorded as a tie with no further play, this market will resolve 50-50.
+
+If the game is canceled, delayed, postponed, suspended or othe",KXKLSGAME-26DEC230930KOLOKK-KOL,KXKLSGAME,KK Kolubara LA 2003 vs OKK Beograd,KK Kolubara LA 2003 wins,KK Kolubara LA 2003,2026-12-25T14:30,Sports,"If KK Kolubara LA 2003 wins the KK Kolubara LA 2003 vs OKK Beograd men's professional Serbia KLS basketball game originally scheduled for Dec 23, 2026 at 9:30 AM EST, then the market resolves to Yes. | If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, all markets will resolve to a fair price.
+
+Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connecte"
+2026-12-23 14:15,7988567|KXITFMATCH-26DEC23OLSNOR-OLS,kalshi,0.693,eng,1,0.0,7988567,itf-olszak1-nordqu1-2026-12-23,M15 Monastir: Sam Olszakowski vs Arvid Nordquist,M15 Monastir: Sam Olszakowski vs Arvid Nordquist,Sam Olszakowski,2026-12-30T09:00,Tennis,"https://www.itftennis.com/en/tournament-calendar/ | This market refers to the tennis match between Sam Olszakowski and Arvid Nordquist in the M15 Monastir, Main Draw, originally scheduled for December 23, 2026 at 4:00AM ET.
+
+This market will resolve to ""Sam Olszakowski"" if Sam Olszakowski is the official winner of the match against Arvid Nordquist.
+
+This market will resolve to ""Arvid Nordquist"" if Arvid Nordquist is the official winner of the match against Sam Olszakowski.
+
+If the match does not begin due to a walkover, withdrawal, or cancellation, this market will resolve to the last fair mar",KXITFMATCH-26DEC23OLSNOR-OLS,KXITFMATCH,Olszakowski vs Nordquist,Sam Olszakowski wins,Sam Olszakowski,2026-12-30T09:00,Sports,"If Sam Olszakowski wins the Sam Olszakowski vs Arvid Nordquist professional men's tennis match in the 2026 M15 Monastir Round of 32, then the market resolves to Yes. | If the tennis match is cancelled prior to the first point being played, or if either player withdraws prior to the first point (a walkover, in which no point is played), both markets resolve to $0.50 per contract. If the match begins (at least one point is played) and ends by retirement, default, or disqualification, the player recorded by the official governing body as the winner of the match will resolve to Yes. If the tennis "
+2026-12-23 14:15,7988567|KXITFMATCH-26DEC23OLSNOR-NOR,kalshi,0.39,schwach,1,0.0,7988567,itf-olszak1-nordqu1-2026-12-23,M15 Monastir: Sam Olszakowski vs Arvid Nordquist,M15 Monastir: Sam Olszakowski vs Arvid Nordquist,Sam Olszakowski,2026-12-30T09:00,Tennis,"https://www.itftennis.com/en/tournament-calendar/ | This market refers to the tennis match between Sam Olszakowski and Arvid Nordquist in the M15 Monastir, Main Draw, originally scheduled for December 23, 2026 at 4:00AM ET.
+
+This market will resolve to ""Sam Olszakowski"" if Sam Olszakowski is the official winner of the match against Arvid Nordquist.
+
+This market will resolve to ""Arvid Nordquist"" if Arvid Nordquist is the official winner of the match against Sam Olszakowski.
+
+If the match does not begin due to a walkover, withdrawal, or cancellation, this market will resolve to the last fair mar",KXITFMATCH-26DEC23OLSNOR-NOR,KXITFMATCH,Olszakowski vs Nordquist,Arvid Nordquist wins,Arvid Nordquist,2026-12-30T09:00,Sports,"If Arvid Nordquist wins the Sam Olszakowski vs Arvid Nordquist professional men's tennis match in the 2026 M15 Monastir Round of 32, then the market resolves to Yes. | If the tennis match is cancelled prior to the first point being played, or if either player withdraws prior to the first point (a walkover, in which no point is played), both markets resolve to $0.50 per contract. If the match begins (at least one point is played) and ends by retirement, default, or disqualification, the player recorded by the official governing body as the winner of the match will resolve to Yes. If the tennis "
