@@ -331,6 +331,8 @@
 "fertig": false,
 "frage": "Will Radomir Saičić receive between 80% and 85% of the vote in the first round of the 2026 Serbian presidential election?",
 "gekauft": {
+"2-5d:3": "2026-12-23 01:21",
+"2-5d:5": "2026-12-23 01:21",
 "24h:5": "2026-12-21 16:54"
 },
 "kategorie": "Serbia",
@@ -611,7 +613,7 @@
 "event": "What will be the top global Netflix movie this week? (December 22)",
 "event_slug": "what-will-be-the-top-global-netflix-movie-this-week-december-22",
 "fav0": 75.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Bad Day\" be the top global Netflix movie this week?",
 "gekauft": {},
 "kategorie": "Movies",
@@ -624,7 +626,7 @@
 "event": "What will be the top US Netflix movie this week? (December 22)",
 "event_slug": "what-will-be-the-top-us-netflix-movie-this-week-december-22",
 "fav0": 73.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Dr. Seuss' The Grinch\" be the top US Netflix movie this week?",
 "gekauft": {},
 "kategorie": "Movies",
