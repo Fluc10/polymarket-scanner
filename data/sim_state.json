@@ -298,6 +298,8 @@
 "fertig": false,
 "frage": "Will \"Mr. Irrelevant\" Opening Weekend Box Office be between 6m and 8m?",
 "gekauft": {
+"2-5d:2": "2026-12-23 21:55",
+"2-5d:3": "2026-12-23 21:55",
 "2-5d:5": "2026-12-22 14:58",
 "24h:2": "2026-12-20 17:43",
 "24h:3": "2026-12-20 17:43",
@@ -323,6 +325,24 @@
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-20 12:56"
+},
+"7663408": {
+"antwort": "75-80%",
+"enddatum": "2026-12-27T23:59",
+"event": "Serbia Presidential Election First Round: Saičić Vote Share? (Higher Strikes)",
+"event_slug": "serbia-presidential-election-first-round-radomir-saicic-vote-share-higher-strikes",
+"fav0": 73.5,
+"fertig": false,
+"frage": "Will Radomir Saičić receive between 75% and 80% of the vote in the first round of the 2026 Serbian presidential election?",
+"gekauft": {
+"2-5d:3": "2026-12-23 21:55",
+"2-5d:5": "2026-12-23 21:55",
+"24h:3": "2026-12-23 21:55",
+"24h:5": "2026-12-23 21:55"
+},
+"kategorie": "Serbia",
+"seite": "nein",
+"start": "2026-12-23 20:17"
 },
 "7663409": {
 "antwort": "80-85%",
