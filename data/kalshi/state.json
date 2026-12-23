@@ -265,6 +265,22 @@
 "seite": "nein",
 "start": "2026-12-22 16:59"
 },
+"KXBABELMANDEBWEEKLY-26DEC27-T210": {
+"antwort": "Above 210",
+"event": "Traffic through the Bab el-Mandeb Strait? (12/21 - 12/27)",
+"event_ticker": "KXBABELMANDEBWEEKLY-26DEC27",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 210 transit calls through the Bab el-Mandeb Strait from Dec 21, 2026 to Dec 27, 2026?",
+"gekauft": {
+"24h:5": "2026-12-23 02:38"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "nein",
+"start": "2026-12-23 02:38"
+},
 "KXBBSINGLE-26DEC26FEL-51T74": {
 "antwort": "Rank 51 to 74",
 "event": "\"Feliz Navidad\" · Billboard Hot 100 rank (Dec 26, 2026)",
@@ -773,6 +789,25 @@
 "seite": "nein",
 "start": "2026-12-16 04:47"
 },
+"KXHORMUZPEAK-26DEC27-T4": {
+"antwort": "Above 4",
+"event": "Peak traffic through the Strait of Hormuz? (12/21 - 12/27)",
+"event_ticker": "KXHORMUZPEAK-26DEC27",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 4 from Dec 21, 2026 to Dec 27, 2026?",
+"gekauft": {
+"24h:1": "2026-12-23 02:38",
+"24h:2": "2026-12-23 02:38",
+"24h:3": "2026-12-23 02:38",
+"24h:5": "2026-12-23 02:38"
+},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "ja",
+"start": "2026-12-23 02:38"
+},
 "KXHORMUZWEEKLY-26DEC20-T17": {
 "antwort": "Above 17",
 "event": "Traffic through the Strait of Hormuz? (12/14 - 12/20)",
@@ -995,6 +1030,22 @@
 "schliesst": "2026-12-22T04:59",
 "seite": "nein",
 "start": "2026-12-17 16:44"
+},
+"KXNETFLIXTOPVIEWSTV-26DEC28-15": {
+"antwort": "At least 15 million",
+"event": "How many views will the #1 Show on Netflix have this week?",
+"event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the #1 Show on Netflix have at least 15 million views?",
+"gekauft": {
+"24h:5": "2026-12-23 02:38"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T04:59",
+"seite": "nein",
+"start": "2026-12-23 02:38"
 },
 "KXNFLFFWEEKTOP-2026W15QBT5-ARICHARDSON5": {
 "antwort": "Anthony Richardson Sr.",
@@ -1582,6 +1633,20 @@
 "seite": "nein",
 "start": "2026-12-19 02:22"
 },
+"KXTOKENUSE-26DEC28-T257": {
+"antwort": "Above 257T tokens",
+"event": "OpenRouter token usage in Dec 21–27, 2026",
+"event_ticker": "KXTOKENUSE-26DEC28",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will OpenRouter token usage for Dec 21–27, 2026 be above 257T tokens?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2026-12-28T04:59",
+"seite": "ja",
+"start": "2026-12-23 02:38"
+},
 "KXTOKENUSE-26DEC28-T277": {
 "antwort": "Above 277T tokens",
 "event": "OpenRouter token usage in Dec 21–27, 2026",
@@ -1904,6 +1969,20 @@
 "schliesst": "2026-12-22T15:00",
 "seite": "nein",
 "start": "2026-12-20 01:10"
+},
+"KXYTVIEWSW-KAT26DEC27-22.0M": {
+"antwort": "Above 22M",
+"event": "KATSEYE: Highest daily view count (December 21, 2026 - December 27, 2026)",
+"event_ticker": "KXYTVIEWSW-KAT26DEC27",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will KATSEYE have above 22M daily views at any point during December 21, 2026 - December 27, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T15:00",
+"seite": "nein",
+"start": "2026-12-23 02:38"
 },
 "KXYTVIEWSW-POS26DEC20-7.0M": {
 "antwort": "Above 7M",
