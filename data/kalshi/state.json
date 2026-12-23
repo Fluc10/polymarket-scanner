@@ -107,6 +107,27 @@
 "seite": "ja",
 "start": "2026-12-21 19:14"
 },
+"KXAAAGASW-26DEC28-3.3500": {
+"antwort": "Above 3.3500",
+"event": "US gas prices this week",
+"event_ticker": "KXAAAGASW-26DEC28",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will average **gas prices** be above $3.3500?",
+"gekauft": {
+"2-5d:2": "2026-12-23 17:59",
+"2-5d:3": "2026-12-23 17:59",
+"2-5d:5": "2026-12-23 17:59",
+"24h:2": "2026-12-23 17:59",
+"24h:3": "2026-12-23 17:59",
+"24h:5": "2026-12-23 17:59"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-28T04:59",
+"seite": "nein",
+"start": "2026-12-23 17:59"
+},
 "KXAAAGASW-26DEC28-3.3800": {
 "antwort": "Above 3.3800",
 "event": "US gas prices this week",
@@ -490,6 +511,20 @@
 "seite": "ja",
 "start": "2026-12-14 11:47"
 },
+"KXCHIBUDGET-27-26DEC30": {
+"antwort": "Before Dec 30, 2026",
+"event": "When will Chicago's City Council pass its 2027 budget?",
+"event_ticker": "KXCHIBUDGET-27",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Chicago's City Council pass its 2027 budget before Dec 30, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-30T04:59",
+"seite": "ja",
+"start": "2026-12-23 17:59"
+},
 "KXCLAUDE-SONNET56-26DEC25": {
 "antwort": "Before Dec 25, 2026",
 "event": "When will Anthropic release Sonnet 5.6+?",
@@ -850,7 +885,7 @@
 "event_ticker": "KXJOBLESSCLAIMS-26DEC23",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "How many initial jobless claims will there be the week ending Dec 19, 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-21 02:22",
@@ -870,7 +905,7 @@
 "event_ticker": "KXJOBLESSCLAIMS-26DEC23",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "How many initial jobless claims will there be the week ending Dec 19, 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-19 22:21",
@@ -1136,6 +1171,20 @@
 "seite": "nein",
 "start": "2026-12-18 14:06"
 },
+"KXOILRIGS-26-480": {
+"antwort": "At least 480",
+"event": "Number of US oil rigs at end of 2026",
+"event_ticker": "KXOILRIGS-26",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "How many oil rigs will the US have at the end of the year?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-30T17:59",
+"seite": "nein",
+"start": "2026-12-23 17:59"
+},
 "KXOPENSOURCESHARE-26DEC17-T52.0": {
 "antwort": "Above 52.0%",
 "event": "Open vs. Closed Token Volume (open weights share) in Dec 16, 2026",
@@ -1233,6 +1282,20 @@
 "schliesst": "2026-12-29T15:00",
 "seite": "nein",
 "start": "2026-12-22 16:59"
+},
+"KXPERFORM-NFLXMAS26-SAB": {
+"antwort": "Sabrina Carpenter",
+"event": "NFL Christmas Day halftime show: Who will perform",
+"event_ticker": "KXPERFORM-NFLXMAS26",
+"fav0": 70.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Sabrina Carpenter perform at any 2026 NFL Christmas Day halftime show?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-26T15:00",
+"seite": "nein",
+"start": "2026-12-23 17:59"
 },
 "KXPJMWESTW-11DEC26-T40": {
 "antwort": "Above $40/MWh",
@@ -1501,7 +1564,9 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-23 17:59"
+},
 "kategorie": "Entertainment",
 "schliesst": "2026-12-28T15:00",
 "seite": "ja",
@@ -1857,6 +1922,10 @@
 "fertig": false,
 "frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 5 between Dec 21, 2026 and Dec 27, 2026?",
 "gekauft": {
+"2-5d:1": "2026-12-23 17:59",
+"2-5d:2": "2026-12-23 17:59",
+"2-5d:3": "2026-12-23 17:59",
+"2-5d:5": "2026-12-23 17:59",
 "24h:5": "2026-12-21 19:14"
 },
 "kategorie": "Politics",
@@ -1991,6 +2060,20 @@
 "schliesst": "2026-12-21T23:30",
 "seite": "ja",
 "start": "2026-12-19 22:21"
+},
+"KXYTVIEWSW-BAD26DEC27-35.0M": {
+"antwort": "Above 35M",
+"event": "Bad Bunny: Highest daily view count (December 21, 2026 - December 27, 2026)",
+"event_ticker": "KXYTVIEWSW-BAD26DEC27",
+"fav0": 71.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Bad Bunny have above 35M daily views at any point during December 21, 2026 - December 27, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T15:00",
+"seite": "ja",
+"start": "2026-12-23 17:59"
 },
 "KXYTVIEWSW-DRA26DEC20-14.0M": {
 "antwort": "Above 14M",
