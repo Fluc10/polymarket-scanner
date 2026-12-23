@@ -93,6 +93,10 @@
 "fertig": false,
 "frage": "Will average **gas prices** be above $3.3400?",
 "gekauft": {
+"2-5d:1": "2026-12-23 10:30",
+"2-5d:2": "2026-12-23 10:30",
+"2-5d:3": "2026-12-23 10:30",
+"2-5d:5": "2026-12-23 10:30",
 "24h:1": "2026-12-21 19:14",
 "24h:2": "2026-12-21 19:14",
 "24h:3": "2026-12-21 19:14",
@@ -1008,6 +1012,36 @@
 "seite": "nein",
 "start": "2026-12-17 10:10"
 },
+"KXNETFLIXRANKMOVIERUNNERUP-26DEC28-DRS": {
+"antwort": "Dr. Seuss' The Grinch",
+"event": "#2 US Netflix Movie this week?",
+"event_ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC28",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Dr. Seuss' The Grinch be #2 US Netflix Movie on Dec 28, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T04:59",
+"seite": "nein",
+"start": "2026-12-23 10:30"
+},
+"KXNETFLIXRANKSHOWGLOBAL2-26DEC28-THE": {
+"antwort": "The Murder of JonBenét Ramsey: Limited Series",
+"event": "#2 Global Netflix Show this week?",
+"event_ticker": "KXNETFLIXRANKSHOWGLOBAL2-26DEC28",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will The Murder of JonBenét Ramsey: Limited Series be #2 Global Netflix Show on Dec 28, 2026?",
+"gekauft": {
+"24h:5": "2026-12-23 10:30"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T04:59",
+"seite": "ja",
+"start": "2026-12-23 10:30"
+},
 "KXNETFLIXTOPVIEWSMOVIE-26DEC21-30": {
 "antwort": "At least 30 million",
 "event": "How many views will the #1 Movie on Netflix have this week?",
@@ -1030,6 +1064,22 @@
 "schliesst": "2026-12-22T04:59",
 "seite": "nein",
 "start": "2026-12-17 16:44"
+},
+"KXNETFLIXTOPVIEWSTV-26DEC28-12": {
+"antwort": "At least 12 million",
+"event": "How many views will the #1 Show on Netflix have this week?",
+"event_ticker": "KXNETFLIXTOPVIEWSTV-26DEC28",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the #1 Show on Netflix have at least 12 million views?",
+"gekauft": {
+"24h:5": "2026-12-23 10:30"
+},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T04:59",
+"seite": "ja",
+"start": "2026-12-23 10:30"
 },
 "KXNETFLIXTOPVIEWSTV-26DEC28-15": {
 "antwort": "At least 15 million",
