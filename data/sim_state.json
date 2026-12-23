@@ -571,6 +571,8 @@
 "fertig": false,
 "frage": "Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?",
 "gekauft": {
+"2-5d:3": "2026-12-23 16:35",
+"2-5d:5": "2026-12-23 16:35",
 "24h:1": "2026-12-21 16:54",
 "24h:2": "2026-12-21 16:54",
 "24h:3": "2026-12-21 16:54",
@@ -667,6 +669,24 @@
 "seite": "ja",
 "start": "2026-12-22 20:37"
 },
+"7928724": {
+"antwort": "37.5–37.9",
+"enddatum": "2026-12-26T04:59",
+"event": "Trump approval rating on December 25?",
+"event_slug": "trump-approval-rating-on-december-25",
+"fav0": 68.5,
+"fertig": false,
+"frage": "Will Trump's approval rating be between 37.5 and 37.9 on December 25, 2026?",
+"gekauft": {
+"2-5d:3": "2026-12-23 16:35",
+"2-5d:5": "2026-12-23 16:35",
+"24h:3": "2026-12-23 16:35",
+"24h:5": "2026-12-23 16:35"
+},
+"kategorie": "Trump",
+"seite": "ja",
+"start": "2026-12-23 14:28"
+},
 "7967472": {
 "antwort": "$150M+",
 "enddatum": "2026-12-27T12:00",
@@ -684,6 +704,19 @@
 "kategorie": "Box Office",
 "seite": "nein",
 "start": "2026-12-22 20:37"
+},
+"7967742": {
+"antwort": "$40M+",
+"enddatum": "2026-12-27T12:00",
+"event": "\"Dune: Part Three\" 2nd Weekend Box Office?",
+"event_slug": "dune-part-three-2nd-weekend-box-office",
+"fav0": 69.0,
+"fertig": false,
+"frage": "Will \"Dune: Part Three\" gross at least $40M on its 2nd weekend?",
+"gekauft": {},
+"kategorie": "Box Office",
+"seite": "ja",
+"start": "2026-12-23 14:28"
 },
 "7976328": {
 "antwort": "Ja",
