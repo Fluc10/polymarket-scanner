@@ -138,6 +138,19 @@
 "seite": "ja",
 "start": "2026-12-16 02:42"
 },
+"6612129": {
+"antwort": "$850B-$1.00T",
+"enddatum": "2026-12-31T17:00",
+"event": "OpenAI’s valuation end of December 2026?",
+"event_slug": "openais-valuation-end-of-december-2026",
+"fav0": 72.9,
+"fertig": false,
+"frage": "Will OpenAI’s valuation be between $850B and $1.00T at the end of December 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-24 20:21"
+},
 "7206139": {
 "antwort": "85+",
 "enddatum": "2026-12-21T15:00",
