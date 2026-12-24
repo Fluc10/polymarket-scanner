@@ -782,6 +782,20 @@
 "seite": "nein",
 "start": "2026-12-19 18:38"
 },
+"KXGPT-SOL63-26DEC31": {
+"antwort": "Before Dec 31, 2026",
+"event": "When will OpenAI release Sol 6.3+?",
+"event_ticker": "KXGPT-SOL63",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will OpenAI release Sol 6.3 or greater before Dec 31, 2026?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2026-12-31T04:59",
+"seite": "nein",
+"start": "2026-12-24 11:45"
+},
 "KXHORMUZMAX-26DEC27-DEC21": {
 "antwort": "December 21",
 "event": "Peak Strait of Hormuz traffic day? (12/21 - 12/27)",
@@ -1085,7 +1099,14 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will Raising The Cannons: Season 1 be #2 US Netflix Show on Dec 28, 2026?",
-"gekauft": {},
+"gekauft": {
+"2-5d:2": "2026-12-24 11:45",
+"2-5d:3": "2026-12-24 11:45",
+"2-5d:5": "2026-12-24 11:45",
+"24h:2": "2026-12-24 11:45",
+"24h:3": "2026-12-24 11:45",
+"24h:5": "2026-12-24 11:45"
+},
 "kategorie": "Entertainment",
 "schliesst": "2026-12-29T04:59",
 "seite": "nein",
