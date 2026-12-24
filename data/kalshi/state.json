@@ -65,6 +65,23 @@
 "seite": "nein",
 "start": "2026-12-20 22:35"
 },
+"KXAAAGASM-26DEC31-3.34": {
+"antwort": "Above 3.34",
+"event": "Gas prices in the US in Dec 2026?",
+"event_ticker": "KXAAAGASM-26DEC31",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will average **gas prices** be above $3.34?",
+"gekauft": {
+"24h:3": "2026-12-24 23:37",
+"24h:5": "2026-12-24 23:37"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-31T04:59",
+"seite": "nein",
+"start": "2026-12-24 23:37"
+},
 "KXAAAGASW-26DEC21-3.3400": {
 "antwort": "Above 3.3400",
 "event": "US gas prices this week",
@@ -413,13 +430,47 @@
 "seite": "ja",
 "start": "2026-12-18 22:54"
 },
+"KXBRENTMON-26DEC3117-T85.99": {
+"antwort": "Above $85.99",
+"event": "Brent crude oil price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXBRENTMON-26DEC3117",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the brent crude oil close price be above 85.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {
+"24h:5": "2026-12-24 23:37"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "ja",
+"start": "2026-12-24 23:37"
+},
+"KXBRENTMON-26DEC3117-T89.99": {
+"antwort": "Above $89.99",
+"event": "Brent crude oil price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXBRENTMON-26DEC3117",
+"fav0": 71.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the brent crude oil close price be above 89.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {
+"24h:2": "2026-12-24 23:37",
+"24h:3": "2026-12-24 23:37",
+"24h:5": "2026-12-24 23:37"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "nein",
+"start": "2026-12-24 23:37"
+},
 "KXBRENTW-26DEC2417-T86.99": {
 "antwort": "Above $86.99",
 "event": "Brent crude oil price on Dec 24, 2026 at 5:00 PM EST?",
 "event_ticker": "KXBRENTW-26DEC2417",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the brent crude oil close price be above 86.99 USD/Bbl on December 24, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:2": "2026-12-22 01:40",
@@ -664,6 +715,41 @@
 "seite": "nein",
 "start": "2026-12-14 11:47"
 },
+"KXGOLDDIRY-26DEC31H1700-T3600": {
+"antwort": "3,600 or above",
+"event": "Gold price at year end?",
+"event_ticker": "KXGOLDDIRY-26DEC31H1700",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the price of Gold be above 3600 on December 31, 2026 at 05:00 PM EST?",
+"gekauft": {
+"24h:3": "2026-12-24 23:37",
+"24h:5": "2026-12-24 23:37"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "ja",
+"start": "2026-12-24 23:37"
+},
+"KXGOLDDIRY-26DEC31H1700-T3700": {
+"antwort": "3,700 or above",
+"event": "Gold price at year end?",
+"event_ticker": "KXGOLDDIRY-26DEC31H1700",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the price of Gold be above 3700 on December 31, 2026 at 05:00 PM EST?",
+"gekauft": {
+"24h:2": "2026-12-24 23:37",
+"24h:3": "2026-12-24 23:37",
+"24h:5": "2026-12-24 23:37"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "nein",
+"start": "2026-12-24 23:37"
+},
 "KXGOLDEVENT-17DEC260930-T365000": {
 "antwort": "Above $3650",
 "event": "Gold at 9:30am ET · ECB decision",
@@ -677,6 +763,22 @@
 "schliesst": "2026-12-17T14:30",
 "seite": "ja",
 "start": "2026-12-14 11:47"
+},
+"KXGOLDMON-26DEC3117-T3686.99": {
+"antwort": "Above $3686.99",
+"event": "Gold price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXGOLDMON-26DEC3117",
+"fav0": 69.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3686.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {
+"24h:5": "2026-12-24 23:37"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "nein",
+"start": "2026-12-24 23:37"
 },
 "KXGOLDW-26DEC1817-T3574.99": {
 "antwort": "Above $3574.99",
@@ -967,6 +1069,20 @@
 "seite": "nein",
 "start": "2026-12-22 01:40"
 },
+"KXMUSKNW-26DEC31-T1000": {
+"antwort": "Above $1.0 trillion",
+"event": "Elon Musk net worth on December 31, 2026",
+"event_ticker": "KXMUSKNW-26DEC31",
+"fav0": 67.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Elon Musk's net worth on December 31, 2026 be above $1.0 trillion?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-31T21:59",
+"seite": "nein",
+"start": "2026-12-24 23:37"
+},
 "KXMXMORTGAGE-26DEC31-T11.24": {
 "antwort": "Above 11.24%",
 "event": "Mexico average mortgage rate for November",
@@ -994,6 +1110,34 @@
 "schliesst": "2026-12-31T14:59",
 "seite": "nein",
 "start": "2026-12-24 18:59"
+},
+"KXNATGASMON-26DEC3117-T2.899": {
+"antwort": "Above $2.899",
+"event": "Natural gas price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXNATGASMON-26DEC3117",
+"fav0": 71.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the natural gas close price be above 2.899 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "ja",
+"start": "2026-12-24 23:37"
+},
+"KXNATGASMON-26DEC3117-T3.199": {
+"antwort": "Above $3.199",
+"event": "Natural gas price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXNATGASMON-26DEC3117",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the natural gas close price be above 3.199 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "nein",
+"start": "2026-12-24 23:37"
 },
 "KXNDAAHOUSE-26DEC-26DEC19": {
 "antwort": "Before Dec 19, 2026",
@@ -1174,7 +1318,16 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will the #1 Movie on Netflix have at least 35 million views?",
-"gekauft": {},
+"gekauft": {
+"2-5d:1": "2026-12-24 23:37",
+"2-5d:2": "2026-12-24 23:37",
+"2-5d:3": "2026-12-24 23:37",
+"2-5d:5": "2026-12-24 23:37",
+"24h:1": "2026-12-24 23:37",
+"24h:2": "2026-12-24 23:37",
+"24h:3": "2026-12-24 23:37",
+"24h:5": "2026-12-24 23:37"
+},
 "kategorie": "Entertainment",
 "schliesst": "2026-12-29T04:59",
 "seite": "nein",
@@ -1253,6 +1406,20 @@
 "schliesst": "2026-12-22T04:59",
 "seite": "nein",
 "start": "2026-12-18 14:06"
+},
+"KXNFLFFWEEKTOP-2026W16TET5-ILIKELY9": {
+"antwort": "Isaiah Likely",
+"event": "TE Fantasy Football Week 16 Top 5?",
+"event_ticker": "KXNFLFFWEEKTOP-2026W16TET5",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Isaiah Likely: Top 5 TE in fantasy points for Week 16?",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2026-12-29T04:59",
+"seite": "nein",
+"start": "2026-12-24 23:37"
 },
 "KXNYCBILLIONAIRES-26-122": {
 "antwort": "At least 1",
@@ -1671,6 +1838,20 @@
 "schliesst": "2026-12-28T15:00",
 "seite": "ja",
 "start": "2026-12-21 19:14"
+},
+"KXSILVERMON-26DEC3117-T43.99": {
+"antwort": "Above $43.99",
+"event": "Silver price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXSILVERMON-26DEC3117",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the silver close price be above 43.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "nein",
+"start": "2026-12-24 23:37"
 },
 "KXSILVERW-26DEC2413-T43.99": {
 "antwort": "Above $43.99",
