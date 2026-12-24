@@ -1,4 +1,47 @@
 {
+"1342872": {
+"antwort": "↑165",
+"enddatum": "2026-12-31T00:00",
+"event": "Will USD/JPY hit __ in 2026?",
+"event_slug": "will-usdjpy-hit-in-2026-479",
+"fav0": 74.4,
+"fertig": false,
+"frage": "Will USD/JPY hit 165 (High) in 2026?",
+"gekauft": {},
+"kategorie": "Finance",
+"seite": "nein",
+"start": "2026-12-24 14:29"
+},
+"2038086": {
+"antwort": "Lana Nusseibeh",
+"enddatum": "2026-12-31T00:00",
+"event": "Next Secretary-General of the United Nations",
+"event_slug": "next-secretary-general-of-the-united-nations",
+"fav0": 70.0,
+"fertig": false,
+"frage": "Will Lana Nusseibeh be the next Secretary-General of the United Nations?",
+"gekauft": {
+"24h:2": "2026-12-24 17:17",
+"24h:3": "2026-12-24 17:17",
+"24h:5": "2026-12-24 17:17"
+},
+"kategorie": "Geopolitics",
+"seite": "nein",
+"start": "2026-12-24 14:29"
+},
+"3347392": {
+"antwort": "Josh Hawley",
+"enddatum": "2026-12-31T00:00",
+"event": "Who will announce Presidential run before 2028?",
+"event_slug": "who-will-announce-presidential-run-before-2028-20260803142755224",
+"fav0": 71.5,
+"fertig": false,
+"frage": "Will Josh Hawley announce a presidential run before 2028?",
+"gekauft": {},
+"kategorie": "Elections",
+"seite": "ja",
+"start": "2026-12-24 14:29"
+},
 "5178445": {
 "antwort": "80+",
 "enddatum": "2026-12-21T23:59",
@@ -707,6 +750,19 @@
 "kategorie": "Trump",
 "seite": "ja",
 "start": "2026-12-23 14:28"
+},
+"7967466": {
+"antwort": "$135M+",
+"enddatum": "2026-12-27T12:00",
+"event": "\"Avengers: Doomsday\" 2nd Weekend Box Office?",
+"event_slug": "avengers-doomsday-2nd-weekend-box-office",
+"fav0": 70.5,
+"fertig": false,
+"frage": "Will \"Avengers: Doomsday\" gross at least $135M on its 2nd weekend?",
+"gekauft": {},
+"kategorie": "Box Office",
+"seite": "ja",
+"start": "2026-12-24 14:29"
 },
 "7967472": {
 "antwort": "$150M+",
