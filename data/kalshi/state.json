@@ -1077,6 +1077,20 @@
 "seite": "ja",
 "start": "2026-12-23 10:30"
 },
+"KXNETFLIXRANKSHOWRUNNERUP-26DEC28-RAI": {
+"antwort": "Raising The Cannons: Season 1",
+"event": "#2 US Netflix Show this week?",
+"event_ticker": "KXNETFLIXRANKSHOWRUNNERUP-26DEC28",
+"fav0": 69.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Raising The Cannons: Season 1 be #2 US Netflix Show on Dec 28, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T04:59",
+"seite": "nein",
+"start": "2026-12-24 03:30"
+},
 "KXNETFLIXTOPVIEWSMOVIE-26DEC21-30": {
 "antwort": "At least 30 million",
 "event": "How many views will the #1 Movie on Netflix have this week?",
@@ -1796,7 +1810,7 @@
 "event_ticker": "KXTRUMPACT-26DEC20",
 "fav0": 67.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be at least 2 presidential actions in the week of Dec 20, 2026?",
 "gekauft": {
 "24h:1": "2026-12-20 18:39",
@@ -1815,7 +1829,7 @@
 "event_ticker": "KXTRUMPACT-26DEC20",
 "fav0": 68.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be at least 4 presidential actions in the week of Dec 20, 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-22 16:59",
