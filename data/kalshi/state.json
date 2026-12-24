@@ -52,7 +52,7 @@
 "event_ticker": "KX30YMORTW-26DEC24",
 "fav0": 74.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 24, 2026 be above 7.22%?",
 "gekauft": {
 "2-5d:3": "2026-12-20 22:35",
@@ -753,7 +753,7 @@
 "event_ticker": "KXGOLDW-26DEC2413",
 "fav0": 71.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the gold close price be above 3562.99 USD/t.oz on December 24, 2026 at 1:45 PM EST?",
 "gekauft": {
 "2-5d:2": "2026-12-22 16:59",
@@ -851,6 +851,9 @@
 "fertig": false,
 "frage": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 4 from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
+"2-5d:2": "2026-12-24 18:59",
+"2-5d:3": "2026-12-24 18:59",
+"2-5d:5": "2026-12-24 18:59",
 "24h:1": "2026-12-23 02:38",
 "24h:2": "2026-12-23 02:38",
 "24h:3": "2026-12-23 02:38",
@@ -963,6 +966,34 @@
 "schliesst": "2026-12-25T21:59",
 "seite": "nein",
 "start": "2026-12-22 01:40"
+},
+"KXMXMORTGAGE-26DEC31-T11.24": {
+"antwort": "Above 11.24%",
+"event": "Mexico average mortgage rate for November",
+"event_ticker": "KXMXMORTGAGE-26DEC31",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Mexico’s average fixed mortgage interest rate for November 2026 be above 11.24%?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-31T14:59",
+"seite": "ja",
+"start": "2026-12-24 18:59"
+},
+"KXMXMORTGAGE-26DEC31-T11.26": {
+"antwort": "Above 11.26%",
+"event": "Mexico average mortgage rate for November",
+"event_ticker": "KXMXMORTGAGE-26DEC31",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Mexico’s average fixed mortgage interest rate for November 2026 be above 11.26%?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-31T14:59",
+"seite": "nein",
+"start": "2026-12-24 18:59"
 },
 "KXNDAAHOUSE-26DEC-26DEC19": {
 "antwort": "Before Dec 19, 2026",
@@ -1135,6 +1166,20 @@
 "seite": "nein",
 "start": "2026-12-17 16:44"
 },
+"KXNETFLIXTOPVIEWSMOVIE-26DEC28-35": {
+"antwort": "At least 35 million",
+"event": "How many views will the #1 Movie on Netflix have this week?",
+"event_ticker": "KXNETFLIXTOPVIEWSMOVIE-26DEC28",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the #1 Movie on Netflix have at least 35 million views?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T04:59",
+"seite": "nein",
+"start": "2026-12-24 18:59"
+},
 "KXNETFLIXTOPVIEWSTV-26DEC28-12": {
 "antwort": "At least 12 million",
 "event": "How many views will the #1 Show on Netflix have this week?",
@@ -1144,6 +1189,9 @@
 "fertig": false,
 "frage": "Will the #1 Show on Netflix have at least 12 million views?",
 "gekauft": {
+"2-5d:2": "2026-12-24 18:59",
+"2-5d:3": "2026-12-24 18:59",
+"2-5d:5": "2026-12-24 18:59",
 "24h:5": "2026-12-23 10:30"
 },
 "kategorie": "Entertainment",
@@ -1205,6 +1253,20 @@
 "schliesst": "2026-12-22T04:59",
 "seite": "nein",
 "start": "2026-12-18 14:06"
+},
+"KXNYCBILLIONAIRES-26-122": {
+"antwort": "At least 1",
+"event": "How many billionaires will New York City lose this year?",
+"event_ticker": "KXNYCBILLIONAIRES-26",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "How many billionaires will New York City lose this year?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-31T15:00",
+"seite": "nein",
+"start": "2026-12-24 18:59"
 },
 "KXOILRIGS-26-480": {
 "antwort": "At least 480",
@@ -1508,6 +1570,9 @@
 "fertig": false,
 "frage": "Jumanji: Open World Rotten Tomatoes score?",
 "gekauft": {
+"2-5d:2": "2026-12-24 18:59",
+"2-5d:3": "2026-12-24 18:59",
+"2-5d:5": "2026-12-24 18:59",
 "24h:3": "2026-12-21 19:14",
 "24h:5": "2026-12-21 19:14"
 },
@@ -1613,7 +1678,7 @@
 "event_ticker": "KXSILVERW-26DEC2413",
 "fav0": 75.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the silver close price be above 43.99 USD/t.oz on December 24, 2026 at 1:45 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-21 02:22",
