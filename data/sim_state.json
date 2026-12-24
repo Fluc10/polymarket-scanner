@@ -539,7 +539,7 @@
 "event": "November Unemployment Rate - Mexico",
 "event_slug": "november-unemployment-rate-mexico",
 "fav0": 70.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Mexico’s November unemployment rate be between 2.9% and 3.0%?",
 "gekauft": {
 "2-5d:2": "2026-12-19 07:51",
