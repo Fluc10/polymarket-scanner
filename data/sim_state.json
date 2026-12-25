@@ -47,6 +47,8 @@
 "fertig": false,
 "frage": "Will Export-control chip security become law this year?",
 "gekauft": {
+"24h:1": "2026-12-25 22:49",
+"24h:2": "2026-12-25 22:49",
 "24h:3": "2026-12-25 17:42",
 "24h:5": "2026-12-25 17:42"
 },
@@ -253,6 +255,19 @@
 "seite": "ja",
 "start": "2026-12-25 14:23"
 },
+"5176800": {
+"antwort": "OpenAI",
+"enddatum": "2027-01-01T04:59",
+"event": "Second-best Code Arena WebDev AI Lab end of December?",
+"event_slug": "second-best-code-arena-webdev-ai-lab-end-of-december-2026",
+"fav0": 74.4,
+"fertig": false,
+"frage": "Will OpenAI be the second-best Code Arena | WebDev AI lab at the end of December 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 20:18"
+},
 "5176876": {
 "antwort": "Z.ai",
 "enddatum": "2027-01-01T04:59",
@@ -435,7 +450,11 @@
 "fav0": 67.5,
 "fertig": false,
 "frage": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
-"gekauft": {},
+"gekauft": {
+"24h:2": "2026-12-25 22:49",
+"24h:3": "2026-12-25 22:49",
+"24h:5": "2026-12-25 22:49"
+},
 "kategorie": "AI",
 "seite": "nein",
 "start": "2026-12-25 14:23"
@@ -778,6 +797,7 @@
 "fertig": false,
 "frage": "Next Grok Model (4.8+) released by December 31, 2026?",
 "gekauft": {
+"24h:1": "2026-12-25 22:49",
 "24h:2": "2026-12-25 17:42",
 "24h:3": "2026-12-25 17:42",
 "24h:5": "2026-12-25 17:42"
@@ -794,7 +814,10 @@
 "fav0": 72.5,
 "fertig": false,
 "frage": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
-"gekauft": {},
+"gekauft": {
+"24h:3": "2026-12-25 22:49",
+"24h:5": "2026-12-25 22:49"
+},
 "kategorie": "AI",
 "seite": "ja",
 "start": "2026-12-25 14:23"
