@@ -208,7 +208,7 @@
 "event_ticker": "KXACTBLUETOP-26DEC25",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Mark Kelly be the top ActBlue fundraiser on Dec 25 at 10:00 AM ET?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -437,6 +437,39 @@
 "seite": "ja",
 "start": "2026-12-21 19:14"
 },
+"KXBILLS-CHIP": {
+"antwort": "Export-control chip security",
+"event": "Which bills will become law in 2026?",
+"event_ticker": "KXBILLS",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will legislation that requires location-verification security mechanisms on certain advanced chips before export become law before Jan 1, 2027?",
+"gekauft": {
+"24h:1": "2026-12-25 20:41",
+"24h:2": "2026-12-25 20:41",
+"24h:3": "2026-12-25 20:41",
+"24h:5": "2026-12-25 20:41"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T15:00",
+"seite": "ja",
+"start": "2026-12-25 20:41"
+},
+"KXBILLSSIGNED-26DEC-179": {
+"antwort": "At least 180",
+"event": "How many bills will Trump sign in Dec 2026?",
+"event_ticker": "KXBILLSSIGNED-26DEC",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the President sign 180 or above bills in Dec 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T15:00",
+"seite": "ja",
+"start": "2026-12-25 20:41"
+},
 "KXBRENTD-26DEC2117-T87.50": {
 "antwort": "Above $87.50",
 "event": "Brent crude oil price on Dec 21, 2026 at 5:00 PM EST?",
@@ -467,6 +500,7 @@
 "fertig": false,
 "frage": "Will the brent crude oil close price be above 85.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"24h:3": "2026-12-25 20:41",
 "24h:5": "2026-12-24 23:37"
 },
 "kategorie": "Commodities",
@@ -713,6 +747,7 @@
 "fertig": false,
 "frage": "Will Olivia Dunne and Paul Skenes be engaged in 2026?",
 "gekauft": {
+"24h:3": "2026-12-25 20:41",
 "24h:5": "2026-12-25 06:33"
 },
 "kategorie": "Entertainment",
@@ -944,6 +979,20 @@
 "seite": "ja",
 "start": "2026-12-22 16:59"
 },
+"KXGONORRHEACOUNT-27JAN01-A425000": {
+"antwort": "Above 425k",
+"event": "How many gonorrhea cases will be reported in the United States in 2026?",
+"event_ticker": "KXGONORRHEACOUNT-27JAN01",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Above 425000 gonorrhea cases in the United States during 2026",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2027-01-01T14:59",
+"seite": "nein",
+"start": "2026-12-25 20:41"
+},
 "KXGOODHOPEWEEKLY-26DEC20-T500": {
 "antwort": "Above 500",
 "event": "Traffic through the Cape of Good Hope? (12/14 - 12/20)",
@@ -1173,6 +1222,48 @@
 "schliesst": "2026-12-25T21:59",
 "seite": "nein",
 "start": "2026-12-22 01:40"
+},
+"KXMPOXCOUNT-27JAN01-A25": {
+"antwort": "Above 25",
+"event": "How many mpox clade Ib cases will be reported in the United States in 2026?",
+"event_ticker": "KXMPOXCOUNT-27JAN01",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Above 25 mpox clade Ib cases in the United States during 2026",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2027-01-01T14:59",
+"seite": "ja",
+"start": "2026-12-25 20:41"
+},
+"KXMPOXCOUNT-27JAN01-A30": {
+"antwort": "Above 30",
+"event": "How many mpox clade Ib cases will be reported in the United States in 2026?",
+"event_ticker": "KXMPOXCOUNT-27JAN01",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Above 30 mpox clade Ib cases in the United States during 2026",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2027-01-01T14:59",
+"seite": "ja",
+"start": "2026-12-25 20:41"
+},
+"KXMPOXCOUNT-27JAN01-A35": {
+"antwort": "Above 35",
+"event": "How many mpox clade Ib cases will be reported in the United States in 2026?",
+"event_ticker": "KXMPOXCOUNT-27JAN01",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Above 35 mpox clade Ib cases in the United States during 2026",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2027-01-01T14:59",
+"seite": "ja",
+"start": "2026-12-25 20:41"
 },
 "KXMUSKNW-26DEC31-T1000": {
 "antwort": "Above $1.0 trillion",
@@ -1478,6 +1569,20 @@
 "schliesst": "2026-12-29T04:59",
 "seite": "nein",
 "start": "2026-12-23 02:38"
+},
+"KXNEWDRUGAPPBEAM-RIST-27JAN01": {
+"antwort": "before 2027",
+"event": "When will Beam Therapeutics submit a BLA for Risto-cel?",
+"event_ticker": "KXNEWDRUGAPPBEAM-RIST",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "When will Beam Therapeutics Inc. submit a BLA for Ristoglogene autogetemcel (risto-cel) to the FDA?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2027-01-01T15:00",
+"seite": "nein",
+"start": "2026-12-25 20:41"
 },
 "KXNFLFFWEEKTOP-2026W15QBT5-ARICHARDSON5": {
 "antwort": "Anthony Richardson Sr.",
@@ -1995,6 +2100,43 @@
 "seite": "ja",
 "start": "2026-12-21 19:14"
 },
+"KXSILVERD-26DEC2817-T42.25": {
+"antwort": "Above $42.25",
+"event": "Silver price on Dec 28, 2026 at 5:00 PM EST?",
+"event_ticker": "KXSILVERD-26DEC2817",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the silver close price be above 42.25 USD/t.oz on December 28, 2026 at 5:00 PM EST?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-28T22:00",
+"seite": "ja",
+"start": "2026-12-25 20:41"
+},
+"KXSILVERD-26DEC2817-T43.25": {
+"antwort": "Above $43.25",
+"event": "Silver price on Dec 28, 2026 at 5:00 PM EST?",
+"event_ticker": "KXSILVERD-26DEC2817",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the silver close price be above 43.25 USD/t.oz on December 28, 2026 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:1": "2026-12-25 20:41",
+"2-5d:2": "2026-12-25 20:41",
+"2-5d:3": "2026-12-25 20:41",
+"2-5d:5": "2026-12-25 20:41",
+"24h:1": "2026-12-25 20:41",
+"24h:2": "2026-12-25 20:41",
+"24h:3": "2026-12-25 20:41",
+"24h:5": "2026-12-25 20:41"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-28T22:00",
+"seite": "nein",
+"start": "2026-12-25 20:41"
+},
 "KXSILVERMON-26DEC3117-T43.99": {
 "antwort": "Above $43.99",
 "event": "Silver price on Dec 31, 2026 at 5:00 PM EST?",
@@ -2003,7 +2145,10 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will the silver close price be above 43.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
-"gekauft": {},
+"gekauft": {
+"24h:3": "2026-12-25 20:41",
+"24h:5": "2026-12-25 20:41"
+},
 "kategorie": "Commodities",
 "schliesst": "2026-12-31T22:00",
 "seite": "nein",
@@ -2114,6 +2259,20 @@
 "schliesst": "2026-12-22T15:00",
 "seite": "nein",
 "start": "2026-12-18 14:06"
+},
+"KXTBCOUNT-27JAN01-A9000": {
+"antwort": "Above 9k",
+"event": "How many tuberculosis cases will be reported in the United States in 2026?",
+"event_ticker": "KXTBCOUNT-27JAN01",
+"fav0": 71.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Above 9000 tuberculosis disease cases in the United States during 2026",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2027-01-01T14:59",
+"seite": "nein",
+"start": "2026-12-25 20:41"
 },
 "KXTGAW-26DEC21-T900": {
 "antwort": "Above $900 billion",
@@ -2255,6 +2414,20 @@
 "seite": "nein",
 "start": "2026-12-17 10:10"
 },
+"KXTOUR-27-TRA": {
+"antwort": "Travis Scott",
+"event": "Who will announce a new tour this year?",
+"event_ticker": "KXTOUR-27",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Travis Scott announce a new tour this year?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-01T15:00",
+"seite": "nein",
+"start": "2026-12-25 20:41"
+},
 "KXTRUMPACT-26DEC20-T2": {
 "antwort": "At least 2",
 "event": "How many presidential actions will Trump take this week? (12/20-12/26)",
@@ -2296,6 +2469,25 @@
 "schliesst": "2026-12-27T15:00",
 "seite": "nein",
 "start": "2026-12-20 22:35"
+},
+"KXTRUMPADMINLEAVE-26DEC31-MWAL": {
+"antwort": "Mike Waltz",
+"event": "Who will leave their role in the Trump administration in 2026?",
+"event_ticker": "KXTRUMPADMINLEAVE-26DEC31",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Mike Waltz be out as Ambassador to the United Nations before 2027?",
+"gekauft": {
+"24h:1": "2026-12-25 20:41",
+"24h:2": "2026-12-25 20:41",
+"24h:3": "2026-12-25 20:41",
+"24h:5": "2026-12-25 20:41"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T14:59",
+"seite": "ja",
+"start": "2026-12-25 20:41"
 },
 "KXTRUMPGOLFD-26DEC18-NONE": {
 "antwort": "Not this weekend (Dec 18-20)",
@@ -2404,7 +2596,7 @@
 "event_ticker": "KXTRUMPVH-26DEC25",
 "fav0": 68.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Donald Trump's VoteHub approval polling average be above 36.9% at 10:00 AM ET on Dec 25, 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-20 18:39",
@@ -2511,7 +2703,7 @@
 "event_ticker": "KXVHAPRPOTUS-26DEC25",
 "fav0": 70.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Donald Trump's VoteHub approval polling average be between 36.3 and 36.5 at 10:00 AM ET on Dec 25, 2026?",
 "gekauft": {
 "2-5d:5": "2026-12-22 09:13",
@@ -2521,6 +2713,34 @@
 "schliesst": "2026-12-25T14:59",
 "seite": "nein",
 "start": "2026-12-22 09:13"
+},
+"KXWBCCRUISERWEIGHTTITLE-27-MASSON": {
+"antwort": "Floyd Masson",
+"event": "WBC Cruiserweight Title on January 1, 2027",
+"event_ticker": "KXWBCCRUISERWEIGHTTITLE-27",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Who will hold the WBC Cruiserweight Title on January 1, 2027?",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2027-01-01T19:00",
+"seite": "nein",
+"start": "2026-12-25 20:41"
+},
+"KXWBCMIDDLEWEIGHTTITLE-27-BIGGS": {
+"antwort": "Dylan Biggs",
+"event": "WBC Middleweight Title on January 1, 2027",
+"event_ticker": "KXWBCMIDDLEWEIGHTTITLE-27",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Who will hold the WBC Middleweight Title on January 1, 2027?",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2027-01-01T17:00",
+"seite": "nein",
+"start": "2026-12-25 20:41"
 },
 "KXWTI-26DEC2118-T80.49": {
 "antwort": "Above $80.49",
