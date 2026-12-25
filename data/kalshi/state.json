@@ -796,6 +796,7 @@
 "fertig": false,
 "frage": "Will the price of Gold be above 3600 on December 31, 2026 at 05:00 PM EST?",
 "gekauft": {
+"24h:1": "2026-12-25 14:55",
 "24h:2": "2026-12-25 06:33",
 "24h:3": "2026-12-24 23:37",
 "24h:5": "2026-12-24 23:37"
@@ -979,7 +980,10 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will SpaceX release Grok 4.8 or greater before Jan 1, 2027?",
-"gekauft": {},
+"gekauft": {
+"24h:3": "2026-12-25 14:55",
+"24h:5": "2026-12-25 14:55"
+},
 "kategorie": "Science and Technology",
 "schliesst": "2027-01-01T04:59",
 "seite": "nein",
@@ -2549,6 +2553,20 @@
 "schliesst": "2026-12-29T15:00",
 "seite": "ja",
 "start": "2026-12-23 17:59"
+},
+"KXYTVIEWSW-BAD26DEC27-37.0M": {
+"antwort": "Above 37M",
+"event": "Bad Bunny: Highest daily view count (December 21, 2026 - December 27, 2026)",
+"event_ticker": "KXYTVIEWSW-BAD26DEC27",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Bad Bunny have above 37M daily views at any point during December 21, 2026 - December 27, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T15:00",
+"seite": "ja",
+"start": "2026-12-25 14:55"
 },
 "KXYTVIEWSW-DRA26DEC20-14.0M": {
 "antwort": "Above 14M",
