@@ -216,6 +216,20 @@
 "seite": "nein",
 "start": "2026-12-20 06:39"
 },
+"KXAINEURALESE-27": {
+"antwort": "Before 2027",
+"event": "Will an AI model using neuralese recurrence be first released to the public before 2027?",
+"event_ticker": "KXAINEURALESE-27",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will an AI model using neuralese recurrence be first released to the public before 2027?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2027-01-01T04:59",
+"seite": "nein",
+"start": "2026-12-25 06:33"
+},
 "KXALBUMEQUIV-ETE26DEC17-120K": {
 "antwort": "Above 120K",
 "event": "the eternal sunshine tour live: First Week Album Equivalent Units",
@@ -257,6 +271,20 @@
 "schliesst": "2026-12-20T15:00",
 "seite": "nein",
 "start": "2026-12-15 10:11"
+},
+"KXALBUMRELEASE-26-POS": {
+"antwort": "Post Malone",
+"event": "Who will release a new album in 2026?",
+"event_ticker": "KXALBUMRELEASE-26",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Post Malone release a new album in 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-01T04:59",
+"seite": "nein",
+"start": "2026-12-25 06:33"
 },
 "KXALBUMSTREAMS-ETE26DEC17-30.0M": {
 "antwort": "Above 30M",
@@ -576,6 +604,20 @@
 "seite": "ja",
 "start": "2026-12-23 17:59"
 },
+"KXCHINACARBAN-26NOV": {
+"antwort": "Yes",
+"event": "Will the U.S. enact a Chinese car ban in 2026?",
+"event_ticker": "KXCHINACARBAN-26NOV",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will legislation banning Chinese connected cars become law before Jan 1, 2027?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T04:59",
+"seite": "ja",
+"start": "2026-12-25 06:33"
+},
 "KXCLAUDE-SONNET56-26DEC25": {
 "antwort": "Before Dec 25, 2026",
 "event": "When will Anthropic release Sonnet 5.6+?",
@@ -662,6 +704,36 @@
 "seite": "nein",
 "start": "2026-12-14 11:47"
 },
+"KXENGAGEMENTDUNSKE-26": {
+"antwort": "Before 2027",
+"event": "Livvy Dunne and Paul Skenes: Engaged this year?",
+"event_ticker": "KXENGAGEMENTDUNSKE-26",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Olivia Dunne and Paul Skenes be engaged in 2026?",
+"gekauft": {
+"24h:5": "2026-12-25 06:33"
+},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-01T04:59",
+"seite": "ja",
+"start": "2026-12-25 06:33"
+},
+"KXEPSTEINLIST-27JAN-LDIC": {
+"antwort": "Leonardo DiCaprio",
+"event": "Who will be named in Epstein files released in 2026?",
+"event_ticker": "KXEPSTEINLIST-27JAN",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Who will be named in Epstein documents released in 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T04:59",
+"seite": "nein",
+"start": "2026-12-25 06:33"
+},
 "KXERCOTHOUW-18DEC26-T30": {
 "antwort": "Above $30/MWh",
 "event": "ERCOT Houston Hub average real-time power price (Week 52)",
@@ -724,6 +796,7 @@
 "fertig": false,
 "frage": "Will the price of Gold be above 3600 on December 31, 2026 at 05:00 PM EST?",
 "gekauft": {
+"24h:2": "2026-12-25 06:33",
 "24h:3": "2026-12-24 23:37",
 "24h:5": "2026-12-24 23:37"
 },
@@ -898,6 +971,20 @@
 "seite": "nein",
 "start": "2026-12-24 11:45"
 },
+"KXGROK-GROK48-27JAN01": {
+"antwort": "Before Jan 1, 2027",
+"event": "When will SpaceX release Grok 4.8+?",
+"event_ticker": "KXGROK-GROK48",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will SpaceX release Grok 4.8 or greater before Jan 1, 2027?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2027-01-01T04:59",
+"seite": "nein",
+"start": "2026-12-25 06:33"
+},
 "KXHORMUZMAX-26DEC27-DEC21": {
 "antwort": "December 21",
 "event": "Peak Strait of Hormuz traffic day? (12/21 - 12/27)",
@@ -911,6 +998,20 @@
 "schliesst": "2026-12-29T15:00",
 "seite": "nein",
 "start": "2026-12-22 16:59"
+},
+"KXHORMUZMAX-26DEC27-DEC25": {
+"antwort": "December 25",
+"event": "Peak Strait of Hormuz traffic day? (12/21 - 12/27)",
+"event_ticker": "KXHORMUZMAX-26DEC27",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will December 25 be the day with the most transit calls through the Strait of Hormuz (12/21 - 12/27)?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "nein",
+"start": "2026-12-25 06:33"
 },
 "KXHORMUZPEAK-26DEC20-T5": {
 "antwort": "Above 5",
@@ -1119,7 +1220,11 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will the natural gas close price be above 2.899 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
-"gekauft": {},
+"gekauft": {
+"24h:2": "2026-12-25 06:33",
+"24h:3": "2026-12-25 06:33",
+"24h:5": "2026-12-25 06:33"
+},
 "kategorie": "Commodities",
 "schliesst": "2026-12-31T22:00",
 "seite": "ja",
@@ -1133,7 +1238,9 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will the natural gas close price be above 3.199 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
-"gekauft": {},
+"gekauft": {
+"24h:5": "2026-12-25 06:33"
+},
 "kategorie": "Commodities",
 "schliesst": "2026-12-31T22:00",
 "seite": "nein",
@@ -1537,6 +1644,9 @@
 "fertig": false,
 "frage": "Will there be more than 197 transit calls through the Panama Canal from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
+"2-5d:2": "2026-12-25 06:33",
+"2-5d:3": "2026-12-25 06:33",
+"2-5d:5": "2026-12-25 06:33",
 "24h:1": "2026-12-22 22:13",
 "24h:2": "2026-12-22 22:13",
 "24h:3": "2026-12-22 16:59",
@@ -1546,6 +1656,20 @@
 "schliesst": "2026-12-29T15:00",
 "seite": "nein",
 "start": "2026-12-22 16:59"
+},
+"KXPCSALAW-26DEC-27JAN01": {
+"antwort": "Before Jan 1, 2027",
+"event": "When will the Protect College Sports Act become law?",
+"event_ticker": "KXPCSALAW-26DEC",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the Protect College Sports Act become law before Jan 1, 2027?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T04:59",
+"seite": "nein",
+"start": "2026-12-25 06:33"
 },
 "KXPERFORM-NFLXMAS26-SAB": {
 "antwort": "Sabrina Carpenter",
@@ -1574,6 +1698,34 @@
 "schliesst": "2026-12-18T21:59",
 "seite": "ja",
 "start": "2026-12-14 11:47"
+},
+"KXPOKEMON-26DECMEGCHAXEC41-217.76": {
+"antwort": "Above $217.76",
+"event": "Mega Charizard X ex Ultra Premium Collection (Miscellaneous Cards & Products, Normal) Up or Down: Dec 2026",
+"event_ticker": "KXPOKEMON-26DECMEGCHAXEC41",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Ungraded Price of the Mega Charizard X ex Ultra Premium Collection (Miscellaneous Cards & Products, Normal) on Collectr be above $217.76 on Dec 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-01T04:59",
+"seite": "ja",
+"start": "2026-12-25 06:33"
+},
+"KXPOKEMON-26DECPERORDBO-167.97": {
+"antwort": "Above $167.97",
+"event": "Perfect Order Booster Box (Perfect Order, Normal) Up or Down: Dec 2026",
+"event_ticker": "KXPOKEMON-26DECPERORDBO",
+"fav0": 67.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Ungraded Price of the Perfect Order Booster Box (Perfect Order, Normal) on Collectr be above $167.97 on Dec 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-01T04:59",
+"seite": "ja",
+"start": "2026-12-25 06:33"
 },
 "KXRT-AVE-38": {
 "antwort": "Above 38",
@@ -2057,6 +2209,34 @@
 "seite": "nein",
 "start": "2026-12-22 16:59"
 },
+"KXTOP3WEALTH-26DEC31-LARRP": {
+"antwort": "Larry Page",
+"event": "Who will be the three wealthiest people in the world?",
+"event_ticker": "KXTOP3WEALTH-26DEC31",
+"fav0": 70.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Larry Page be one of the three wealthiest people in the world?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-01T04:59",
+"seite": "nein",
+"start": "2026-12-25 06:33"
+},
+"KXTOP3WEALTH-26DEC31-MARK": {
+"antwort": "Mark Zuckerberg",
+"event": "Who will be the three wealthiest people in the world?",
+"event_ticker": "KXTOP3WEALTH-26DEC31",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Mark Zuckerberg be one of the three wealthiest people in the world?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-01T04:59",
+"seite": "ja",
+"start": "2026-12-25 06:33"
+},
 "KXTOPALBUM-26DEC26-MER": {
 "antwort": "Merry Christmas",
 "event": "#1 on the Billboard 200 chart for the Week of Dec 26, 2026?",
@@ -2278,6 +2458,20 @@
 "schliesst": "2026-12-28T04:59",
 "seite": "ja",
 "start": "2026-12-22 16:59"
+},
+"KXTTFMON-31DEC261659-T80P000": {
+"antwort": "Above $80.000",
+"event": "Dutch TTF gas price on December 31, 2026 at 4:59:59 PM EST",
+"event_ticker": "KXTTFMON-31DEC261659",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Dutch TTF gas above $80.000 on Dec 31 at 4:59:59 PM EST?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T21:59",
+"seite": "nein",
+"start": "2026-12-25 06:33"
 },
 "KXVHAPRPOTUS-26DEC18-B36.1": {
 "antwort": "36.0-36.2%",
