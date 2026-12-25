@@ -1,4 +1,30 @@
 {
+"1139710": {
+"antwort": ">$140B",
+"enddatum": "2027-01-01T05:00",
+"event": "How much will be wagered on US sports betting in 2026?",
+"event_slug": "how-much-will-be-wagered-on-us-sports-betting-in-2026",
+"fav0": 67.1,
+"fertig": false,
+"frage": "Over $140B wagered on US sports betting in 2026?",
+"gekauft": {},
+"kategorie": "Sports",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
+"1139711": {
+"antwort": ">$160B",
+"enddatum": "2027-01-01T05:00",
+"event": "How much will be wagered on US sports betting in 2026?",
+"event_slug": "how-much-will-be-wagered-on-us-sports-betting-in-2026",
+"fav0": 66.9,
+"fertig": false,
+"frage": "Over $160B wagered on US sports betting in 2026?",
+"gekauft": {},
+"kategorie": "Sports",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
 "1342872": {
 "antwort": "↑165",
 "enddatum": "2026-12-31T00:00",
@@ -11,6 +37,22 @@
 "kategorie": "Finance",
 "seite": "nein",
 "start": "2026-12-24 14:29"
+},
+"1426259": {
+"antwort": "Export-control chip security",
+"enddatum": "2027-01-01T04:59",
+"event": "Which bills will become law in 2026?",
+"event_slug": "which-bills-will-become-law-in-2026",
+"fav0": 68.0,
+"fertig": false,
+"frage": "Will Export-control chip security become law this year?",
+"gekauft": {
+"24h:3": "2026-12-25 17:42",
+"24h:5": "2026-12-25 17:42"
+},
+"kategorie": "Trump",
+"seite": "ja",
+"start": "2026-12-25 14:23"
 },
 "2038086": {
 "antwort": "Lana Nusseibeh",
@@ -29,6 +71,58 @@
 "seite": "nein",
 "start": "2026-12-24 14:29"
 },
+"2870602": {
+"antwort": "$4.50-$5.00",
+"enddatum": "2027-01-01T04:59",
+"event": "GPU rental prices (H200) end of 2026?",
+"event_slug": "gpu-rental-prices-h200-end-of-2026-20260709164949059",
+"fav0": 68.6,
+"fertig": false,
+"frage": "Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",
+"gekauft": {},
+"kategorie": "Recurring",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"2870603": {
+"antwort": "$5.00-$5.50",
+"enddatum": "2027-01-01T04:59",
+"event": "GPU rental prices (H200) end of 2026?",
+"event_slug": "gpu-rental-prices-h200-end-of-2026-20260709164949059",
+"fav0": 73.3,
+"fertig": false,
+"frage": "Will the Ornn H200 Index be between $5.00 and $5.50 on December 31, 2026?",
+"gekauft": {},
+"kategorie": "Recurring",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"3072318": {
+"antwort": "45%+",
+"enddatum": "2027-01-01T04:59",
+"event": "Highest Grok score on Humanity’s Last Exam in 2026?",
+"event_slug": "highest-grok-score-on-humanitys-last-exam-in-2026-20260723191502948",
+"fav0": 67.6,
+"fertig": false,
+"frage": "Will the highest score achieved by a SpaceXAI Grok model on Humanity’s Last Exam in 2026 be 45% or higher?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"3072330": {
+"antwort": "55%+",
+"enddatum": "2027-01-01T04:59",
+"event": "Highest Meta score on Humanity’s Last Exam in 2026?",
+"event_slug": "highest-meta-score-on-humanitys-last-exam-in-2026-20260723192006805",
+"fav0": 68.0,
+"fertig": false,
+"frage": "Will the highest score achieved by a Meta model on Humanity’s Last Exam in 2026 be 55% or higher?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
 "3347392": {
 "antwort": "Josh Hawley",
 "enddatum": "2026-12-31T00:00",
@@ -41,6 +135,136 @@
 "kategorie": "Elections",
 "seite": "ja",
 "start": "2026-12-24 14:29"
+},
+"3358960": {
+"antwort": "$2.50-$3.00T",
+"enddatum": "2026-12-31T23:59",
+"event": "Amazon’s Market Cap end of 2026?",
+"event_slug": "amazons-market-cap-end-of-2026",
+"fav0": 66.0,
+"fertig": false,
+"frage": "Will Amazon’s market capitalization be between $2.50T and $3.00T at the end of 2026?",
+"gekauft": {},
+"kategorie": "AMZN",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
+"3358961": {
+"antwort": "$3.00-$3.50T",
+"enddatum": "2026-12-31T23:59",
+"event": "Amazon’s Market Cap end of 2026?",
+"event_slug": "amazons-market-cap-end-of-2026",
+"fav0": 73.0,
+"fertig": false,
+"frage": "Will Amazon’s market capitalization be between $3.00T and $3.50T at the end of 2026?",
+"gekauft": {},
+"kategorie": "AMZN",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"3359064": {
+"antwort": "<$3.50T",
+"enddatum": "2026-12-31T23:59",
+"event": "Alphabet’s Market Cap end of 2026?",
+"event_slug": "alphabets-market-cap-end-of-2026",
+"fav0": 67.5,
+"fertig": false,
+"frage": "Will Alphabet’s market capitalization be less than $3.50T at the end of 2026?",
+"gekauft": {},
+"kategorie": "GOOGL",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"3359065": {
+"antwort": "$3.50-$4.00T",
+"enddatum": "2026-12-31T23:59",
+"event": "Alphabet’s Market Cap end of 2026?",
+"event_slug": "alphabets-market-cap-end-of-2026",
+"fav0": 67.0,
+"fertig": false,
+"frage": "Will Alphabet’s market capitalization be between $3.50T and $4.00T at the end of 2026?",
+"gekauft": {},
+"kategorie": "GOOGL",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
+"3392760": {
+"antwort": "Alphabet",
+"enddatum": "2027-01-01T04:59",
+"event": "3rd Largest Company end of December 2026?",
+"event_slug": "3rd-largest-company-end-of-december-2026",
+"fav0": 74.0,
+"fertig": false,
+"frage": "Will Alphabet be the third-largest company in the world by market cap on December 31?",
+"gekauft": {},
+"kategorie": "Finance",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"3963660": {
+"antwort": "Ja",
+"enddatum": "2027-01-01T04:59",
+"event": "Will Team Vitality Make a Roster Change by December 31?",
+"event_slug": "will-team-vitality-make-a-roster-change-by-december-31",
+"fav0": 74.2,
+"fertig": false,
+"frage": "Will Team Vitality Make a Roster Change by December 31?",
+"gekauft": {},
+"kategorie": "CS2",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"3963663": {
+"antwort": "Ja",
+"enddatum": "2027-01-01T04:59",
+"event": "Will Natus Vincere Make a Roster Change by December 31?",
+"event_slug": "will-natus-vincere-make-a-roster-change-by-december-31",
+"fav0": 72.5,
+"fertig": false,
+"frage": "Will Natus Vincere Make a Roster Change by December 31?",
+"gekauft": {},
+"kategorie": "CS2",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"4847312": {
+"antwort": "Ja",
+"enddatum": "2027-01-01T04:59",
+"event": "Will broky join a team before 2027?",
+"event_slug": "will-broky-join-a-team-before-2027",
+"fav0": 67.2,
+"fertig": false,
+"frage": "Will broky join a team before 2027?",
+"gekauft": {},
+"kategorie": "CS2",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"5176769": {
+"antwort": "Anthropic",
+"enddatum": "2027-01-01T04:59",
+"event": "Third-best Text Arena Math AI Lab end of December?",
+"event_slug": "third-best-text-arena-math-ai-lab-end-of-december-2026",
+"fav0": 67.5,
+"fertig": false,
+"frage": "Will Anthropic be the third-best Math AI lab at the end of December 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
+"5176876": {
+"antwort": "Z.ai",
+"enddatum": "2027-01-01T04:59",
+"event": "Third-Best Chinese AI Company end of December?",
+"event_slug": "third-best-chinese-ai-company-end-of-december-2026",
+"fav0": 69.5,
+"fertig": false,
+"frage": "Will Z.ai be the third-best Chinese AI company at the end of December 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2026-12-25 14:23"
 },
 "5178445": {
 "antwort": "80+",
@@ -59,6 +283,19 @@
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-16 02:42"
+},
+"5636007": {
+"antwort": "December 31",
+"enddatum": "2027-01-01T04:59",
+"event": "Next Muse Wonder (1.1+) released by...?",
+"event_slug": "next-muse-wonder-1pt1-released-byptptpt",
+"fav0": 65.0,
+"fertig": false,
+"frage": "Next Muse Wonder (1.1+) released by December 31, 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
 },
 "5730953": {
 "antwort": "$46B",
@@ -103,6 +340,32 @@
 "kategorie": "KPIs",
 "seite": "nein",
 "start": "2026-12-16 17:39"
+},
+"6025765": {
+"antwort": "42%+",
+"enddatum": "2027-01-01T04:59",
+"event": "Highest Grok score on Humanity’s Last Exam in 2026?",
+"event_slug": "highest-grok-score-on-humanitys-last-exam-in-2026-20260723191502948",
+"fav0": 66.5,
+"fertig": false,
+"frage": "Will the highest score achieved by a SpaceXAI Grok model on Humanity’s Last Exam in 2026 be 42% or higher?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"6324299": {
+"antwort": "December 31",
+"enddatum": "2027-01-01T04:59",
+"event": "Exponential Time Hypothesis disproof confirmed by...?",
+"event_slug": "exponential-time-hypothesis-disproof-confirmed-by",
+"fav0": 65.0,
+"fertig": false,
+"frage": "Exponential Time Hypothesis disproof confirmed by December 31, 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2026-12-25 14:23"
 },
 "6439062": {
 "antwort": "340m-360m",
@@ -151,6 +414,115 @@
 "seite": "nein",
 "start": "2026-12-24 20:21"
 },
+"6656714": {
+"antwort": "$2.25-$2.50",
+"enddatum": "2027-01-01T04:59",
+"event": "GPU rental prices (H100) end of December 2026?",
+"event_slug": "gpu-rental-prices-h100-end-of-december-2026",
+"fav0": 71.1,
+"fertig": false,
+"frage": "Will the Ornn H100 Index be between $2.25 and $2.50 on December 31, 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"6656716": {
+"antwort": "$2.75-$3.00",
+"enddatum": "2027-01-01T04:59",
+"event": "GPU rental prices (H100) end of December 2026?",
+"event_slug": "gpu-rental-prices-h100-end-of-december-2026",
+"fav0": 67.5,
+"fertig": false,
+"frage": "Will the Ornn H100 Index be between $2.75 and $3.00 on December 31, 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"6656720": {
+"antwort": "$4.50-$5.00",
+"enddatum": "2027-01-01T04:59",
+"event": "GPU rental prices (H200) end of December 2026?",
+"event_slug": "gpu-rental-prices-h200-end-of-december-2026",
+"fav0": 67.5,
+"fertig": false,
+"frage": "Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"6658600": {
+"antwort": "↓ 2%",
+"enddatum": "2027-01-01T04:59",
+"event": "Carlson's Republican nomination odds hit __ by December 31?",
+"event_slug": "carlsons-republican-nomination-odds-hit-by-december-31",
+"fav0": 74.0,
+"fertig": false,
+"frage": "Carlson's Republican nomination odds dip to 2% by December 31?",
+"gekauft": {},
+"kategorie": "Elections",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"6658648": {
+"antwort": "<$8.00",
+"enddatum": "2027-01-01T04:59",
+"event": "GPU rental prices (B200) end of 2026? (Higher Strikes)",
+"event_slug": "gpu-rental-prices-b200-end-of-2026-higher-strikes",
+"fav0": 72.0,
+"fertig": false,
+"frage": "Will the Ornn B200 Index be less than $8.00 on December 31, 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
+"6999516": {
+"antwort": "4",
+"enddatum": "2027-01-01T04:59",
+"event": "How many Jensen Huang affairs will be reported by December 31?",
+"event_slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+"fav0": 71.5,
+"fertig": false,
+"frage": "Will 4 Jensen Huang affairs be reported by December 31?",
+"gekauft": {
+"24h:1": "2026-12-25 17:42",
+"24h:2": "2026-12-25 17:42",
+"24h:3": "2026-12-25 17:42",
+"24h:5": "2026-12-25 17:42"
+},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
+"7179283": {
+"antwort": "$1.75T-$2.00T",
+"enddatum": "2027-01-01T04:59",
+"event": "Anthropic’s Market Cap end of December 2026?",
+"event_slug": "anthropics-market-cap-end-of-december-2026",
+"fav0": 72.7,
+"fertig": false,
+"frage": "Will Anthropic’s market capitalization be between $1.75T and $2.00T at the end of December 2026?",
+"gekauft": {},
+"kategorie": "Claude",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"7183273": {
+"antwort": "December 31, 2026",
+"enddatum": "2027-01-01T04:59",
+"event": "EU country blames Russia for new sabotage attack by...?",
+"event_slug": "eu-country-blames-russia-for-new-sabotage-attack-byptptpt-20261119",
+"fav0": 75.0,
+"fertig": false,
+"frage": "EU country blames Russia for new sabotage attack by December 31, 2026?",
+"gekauft": {},
+"kategorie": "Europe",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
 "7206139": {
 "antwort": "85+",
 "enddatum": "2026-12-21T15:00",
@@ -189,6 +561,19 @@
 "kategorie": "Movies",
 "seite": "nein",
 "start": "2026-12-17 13:53"
+},
+"7276619": {
+"antwort": "Above $2.80",
+"enddatum": "2027-01-01T04:59",
+"event": "H100 average rental price in December 2026?",
+"event_slug": "h100-average-rental-price-in-december-2026",
+"fav0": 70.0,
+"fertig": false,
+"frage": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
 },
 "7298986": {
 "antwort": "70+",
@@ -244,6 +629,19 @@
 "seite": "ja",
 "start": "2026-12-22 14:41"
 },
+"7330450": {
+"antwort": "56–65",
+"enddatum": "2027-01-01T04:59",
+"event": "Fear & Greed Index on December 31?",
+"event_slug": "fear-greed-index-on-december-31-2026",
+"fav0": 69.2,
+"fertig": false,
+"frage": "Will the Fear & Greed Index be between 56 and 65 on December 31?",
+"gekauft": {},
+"kategorie": "Stocks",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
 "7344997": {
 "antwort": "1075T+",
 "enddatum": "2026-12-28T04:59",
@@ -256,6 +654,32 @@
 "kategorie": "AI",
 "seite": "nein",
 "start": "2026-12-21 16:24"
+},
+"7345802": {
+"antwort": "5-7",
+"enddatum": "2027-01-01T04:59",
+"event": "Will Claude go down on __ days in December 2026?",
+"event_slug": "will-claude-go-down-on-days-in-december-2026",
+"fav0": 68.5,
+"fertig": false,
+"frage": "Will Claude go down 5-7 times in December 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"7403843": {
+"antwort": "December 31",
+"enddatum": "2027-01-01T04:59",
+"event": "Will Iran target Iraq by...?",
+"event_slug": "will-iran-target-iraq-byptptpt-20261127",
+"fav0": 67.5,
+"fertig": false,
+"frage": "Will Iran target Iraq by December 31, 2026?",
+"gekauft": {},
+"kategorie": "Iran",
+"seite": "nein",
+"start": "2026-12-25 14:23"
 },
 "7404157": {
 "antwort": "December 21–December 27",
@@ -344,6 +768,49 @@
 "kategorie": "Iran",
 "seite": "ja",
 "start": "2026-12-16 17:39"
+},
+"7504242": {
+"antwort": "December 31",
+"enddatum": "2027-01-01T04:59",
+"event": "Next Grok Model (4.8+) released by...?",
+"event_slug": "next-grok-model-4pt8-released-by",
+"fav0": 71.5,
+"fertig": false,
+"frage": "Next Grok Model (4.8+) released by December 31, 2026?",
+"gekauft": {
+"24h:2": "2026-12-25 17:42",
+"24h:3": "2026-12-25 17:42",
+"24h:5": "2026-12-25 17:42"
+},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
+"7518574": {
+"antwort": "No release by December 31",
+"enddatum": "2027-01-01T04:59",
+"event": "Next Grok Model (4.8+) released on...?",
+"event_slug": "next-grok-model-4pt8-released-onptptpt-20261201",
+"fav0": 72.5,
+"fertig": false,
+"frage": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
+"7521585": {
+"antwort": "Hakeem Jeffries",
+"enddatum": "2027-01-01T04:59",
+"event": "Who will Trump publicly insult by December 31?",
+"event_slug": "who-will-trump-publicly-insult-by-december-31-2026",
+"fav0": 74.5,
+"fertig": false,
+"frage": "Will Donald Trump publicly insult Hakeem Jeffries by December 31, 2026?",
+"gekauft": {},
+"kategorie": "Trump",
+"seite": "nein",
+"start": "2026-12-25 14:23"
 },
 "7575414": {
 "antwort": "6m-8m",
@@ -622,6 +1089,19 @@
 "seite": "nein",
 "start": "2026-12-16 02:42"
 },
+"776464": {
+"antwort": "December 31, 2026",
+"enddatum": "2027-01-01T04:59",
+"event": "Another S&P 500 Company buys Bitcoin by ___?",
+"event_slug": "another-sp-500-company-buys-bitcoin-by-november-30",
+"fav0": 73.8,
+"fertig": false,
+"frage": "Another S&P 500 Company buys Bitcoin by December 31, 2026?",
+"gekauft": {},
+"kategorie": "Crypto",
+"seite": "nein",
+"start": "2026-12-25 14:23"
+},
 "7833026": {
 "antwort": "December 21, 2026",
 "enddatum": "2026-12-22T04:59",
@@ -721,6 +1201,55 @@
 "seite": "nein",
 "start": "2026-12-19 12:51"
 },
+"7872198": {
+"antwort": "December 31, 2026",
+"enddatum": "2027-01-01T04:59",
+"event": "Russia x Ukraine any diplomatic meeting by...?",
+"event_slug": "russia-x-ukraine-any-diplomatic-meeting-by-20261215",
+"fav0": 65.5,
+"fertig": false,
+"frage": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
+"gekauft": {
+"24h:5": "2026-12-25 17:42"
+},
+"kategorie": "putin",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
+"7872209": {
+"antwort": "December 31, 2026",
+"enddatum": "2027-01-01T04:59",
+"event": "Russia x Ukraine major prisoner exchange by...?",
+"event_slug": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
+"fav0": 66.5,
+"fertig": false,
+"frage": "Russia x Ukraine major prisoner exchange by December 31, 2026?",
+"gekauft": {
+"24h:2": "2026-12-25 17:42",
+"24h:3": "2026-12-25 17:42",
+"24h:5": "2026-12-25 17:42"
+},
+"kategorie": "putin",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
+"7872212": {
+"antwort": "December 31, 2026",
+"enddatum": "2027-01-01T04:59",
+"event": "Russia x Ukraine prisoner exchange by...?",
+"event_slug": "russia-x-ukraine-prisoner-exchange-by-20261216",
+"fav0": 67.0,
+"fertig": false,
+"frage": "Russia x Ukraine prisoner exchange by December 31, 2026?",
+"gekauft": {
+"24h:2": "2026-12-25 17:42",
+"24h:3": "2026-12-25 17:42",
+"24h:5": "2026-12-25 17:42"
+},
+"kategorie": "putin",
+"seite": "ja",
+"start": "2026-12-25 14:23"
+},
 "7905781": {
 "antwort": "17–19M",
 "enddatum": "2026-12-23T04:59",
@@ -764,6 +1293,24 @@
 "kategorie": "Trump",
 "seite": "ja",
 "start": "2026-12-23 14:28"
+},
+"7929861": {
+"antwort": "December 31, 2026",
+"enddatum": "2027-01-01T04:59",
+"event": "U.S. anti-cartel operation on foreign soil by...?",
+"event_slug": "uptspt-anti-cartel-operation-on-foreign-soil-by-20261216",
+"fav0": 73.5,
+"fertig": false,
+"frage": "U.S. anti-cartel operation outside of the U.S. by December 31, 2026?",
+"gekauft": {
+"24h:1": "2026-12-25 17:42",
+"24h:2": "2026-12-25 17:42",
+"24h:3": "2026-12-25 17:42",
+"24h:5": "2026-12-25 17:42"
+},
+"kategorie": "Trump",
+"seite": "nein",
+"start": "2026-12-25 14:23"
 },
 "7967466": {
 "antwort": "$135M+",
