@@ -647,6 +647,7 @@
 "fertig": false,
 "frage": "Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?",
 "gekauft": {
+"2-5d:1": "2026-12-25 10:24",
 "2-5d:2": "2026-12-24 10:15",
 "2-5d:3": "2026-12-23 16:35",
 "2-5d:5": "2026-12-23 16:35",
@@ -814,7 +815,7 @@
 "event": "Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'?",
 "event_slug": "will-spotifys-top-song-on-december-24-2026-be-all-i-want-for-christmas-is-you",
 "fav0": 68.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'?",
 "gekauft": {},
 "kategorie": "Music",
