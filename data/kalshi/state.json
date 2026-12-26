@@ -276,6 +276,22 @@
 "seite": "nein",
 "start": "2026-12-15 10:11"
 },
+"KXALBUMRELEASE-26-DOJ": {
+"antwort": "Doja Cat",
+"event": "Who will release a new album in 2026?",
+"event_ticker": "KXALBUMRELEASE-26",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Doja Cat release a new album in 2026?",
+"gekauft": {
+"24h:5": "2026-12-26 19:30"
+},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-01T04:59",
+"seite": "ja",
+"start": "2026-12-26 19:30"
+},
 "KXALBUMRELEASE-26-POS": {
 "antwort": "Post Malone",
 "event": "Who will release a new album in 2026?",
@@ -303,6 +319,95 @@
 "schliesst": "2026-12-20T15:00",
 "seite": "ja",
 "start": "2026-12-18 06:48"
+},
+"KXAPRPOTUS-27JAN01-37.9": {
+"antwort": "37.8 to 38.0",
+"event": "Trump's approval rating on Jan 1, 2027?",
+"event_ticker": "KXAPRPOTUS-27JAN01",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the President's approval rating be between 37.8 and 38.0 according to RealClearPolitics?",
+"gekauft": {
+"24h:1": "2026-12-26 19:30",
+"24h:2": "2026-12-26 19:30",
+"24h:3": "2026-12-26 19:30",
+"24h:5": "2026-12-26 19:30"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T16:00",
+"seite": "nein",
+"start": "2026-12-26 19:30"
+},
+"KXARTISTSTREAMSY-BTS26DEC31-18.5B": {
+"antwort": "Above 18.5B",
+"event": "BTS Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-BTS26DEC31",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will BTS have 18500000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "nein",
+"start": "2026-12-26 19:30"
+},
+"KXARTISTSTREAMSY-BUNNY26DEC31-32.0B": {
+"antwort": "Above 32B",
+"event": "Bad Bunny Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-BUNNY26DEC31",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Bad Bunny have 32000000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "ja",
+"start": "2026-12-26 19:30"
+},
+"KXARTISTSTREAMSY-DTLVR26DEC31-10.0B": {
+"antwort": "Above 10.0B ",
+"event": "Don Toliver Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-DTLVR26DEC31",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Don Toliver have 10000000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "nein",
+"start": "2026-12-26 19:30"
+},
+"KXARTISTSTREAMSY-DTLVR26DEC31-10.25B": {
+"antwort": "Above 10.25B ",
+"event": "Don Toliver Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-DTLVR26DEC31",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Don Toliver have 10250000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "nein",
+"start": "2026-12-26 19:30"
+},
+"KXARTISTSTREAMSY-SWIFT26DEC31-28.0B": {
+"antwort": "Above 28.0B",
+"event": "Taylor Swift Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-SWIFT26DEC31",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Taylor Swift have 28000000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "nein",
+"start": "2026-12-26 19:30"
 },
 "KXBABELMANDEBWEEKLY-26DEC27-T185": {
 "antwort": "Above 185",
@@ -460,6 +565,20 @@
 "seite": "ja",
 "start": "2026-12-25 20:41"
 },
+"KXBILLSSIGNED-26DEC-159": {
+"antwort": "At least 160",
+"event": "How many bills will Trump sign in Dec 2026?",
+"event_ticker": "KXBILLSSIGNED-26DEC",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the President sign 160 or above bills in Dec 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T15:00",
+"seite": "ja",
+"start": "2026-12-26 19:30"
+},
 "KXBILLSSIGNED-26DEC-179": {
 "antwort": "At least 180",
 "event": "How many bills will Trump sign in Dec 2026?",
@@ -564,6 +683,25 @@
 "schliesst": "2026-12-24T22:00",
 "seite": "ja",
 "start": "2026-12-21 02:22"
+},
+"KXBRENTW-26DEC3117-T89.99": {
+"antwort": "Above $89.99",
+"event": "Brent crude oil price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXBRENTW-26DEC3117",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the brent crude oil close price be above 89.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {
+"24h:1": "2026-12-26 19:30",
+"24h:2": "2026-12-26 19:30",
+"24h:3": "2026-12-26 19:30",
+"24h:5": "2026-12-26 19:30"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "nein",
+"start": "2026-12-26 19:30"
 },
 "KXBULLETBRAWL-26DEC19-HNAK": {
 "antwort": "Hikaru Nakamura",
@@ -1694,6 +1832,20 @@
 "seite": "nein",
 "start": "2026-12-18 14:06"
 },
+"KXNFLFFWEEKTOP-2026W16RBT5-TPOLLARD20": {
+"antwort": "Tony Pollard",
+"event": "RB Fantasy Football Week 16 Top 5?",
+"event_ticker": "KXNFLFFWEEKTOP-2026W16RBT5",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Tony Pollard: Top 5 RB in fantasy points for Week 16?",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2026-12-29T04:59",
+"seite": "nein",
+"start": "2026-12-26 19:30"
+},
 "KXNFLFFWEEKTOP-2026W16TET5-ILIKELY9": {
 "antwort": "Isaiah Likely",
 "event": "TE Fantasy Football Week 16 Top 5?",
@@ -1702,7 +1854,9 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Isaiah Likely: Top 5 TE in fantasy points for Week 16?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-26 19:30"
+},
 "kategorie": "Sports",
 "schliesst": "2026-12-29T04:59",
 "seite": "nein",
@@ -2625,6 +2779,20 @@
 "seite": "ja",
 "start": "2026-12-26 14:59"
 },
+"KXTRUMPGOLFM-26DEC31-AL14": {
+"antwort": "At least 14",
+"event": "How many days will Trump golf in Dec 2026?",
+"event_ticker": "KXTRUMPGOLFM-26DEC31",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the number of days on which Donald Trump golfs be at least 14 in Dec 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-02T14:59",
+"seite": "nein",
+"start": "2026-12-26 19:30"
+},
 "KXTRUMPNOMNUM-26DEC13-T1": {
 "antwort": "At least 1",
 "event": "How many nominations will Trump send to the Senate this week? (12/13-12/19)",
@@ -2743,7 +2911,9 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will Donald Trump's VoteHub approval polling average be above 37.0% at 10:00 AM ET on Jan 1, 2027?",
-"gekauft": {},
+"gekauft": {
+"24h:5": "2026-12-26 19:30"
+},
 "kategorie": "Politics",
 "schliesst": "2027-01-01T14:59",
 "seite": "nein",
