@@ -65,6 +65,9 @@
 "fertig": false,
 "frage": "Will Lana Nusseibeh be the next Secretary-General of the United Nations?",
 "gekauft": {
+"2-5d:2": "2026-12-26 02:57",
+"2-5d:3": "2026-12-26 02:57",
+"2-5d:5": "2026-12-26 02:57",
 "24h:2": "2026-12-24 17:17",
 "24h:3": "2026-12-24 17:17",
 "24h:5": "2026-12-24 17:17"
@@ -146,7 +149,10 @@
 "fav0": 66.0,
 "fertig": false,
 "frage": "Will Amazon’s market capitalization be between $2.50T and $3.00T at the end of 2026?",
-"gekauft": {},
+"gekauft": {
+"24h:3": "2026-12-26 02:57",
+"24h:5": "2026-12-26 02:57"
+},
 "kategorie": "AMZN",
 "seite": "ja",
 "start": "2026-12-25 14:23"
@@ -1305,7 +1311,7 @@
 "event": "Trump approval rating on December 25?",
 "event_slug": "trump-approval-rating-on-december-25",
 "fav0": 68.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will Trump's approval rating be between 37.5 and 37.9 on December 25, 2026?",
 "gekauft": {
 "2-5d:3": "2026-12-23 16:35",
