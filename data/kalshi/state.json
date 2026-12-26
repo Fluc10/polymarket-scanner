@@ -218,6 +218,20 @@
 "seite": "nein",
 "start": "2026-12-20 06:39"
 },
+"KXACTBLUETOP-27JAN01-JOSS": {
+"antwort": "Jon Ossoff",
+"event": "Who will be the top ActBlue fundraiser on Jan 1, 2027?",
+"event_ticker": "KXACTBLUETOP-27JAN01",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Jon Ossoff be the top ActBlue fundraiser on Jan 1 at 10:00 AM ET?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T14:59",
+"seite": "nein",
+"start": "2026-12-26 23:48"
+},
 "KXAINEURALESE-27": {
 "antwort": "Before 2027",
 "event": "Will an AI model using neuralese recurrence be first released to the public before 2027?",
@@ -366,6 +380,20 @@
 "schliesst": "2027-01-02T15:00",
 "seite": "ja",
 "start": "2026-12-26 19:30"
+},
+"KXARTISTSTREAMSY-BUNNY26DEC31-32.5B": {
+"antwort": "Above 32.5B",
+"event": "Bad Bunny Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-BUNNY26DEC31",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Bad Bunny have 32500000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "nein",
+"start": "2026-12-26 23:48"
 },
 "KXARTISTSTREAMSY-DTLVR26DEC31-10.0B": {
 "antwort": "Above 10.0B ",
@@ -654,6 +682,8 @@
 "fertig": false,
 "frage": "Will the brent crude oil close price be above 89.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:3": "2026-12-26 23:48",
+"2-5d:5": "2026-12-26 23:48",
 "24h:2": "2026-12-24 23:37",
 "24h:3": "2026-12-24 23:37",
 "24h:5": "2026-12-24 23:37"
@@ -693,6 +723,10 @@
 "fertig": false,
 "frage": "Will the brent crude oil close price be above 89.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:1": "2026-12-26 23:48",
+"2-5d:2": "2026-12-26 23:48",
+"2-5d:3": "2026-12-26 23:48",
+"2-5d:5": "2026-12-26 23:48",
 "24h:1": "2026-12-26 19:30",
 "24h:2": "2026-12-26 19:30",
 "24h:3": "2026-12-26 19:30",
@@ -1177,6 +1211,10 @@
 "fertig": false,
 "frage": "Will the gold close price be above 3598.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:1": "2026-12-26 23:48",
+"2-5d:2": "2026-12-26 23:48",
+"2-5d:3": "2026-12-26 23:48",
+"2-5d:5": "2026-12-26 23:48",
 "24h:1": "2026-12-26 14:59",
 "24h:2": "2026-12-26 01:24",
 "24h:3": "2026-12-26 01:24",
@@ -1186,6 +1224,20 @@
 "schliesst": "2026-12-31T22:00",
 "seite": "ja",
 "start": "2026-12-26 01:24"
+},
+"KXGOLDW-26DEC3117-T3698.99": {
+"antwort": "Above $3698.99",
+"event": "Gold price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXGOLDW-26DEC3117",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3698.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "nein",
+"start": "2026-12-26 23:48"
 },
 "KXGONORRHEACOUNT-27JAN01-A425000": {
 "antwort": "Above 425k",
@@ -1482,7 +1534,10 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will Elon Musk's net worth on December 31, 2026 be above $1.0 trillion?",
-"gekauft": {},
+"gekauft": {
+"2-5d:3": "2026-12-26 23:48",
+"2-5d:5": "2026-12-26 23:48"
+},
 "kategorie": "Economics",
 "schliesst": "2026-12-31T21:59",
 "seite": "nein",
@@ -1525,6 +1580,8 @@
 "fertig": false,
 "frage": "Will the natural gas close price be above 2.899 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:3": "2026-12-26 23:48",
+"2-5d:5": "2026-12-26 23:48",
 "24h:2": "2026-12-25 06:33",
 "24h:3": "2026-12-25 06:33",
 "24h:5": "2026-12-25 06:33"
@@ -2408,6 +2465,9 @@
 "fertig": false,
 "frage": "Will the silver close price be above 43.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:2": "2026-12-26 23:48",
+"2-5d:3": "2026-12-26 23:48",
+"2-5d:5": "2026-12-26 23:48",
 "24h:3": "2026-12-25 20:41",
 "24h:5": "2026-12-25 20:41"
 },
