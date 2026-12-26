@@ -472,6 +472,20 @@
 "seite": "ja",
 "start": "2026-12-25 20:41"
 },
+"KXBKDWHOPPER-27JAN02-T8.13": {
+"antwort": "At least $8.13",
+"event": "Burger King Double Whopper price in December",
+"event_ticker": "KXBKDWHOPPER-27JAN02",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the average U.S. price of Burger King Double Whopper for December 2026 be at least $8.13?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-02T04:59",
+"seite": "ja",
+"start": "2026-12-26 07:28"
+},
 "KXBRENTD-26DEC2117-T87.50": {
 "antwort": "Above $87.50",
 "event": "Brent crude oil price on Dec 21, 2026 at 5:00 PM EST?",
@@ -653,6 +667,20 @@
 "schliesst": "2027-01-01T04:59",
 "seite": "ja",
 "start": "2026-12-25 06:33"
+},
+"KXCHIPBURRITO-27JAN02-T9.89": {
+"antwort": "At least $9.89",
+"event": "Chipotle Chicken Burrito price in December",
+"event_ticker": "KXCHIPBURRITO-27JAN02",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the average U.S. price of a Chipotle Chicken Burrito for December 2026 be at least $9.89?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-02T04:59",
+"seite": "ja",
+"start": "2026-12-26 07:28"
 },
 "KXCLAUDE-SONNET56-26DEC25": {
 "antwort": "Before Dec 25, 2026",
@@ -1874,6 +1902,34 @@
 "seite": "ja",
 "start": "2026-12-25 06:33"
 },
+"KXPOPCHICKSAND-27JAN02-T5.80": {
+"antwort": "At least $5.80",
+"event": "Popeyes Classic Chicken Sandwich price in December",
+"event_ticker": "KXPOPCHICKSAND-27JAN02",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the average U.S. price of a Popeyes Classic Chicken Sandwich for December 2026 be at least $5.80?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-02T04:59",
+"seite": "ja",
+"start": "2026-12-26 07:28"
+},
+"KXROLLINGSTONECOVER-27-TIM": {
+"antwort": "Timothée Chalamet",
+"event": "Who will be on the cover of Rolling Stone in 2026?",
+"event_ticker": "KXROLLINGSTONECOVER-27",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Timothée Chalamet be on the cover of Rolling Stone in 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-01T15:00",
+"seite": "nein",
+"start": "2026-12-26 07:28"
+},
 "KXRT-AVE-38": {
 "antwort": "Above 38",
 "event": "Avengers: Doomsday: Rotten Tomatoes score",
@@ -2803,6 +2859,20 @@
 "seite": "nein",
 "start": "2026-12-25 20:41"
 },
+"KXWENBACONATOR-27JAN02-T8.74": {
+"antwort": "At least $8.74",
+"event": "Wendy's Baconator price in December",
+"event_ticker": "KXWENBACONATOR-27JAN02",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the average U.S. price of a Wendy's Baconator for December 2026 be at least $8.74?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-02T04:59",
+"seite": "nein",
+"start": "2026-12-26 07:28"
+},
 "KXWTI-26DEC2118-T80.49": {
 "antwort": "Above $80.49",
 "event": "Oil Price (WTI) on Dec 21, 2026?",
@@ -2904,6 +2974,20 @@
 "schliesst": "2026-12-22T15:00",
 "seite": "nein",
 "start": "2026-12-18 22:54"
+},
+"KXYTVIEWSW-POS26DEC27-7.5M": {
+"antwort": "Above 7.5M",
+"event": "Post Malone: Highest daily view count (December 21, 2026 - December 27, 2026)",
+"event_ticker": "KXYTVIEWSW-POS26DEC27",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Post Malone have above 7.5M daily views at any point during December 21, 2026 - December 27, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2026-12-29T15:00",
+"seite": "nein",
+"start": "2026-12-26 07:28"
 },
 "KXYTVIEWSW-TAT26DEC20-3.9M": {
 "antwort": "Above 3.9M",
