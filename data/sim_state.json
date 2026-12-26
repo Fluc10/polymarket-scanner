@@ -178,7 +178,9 @@
 "fav0": 67.5,
 "fertig": false,
 "frage": "Will Alphabet’s market capitalization be less than $3.50T at the end of 2026?",
-"gekauft": {},
+"gekauft": {
+"24h:5": "2026-12-26 09:51"
+},
 "kategorie": "GOOGL",
 "seite": "nein",
 "start": "2026-12-25 14:23"
@@ -1060,7 +1062,7 @@
 "event": "US-Iran effective ceasefire continues through...?",
 "event_slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
 "fav0": 74.5,
-"fertig": false,
+"fertig": true,
 "frage": "US x Iran effective ceasefire continues through December 25, 2026?",
 "gekauft": {
 "24h:1": "2026-12-19 14:07",
