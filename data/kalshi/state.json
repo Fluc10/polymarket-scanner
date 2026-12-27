@@ -621,6 +621,20 @@
 "seite": "ja",
 "start": "2026-12-25 20:41"
 },
+"KXBILLSSIGNED-26DEC-99": {
+"antwort": "At least 100",
+"event": "How many bills will Trump sign in Dec 2026?",
+"event_ticker": "KXBILLSSIGNED-26DEC",
+"fav0": 70.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the President sign 100 or above bills in Dec 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T15:00",
+"seite": "ja",
+"start": "2026-12-27 13:41"
+},
 "KXBKDWHOPPER-27JAN02-T8.13": {
 "antwort": "At least $8.13",
 "event": "Burger King Double Whopper price in December",
@@ -634,6 +648,20 @@
 "schliesst": "2027-01-02T04:59",
 "seite": "ja",
 "start": "2026-12-26 07:28"
+},
+"KXBOSPORUSWEEKLY-26DEC27-T360": {
+"antwort": "Above 360",
+"event": "Traffic through the Bosporus Strait? (12/21 - 12/27)",
+"event_ticker": "KXBOSPORUSWEEKLY-26DEC27",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 360 transit calls through the Bosporus Strait from Dec 21, 2026 to Dec 27, 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2026-12-29T15:00",
+"seite": "nein",
+"start": "2026-12-27 13:41"
 },
 "KXBRENTD-26DEC2117-T87.50": {
 "antwort": "Above $87.50",
@@ -1068,6 +1096,9 @@
 "fertig": false,
 "frage": "Will the price of Gold be above 3600 on December 31, 2026 at 05:00 PM EST?",
 "gekauft": {
+"2-5d:2": "2026-12-27 13:41",
+"2-5d:3": "2026-12-27 13:41",
+"2-5d:5": "2026-12-27 13:41",
 "24h:1": "2026-12-25 14:55",
 "24h:2": "2026-12-25 06:33",
 "24h:3": "2026-12-24 23:37",
@@ -1594,6 +1625,7 @@
 "fertig": false,
 "frage": "Will the natural gas close price be above 2.899 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:2": "2026-12-27 13:41",
 "2-5d:3": "2026-12-26 23:48",
 "2-5d:5": "2026-12-26 23:48",
 "24h:2": "2026-12-25 06:33",
