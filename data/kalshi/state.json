@@ -343,6 +343,10 @@
 "fertig": false,
 "frage": "Will the President's approval rating be between 37.8 and 38.0 according to RealClearPolitics?",
 "gekauft": {
+"2-5d:1": "2026-12-27 18:58",
+"2-5d:2": "2026-12-27 18:58",
+"2-5d:3": "2026-12-27 18:58",
+"2-5d:5": "2026-12-27 18:58",
 "24h:1": "2026-12-26 19:30",
 "24h:2": "2026-12-26 19:30",
 "24h:3": "2026-12-26 19:30",
@@ -710,6 +714,7 @@
 "fertig": false,
 "frage": "Will the brent crude oil close price be above 89.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:2": "2026-12-27 18:58",
 "2-5d:3": "2026-12-26 23:48",
 "2-5d:5": "2026-12-26 23:48",
 "24h:2": "2026-12-24 23:37",
@@ -1118,6 +1123,8 @@
 "fertig": false,
 "frage": "Will the price of Gold be above 3700 on December 31, 2026 at 05:00 PM EST?",
 "gekauft": {
+"2-5d:3": "2026-12-27 18:58",
+"2-5d:5": "2026-12-27 18:58",
 "24h:2": "2026-12-24 23:37",
 "24h:3": "2026-12-24 23:37",
 "24h:5": "2026-12-24 23:37"
@@ -1150,6 +1157,8 @@
 "fertig": false,
 "frage": "Will the gold close price be above 3686.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:3": "2026-12-27 18:58",
+"2-5d:5": "2026-12-27 18:58",
 "24h:5": "2026-12-24 23:37"
 },
 "kategorie": "Commodities",
@@ -1278,7 +1287,16 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will the gold close price be above 3698.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
-"gekauft": {},
+"gekauft": {
+"2-5d:1": "2026-12-27 18:58",
+"2-5d:2": "2026-12-27 18:58",
+"2-5d:3": "2026-12-27 18:58",
+"2-5d:5": "2026-12-27 18:58",
+"24h:1": "2026-12-27 18:58",
+"24h:2": "2026-12-27 18:58",
+"24h:3": "2026-12-27 18:58",
+"24h:5": "2026-12-27 18:58"
+},
 "kategorie": "Commodities",
 "schliesst": "2026-12-31T22:00",
 "seite": "nein",
@@ -1514,6 +1532,23 @@
 "schliesst": "2026-12-17T23:29",
 "seite": "ja",
 "start": "2026-12-14 11:43"
+},
+"KXMATCHACT-26NOV": {
+"antwort": "Yes",
+"event": "Will the MATCH Act become law?",
+"event_ticker": "KXMATCHACT-26NOV",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the MATCH Act become law before Jan 3, 2027?",
+"gekauft": {
+"24h:3": "2026-12-27 18:58",
+"24h:5": "2026-12-27 18:58"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-03T04:59",
+"seite": "ja",
+"start": "2026-12-27 18:58"
 },
 "KXMISOINDW-18DEC26-T30": {
 "antwort": "Above $30/MWh",
@@ -1890,7 +1925,9 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "When will Beam Therapeutics Inc. submit a BLA for Ristoglogene autogetemcel (risto-cel) to the FDA?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-27 18:58"
+},
 "kategorie": "Science and Technology",
 "schliesst": "2027-01-01T15:00",
 "seite": "nein",
@@ -3018,6 +3055,9 @@
 "fertig": false,
 "frage": "Will Donald Trump's VoteHub approval polling average be above 37.0% at 10:00 AM ET on Jan 1, 2027?",
 "gekauft": {
+"2-5d:2": "2026-12-27 18:58",
+"2-5d:3": "2026-12-27 18:58",
+"2-5d:5": "2026-12-27 18:58",
 "24h:1": "2026-12-27 06:05",
 "24h:2": "2026-12-27 06:05",
 "24h:3": "2026-12-27 06:05",
