@@ -181,6 +181,10 @@
 "fertig": false,
 "frage": "Will Amazon’s market capitalization be between $2.50T and $3.00T at the end of 2026?",
 "gekauft": {
+"2-5d:1": "2026-12-27 00:42",
+"2-5d:2": "2026-12-27 00:42",
+"2-5d:3": "2026-12-27 00:42",
+"2-5d:5": "2026-12-27 00:42",
 "24h:3": "2026-12-26 02:57",
 "24h:5": "2026-12-26 02:57"
 },
@@ -224,7 +228,9 @@
 "fav0": 67.0,
 "fertig": false,
 "frage": "Will Alphabet’s market capitalization be between $3.50T and $4.00T at the end of 2026?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-27 00:42"
+},
 "kategorie": "GOOGL",
 "seite": "ja",
 "start": "2026-12-25 14:23"
