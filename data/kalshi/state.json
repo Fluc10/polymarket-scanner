@@ -1045,6 +1045,20 @@
 "seite": "nein",
 "start": "2026-12-14 11:47"
 },
+"KXEUBEEFQ-31DEC26-T646P077388": {
+"antwort": "3% or more above base",
+"event": "EU beef price by Dec 31, 2026?",
+"event_ticker": "KXEUBEEFQ-31DEC26",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "EU beef price at least EUR 646.077388 by Dec 31?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-01T04:59",
+"seite": "nein",
+"start": "2026-12-27 06:05"
+},
 "KXGOLDDIRY-26DEC31H1700-T3600": {
 "antwort": "3,600 or above",
 "event": "Gold price at year end?",
@@ -2972,6 +2986,9 @@
 "fertig": false,
 "frage": "Will Donald Trump's VoteHub approval polling average be above 37.0% at 10:00 AM ET on Jan 1, 2027?",
 "gekauft": {
+"24h:1": "2026-12-27 06:05",
+"24h:2": "2026-12-27 06:05",
+"24h:3": "2026-12-27 06:05",
 "24h:5": "2026-12-26 19:30"
 },
 "kategorie": "Politics",
