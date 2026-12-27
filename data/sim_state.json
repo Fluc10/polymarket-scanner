@@ -214,6 +214,7 @@
 "fertig": false,
 "frage": "Will Alphabet’s market capitalization be less than $3.50T at the end of 2026?",
 "gekauft": {
+"2-5d:5": "2026-12-27 14:30",
 "24h:5": "2026-12-26 09:51"
 },
 "kategorie": "GOOGL",
@@ -273,6 +274,19 @@
 "kategorie": "CS2",
 "seite": "nein",
 "start": "2026-12-25 14:23"
+},
+"4665442": {
+"antwort": "Ja",
+"enddatum": "2027-01-01T04:59",
+"event": "FTC opens investigation into AI book destruction in 2026?",
+"event_slug": "ftc-opens-investigation-into-ai-book-destruction-in-2026",
+"fav0": 72.1,
+"fertig": false,
+"frage": "FTC opens investigation into AI book destruction in 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-27 14:05"
 },
 "4847312": {
 "antwort": "Ja",
@@ -543,6 +557,19 @@
 "seite": "ja",
 "start": "2026-12-25 14:23"
 },
+"676992": {
+"antwort": "Frank Ocean",
+"enddatum": "2027-01-02T07:59",
+"event": "Which artists will release a new song in 2026?",
+"event_slug": "which-artists-will-release-a-new-song-in-2026",
+"fav0": 74.0,
+"fertig": false,
+"frage": "Will Frank Ocean release a new song in 2026?",
+"gekauft": {},
+"kategorie": "Music",
+"seite": "nein",
+"start": "2026-12-27 14:05"
+},
 "6999516": {
 "antwort": "4",
 "enddatum": "2027-01-01T04:59",
@@ -707,7 +734,9 @@
 "fav0": 69.2,
 "fertig": false,
 "frage": "Will the Fear & Greed Index be between 56 and 65 on December 31?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-27 14:30"
+},
 "kategorie": "Stocks",
 "seite": "nein",
 "start": "2026-12-25 14:23"
@@ -905,7 +934,7 @@
 "event": "\"Mr. Irrelevant\" Opening Weekend Box Office",
 "event_slug": "mr-irrelevant-opening-weekend-box-office",
 "fav0": 74.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Mr. Irrelevant\" Opening Weekend Box Office be between 6m and 8m?",
 "gekauft": {
 "2-5d:2": "2026-12-23 21:55",
@@ -925,7 +954,7 @@
 "event": "\"Jumanji: Open World\" Opening Weekend Box Office?",
 "event_slug": "jumanji-open-world-opening-weekend-box-office",
 "fav0": 71.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
 "gekauft": {
 "2-5d:2": "2026-12-22 20:50",
@@ -1405,7 +1434,7 @@
 "event": "\"Avengers: Doomsday\" 2nd Weekend Box Office?",
 "event_slug": "avengers-doomsday-2nd-weekend-box-office",
 "fav0": 70.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Avengers: Doomsday\" gross at least $135M on its 2nd weekend?",
 "gekauft": {},
 "kategorie": "Box Office",
@@ -1418,7 +1447,7 @@
 "event": "\"Avengers: Doomsday\" 2nd Weekend Box Office?",
 "event_slug": "avengers-doomsday-2nd-weekend-box-office",
 "fav0": 67.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Avengers: Doomsday\" gross at least $150M on its 2nd weekend?",
 "gekauft": {
 "2-5d:3": "2026-12-23 08:44",
@@ -1436,7 +1465,7 @@
 "event": "\"Dune: Part Three\" 2nd Weekend Box Office?",
 "event_slug": "dune-part-three-2nd-weekend-box-office",
 "fav0": 69.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Dune: Part Three\" gross at least $40M on its 2nd weekend?",
 "gekauft": {},
 "kategorie": "Box Office",
