@@ -565,7 +565,9 @@
 "fav0": 74.0,
 "fertig": false,
 "frage": "Will Frank Ocean release a new song in 2026?",
-"gekauft": {},
+"gekauft": {
+"24h:5": "2026-12-27 19:43"
+},
 "kategorie": "Music",
 "seite": "nein",
 "start": "2026-12-27 14:05"
