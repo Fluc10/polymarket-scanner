@@ -552,6 +552,10 @@
 "fertig": false,
 "frage": "Will 4 Jensen Huang affairs be reported by December 31?",
 "gekauft": {
+"2-5d:1": "2026-12-27 07:09",
+"2-5d:2": "2026-12-27 07:09",
+"2-5d:3": "2026-12-27 07:09",
+"2-5d:5": "2026-12-27 07:09",
 "24h:1": "2026-12-25 17:42",
 "24h:2": "2026-12-25 17:42",
 "24h:3": "2026-12-25 17:42",
@@ -569,7 +573,9 @@
 "fav0": 72.7,
 "fertig": false,
 "frage": "Will Anthropic’s market capitalization be between $1.75T and $2.00T at the end of December 2026?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-27 07:09"
+},
 "kategorie": "Claude",
 "seite": "nein",
 "start": "2026-12-25 14:23"
