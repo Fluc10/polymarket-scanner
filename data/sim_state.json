@@ -244,7 +244,9 @@
 "fav0": 74.0,
 "fertig": false,
 "frage": "Will Alphabet be the third-largest company in the world by market cap on December 31?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-28 06:18"
+},
 "kategorie": "Finance",
 "seite": "nein",
 "start": "2026-12-25 14:23"
@@ -749,7 +751,7 @@
 "event": "OpenRouter AI token usage Nov 30 to Dec 27, 2026?",
 "event_slug": "openrouter-ai-token-usage-nov-30-to-dec-27-2026",
 "fav0": 75.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026?",
 "gekauft": {},
 "kategorie": "AI",
@@ -973,7 +975,7 @@
 "event": "Serbia Presidential Election First Round: Saičić Vote Share? (Higher Strikes)",
 "event_slug": "serbia-presidential-election-first-round-radomir-saicic-vote-share-higher-strikes",
 "fav0": 73.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will Radomir Saičić receive between 75% and 80% of the vote in the first round of the 2026 Serbian presidential election?",
 "gekauft": {
 "2-5d:3": "2026-12-23 21:55",
@@ -991,7 +993,7 @@
 "event": "Serbia Presidential Election First Round: Saičić Vote Share? (Higher Strikes)",
 "event_slug": "serbia-presidential-election-first-round-radomir-saicic-vote-share-higher-strikes",
 "fav0": 73.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Radomir Saičić receive between 80% and 85% of the vote in the first round of the 2026 Serbian presidential election?",
 "gekauft": {
 "2-5d:1": "2026-12-23 08:44",
@@ -1242,7 +1244,7 @@
 "event": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
 "event_slug": "serbia-presidential-election-first-round-turnout-lower-strikes",
 "fav0": 74.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?",
 "gekauft": {
 "2-5d:1": "2026-12-25 10:24",
@@ -1264,7 +1266,7 @@
 "event": "Serbia Presidential Election First Round: Turnout? (Lower Strikes)",
 "event_slug": "serbia-presidential-election-first-round-turnout-lower-strikes",
 "fav0": 72.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%?",
 "gekauft": {
 "2-5d:1": "2026-12-23 08:44",
@@ -1421,6 +1423,8 @@
 "fertig": false,
 "frage": "U.S. anti-cartel operation outside of the U.S. by December 31, 2026?",
 "gekauft": {
+"2-5d:3": "2026-12-28 06:18",
+"2-5d:5": "2026-12-28 06:18",
 "24h:1": "2026-12-25 17:42",
 "24h:2": "2026-12-25 17:42",
 "24h:3": "2026-12-25 17:42",
