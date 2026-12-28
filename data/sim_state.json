@@ -200,7 +200,11 @@
 "fav0": 73.0,
 "fertig": false,
 "frage": "Will Amazon’s market capitalization be between $3.00T and $3.50T at the end of 2026?",
-"gekauft": {},
+"gekauft": {
+"2-5d:2": "2026-12-28 17:43",
+"2-5d:3": "2026-12-28 17:43",
+"2-5d:5": "2026-12-28 17:43"
+},
 "kategorie": "AMZN",
 "seite": "nein",
 "start": "2026-12-25 14:23"
@@ -245,6 +249,7 @@
 "fertig": false,
 "frage": "Will Alphabet be the third-largest company in the world by market cap on December 31?",
 "gekauft": {
+"2-5d:3": "2026-12-28 17:43",
 "2-5d:5": "2026-12-28 06:18"
 },
 "kategorie": "Finance",
@@ -276,6 +281,19 @@
 "kategorie": "CS2",
 "seite": "nein",
 "start": "2026-12-25 14:23"
+},
+"4572275": {
+"antwort": "Ja",
+"enddatum": "2027-01-01T04:59",
+"event": "Frontier AI labs announce joint pacing agreement in 2026?",
+"event_slug": "frontier-ai-labs-announce-new-joint-pacing-agreement-in-2026",
+"fav0": 67.0,
+"fertig": false,
+"frage": "Frontier AI labs announce new joint pacing agreement in 2026?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-28 17:21"
 },
 "4665442": {
 "antwort": "Ja",
@@ -528,7 +546,10 @@
 "fav0": 67.5,
 "fertig": false,
 "frage": "Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",
-"gekauft": {},
+"gekauft": {
+"2-5d:3": "2026-12-28 17:43",
+"2-5d:5": "2026-12-28 17:43"
+},
 "kategorie": "AI",
 "seite": "nein",
 "start": "2026-12-25 14:23"
@@ -595,6 +616,36 @@
 "kategorie": "AI",
 "seite": "ja",
 "start": "2026-12-25 14:23"
+},
+"7153005": {
+"antwort": "John Malkovich",
+"enddatum": "2027-01-04T04:59",
+"event": "Critics Choice Awards 2027: Best Actor Winner",
+"event_slug": "critics-choice-awards-2027-best-actor-winner",
+"fav0": 68.5,
+"fertig": false,
+"frage": "Will John Malkovich win Best Actor at the 32nd Critics Choice Awards?",
+"gekauft": {
+"24h:5": "2026-12-28 17:43"
+},
+"kategorie": "Awards",
+"seite": "ja",
+"start": "2026-12-28 17:21"
+},
+"7153006": {
+"antwort": "Andrew Scott",
+"enddatum": "2027-01-04T04:59",
+"event": "Critics Choice Awards 2027: Best Actor Winner",
+"event_slug": "critics-choice-awards-2027-best-actor-winner",
+"fav0": 69.5,
+"fertig": false,
+"frage": "Will Andrew Scott win Best Actor at the 32nd Critics Choice Awards?",
+"gekauft": {
+"24h:5": "2026-12-28 17:43"
+},
+"kategorie": "Awards",
+"seite": "nein",
+"start": "2026-12-28 17:21"
 },
 "7179283": {
 "antwort": "$1.75T-$2.00T",
@@ -682,7 +733,7 @@
 "event": "\"Werwulf\" Rotten Tomatoes Score?",
 "event_slug": "werwulf-rotten-tomatoes-score-20261228",
 "fav0": 69.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Werwulf\" score at least 70 on the Rotten Tomatoes Tomatometer?",
 "gekauft": {},
 "kategorie": "Movies",
@@ -695,7 +746,7 @@
 "event": "\"Werwulf\" Rotten Tomatoes Score?",
 "event_slug": "werwulf-rotten-tomatoes-score-20261228",
 "fav0": 65.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Werwulf\" score at least 75 on the Rotten Tomatoes Tomatometer?",
 "gekauft": {
 "24h:5": "2026-12-23 08:44"
@@ -710,7 +761,7 @@
 "event": "\"Werwulf\" Rotten Tomatoes Score?",
 "event_slug": "werwulf-rotten-tomatoes-score-20261228",
 "fav0": 69.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Werwulf\" score at least 80 on the Rotten Tomatoes Tomatometer?",
 "gekauft": {},
 "kategorie": "Movies",
@@ -723,12 +774,44 @@
 "event": "\"Mr. Irrelevant\" Rotten Tomatoes Score?",
 "event_slug": "mr-irrelevant-rotten-tomatoes-score-20261228",
 "fav0": 71.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Mr. Irrelevant\" score at least 80 on the Rotten Tomatoes Tomatometer?",
 "gekauft": {},
 "kategorie": "Movies",
 "seite": "ja",
 "start": "2026-12-22 14:41"
+},
+"7300009": {
+"antwort": "The Odyssey",
+"enddatum": "2027-01-04T04:59",
+"event": "Critics Choice Awards 2027: Best Picture Winner",
+"event_slug": "critics-choice-awards-2027-best-picture-winner",
+"fav0": 69.5,
+"fertig": false,
+"frage": "Will The Odyssey win Best Picture at the 32nd Critics Choice Awards?",
+"gekauft": {
+"24h:3": "2026-12-28 17:43",
+"24h:5": "2026-12-28 17:43"
+},
+"kategorie": "Awards",
+"seite": "nein",
+"start": "2026-12-28 17:21"
+},
+"7300032": {
+"antwort": "You Can See Everything",
+"enddatum": "2027-01-04T04:59",
+"event": "Critics Choice Awards 2027: Best Picture Winner",
+"event_slug": "critics-choice-awards-2027-best-picture-winner",
+"fav0": 68.5,
+"fertig": false,
+"frage": "Will You Can See Everything win Best Picture at the 32nd Critics Choice Awards?",
+"gekauft": {
+"24h:3": "2026-12-28 17:43",
+"24h:5": "2026-12-28 17:43"
+},
+"kategorie": "Awards",
+"seite": "ja",
+"start": "2026-12-28 17:21"
 },
 "7330450": {
 "antwort": "56–65",
@@ -905,6 +988,19 @@
 "kategorie": "AI",
 "seite": "ja",
 "start": "2026-12-25 14:23"
+},
+"7521365": {
+"antwort": "December 30",
+"enddatum": "2026-12-31T04:59",
+"event": "Will Trump publicly insult someone on...?",
+"event_slug": "will-trump-publicly-insult-someone-on-december-2026",
+"fav0": 70.0,
+"fertig": false,
+"frage": "Will Donald Trump publicly insult someone on December 30, 2026?",
+"gekauft": {},
+"kategorie": "Trump",
+"seite": "ja",
+"start": "2026-12-28 17:21"
 },
 "7521585": {
 "antwort": "Hakeem Jeffries",
