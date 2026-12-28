@@ -166,6 +166,25 @@
 "seite": "nein",
 "start": "2026-12-21 19:14"
 },
+"KXAAAGASW-27JAN04-3.3000": {
+"antwort": "Above 3.3000",
+"event": "US gas prices this week",
+"event_ticker": "KXAAAGASW-27JAN04",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will average **gas prices** be above $3.3000?",
+"gekauft": {
+"24h:1": "2026-12-28 22:46",
+"24h:2": "2026-12-28 22:46",
+"24h:3": "2026-12-28 22:46",
+"24h:5": "2026-12-28 22:46"
+},
+"kategorie": "Economics",
+"schliesst": "2027-01-04T04:59",
+"seite": "ja",
+"start": "2026-12-28 22:46"
+},
 "KXACTBLUETOP-26DEC18-AOCA": {
 "antwort": "Alexandria Ocasio-Cortez",
 "event": "Who will be the top ActBlue fundraiser on Dec 18, 2026?",
@@ -455,6 +474,20 @@
 "seite": "nein",
 "start": "2026-12-28 11:56"
 },
+"KXARTISTSTREAMSY-MILEYC26DEC31-4.3B": {
+"antwort": "Above 4.3B",
+"event": "Miley Cyrus Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-MILEYC26DEC31",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Miley Cyrus have 4300000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "ja",
+"start": "2026-12-28 22:46"
+},
 "KXARTISTSTREAMSY-SWIFT26DEC31-28.0B": {
 "antwort": "Above 28.0B",
 "event": "Taylor Swift Streams in 2026",
@@ -554,7 +587,7 @@
 "event_ticker": "KXBBSINGLE-27JAN02FEL",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Feliz Navidad\" rank No. 21–30 on Billboard Hot 100?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -568,7 +601,7 @@
 "event_ticker": "KXBBSINGLE-27JAN02ROC",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Rockin' Around The Christmas Tree\" rank No. 1–2 on Billboard Hot 100?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -582,7 +615,7 @@
 "event_ticker": "KXBBSINGLE-27JAN02ROC",
 "fav0": 68.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Rockin' Around The Christmas Tree\" rank No. 3–4 on Billboard Hot 100?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -596,7 +629,7 @@
 "event_ticker": "KXBBSINGLE-27JAN02UND",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Underneath the Tree\" rank No. 7–10 on Billboard Hot 100?",
 "gekauft": {
 "24h:5": "2026-12-22 09:13"
@@ -605,6 +638,48 @@
 "schliesst": "2026-12-28T15:00",
 "seite": "ja",
 "start": "2026-12-21 19:14"
+},
+"KXBBSINGLE-27JAN09ITS-5T6": {
+"antwort": "Rank 5 to 6",
+"event": "\"It's The Most Wonderful Time Of The Year\" · Billboard Hot 100 rank (Jan 9, 2027)",
+"event_ticker": "KXBBSINGLE-27JAN09ITS",
+"fav0": 70.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"It's The Most Wonderful Time Of The Year\" rank No. 5–6 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-28 22:46"
+},
+"KXBBSINGLE-27JAN09ITS-7T10": {
+"antwort": "Rank 7 to 10",
+"event": "\"It's The Most Wonderful Time Of The Year\" · Billboard Hot 100 rank (Jan 9, 2027)",
+"event_ticker": "KXBBSINGLE-27JAN09ITS",
+"fav0": 69.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"It's The Most Wonderful Time Of The Year\" rank No. 7–10 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-28 22:46"
+},
+"KXBBSINGLE-27JAN09LAS-3T4": {
+"antwort": "Rank 3 to 4",
+"event": "\"Last Christmas\" · Billboard Hot 100 rank (Jan 9, 2027)",
+"event_ticker": "KXBBSINGLE-27JAN09LAS",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"Last Christmas\" rank No. 3–4 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-28 22:46"
 },
 "KXBILLS-CHIP": {
 "antwort": "Export-control chip security",
@@ -652,6 +727,20 @@
 "schliesst": "2027-01-01T15:00",
 "seite": "ja",
 "start": "2026-12-25 20:41"
+},
+"KXBILLSSIGNED-26DEC-199": {
+"antwort": "At least 200",
+"event": "How many bills will Trump sign in Dec 2026?",
+"event_ticker": "KXBILLSSIGNED-26DEC",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the President sign 200 or above bills in Dec 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T15:00",
+"seite": "nein",
+"start": "2026-12-28 22:46"
 },
 "KXBILLSSIGNED-26DEC-99": {
 "antwort": "At least 100",
@@ -945,6 +1034,20 @@
 "seite": "ja",
 "start": "2026-12-15 10:11"
 },
+"KXCREDITC-27JAN05-T4.25": {
+"antwort": "Above 4.25%",
+"event": "SOFR at end of Q4 2026",
+"event_ticker": "KXCREDITC-27JAN05",
+"fav0": 71.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will SOFR be above 4.25 by end of Q4 2026?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-04T12:55",
+"seite": "ja",
+"start": "2026-12-28 22:46"
+},
 "KXDIESELW-26DEC21-T5.04": {
 "antwort": "Above $5.04",
 "event": "Diesel prices this week",
@@ -983,6 +1086,23 @@
 "schliesst": "2026-12-28T04:59",
 "seite": "ja",
 "start": "2026-12-22 01:40"
+},
+"KXDIESELW-27JAN04-T4.84": {
+"antwort": "Above $4.84",
+"event": "Diesel prices this week",
+"event_ticker": "KXDIESELW-27JAN04",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Diesel Price on January 4, 2027 be above $4.84?",
+"gekauft": {
+"24h:3": "2026-12-28 22:46",
+"24h:5": "2026-12-28 22:46"
+},
+"kategorie": "Economics",
+"schliesst": "2027-01-04T04:59",
+"seite": "nein",
+"start": "2026-12-28 22:46"
 },
 "KXEIACRUDEW-26DEC16-T428": {
 "antwort": "Above 428 million barrels",
@@ -1047,7 +1167,9 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Who will be named in Epstein documents released in 2026?",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-28 22:46"
+},
 "kategorie": "Politics",
 "schliesst": "2027-01-01T04:59",
 "seite": "nein",
@@ -1105,6 +1227,20 @@
 "schliesst": "2026-12-18T21:59",
 "seite": "nein",
 "start": "2026-12-14 11:47"
+},
+"KXERCOTWESTW-25DEC26-T15": {
+"antwort": "Above $15/MWh",
+"event": "ERCOT West Hub average real-time power price (Week 53)",
+"event_ticker": "KXERCOTWESTW-25DEC26",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "ERCOT West Hub average power price above $15/MWh, Week 53?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-01T21:59",
+"seite": "nein",
+"start": "2026-12-28 22:46"
 },
 "KXEUBEEFQ-31DEC26-T646P077388": {
 "antwort": "3% or more above base",
@@ -1307,6 +1443,23 @@
 "schliesst": "2026-12-31T22:00",
 "seite": "ja",
 "start": "2026-12-28 02:58"
+},
+"KXGOLDW-26DEC3117-T3558.99": {
+"antwort": "Above $3558.99",
+"event": "Gold price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXGOLDW-26DEC3117",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3558.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:5": "2026-12-28 22:46",
+"24h:5": "2026-12-28 22:46"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "ja",
+"start": "2026-12-28 22:46"
 },
 "KXGOLDW-26DEC3117-T3598.99": {
 "antwort": "Above $3598.99",
@@ -1585,6 +1738,20 @@
 "seite": "ja",
 "start": "2026-12-14 11:43"
 },
+"KXKRCPIYOY-26DEC30-T2.7": {
+"antwort": "Above 2.7%",
+"event": "South Korea CPI YoY in December",
+"event_ticker": "KXKRCPIYOY-26DEC30",
+"fav0": 70.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will South Korea's year-over-year headline CPI inflation rate for December 2026 be above 2.7%?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2026-12-30T22:59",
+"seite": "nein",
+"start": "2026-12-28 22:46"
+},
 "KXMATCHACT-26NOV": {
 "antwort": "Yes",
 "event": "Will the MATCH Act become law?",
@@ -1739,6 +1906,29 @@
 "schliesst": "2026-12-31T22:00",
 "seite": "nein",
 "start": "2026-12-24 23:37"
+},
+"KXNATGASW-26DEC3117-T2.799": {
+"antwort": "Above $2.799",
+"event": "Natural gas price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXNATGASW-26DEC3117",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the natural gas close price be above 2.799 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:1": "2026-12-28 22:46",
+"2-5d:2": "2026-12-28 22:46",
+"2-5d:3": "2026-12-28 22:46",
+"2-5d:5": "2026-12-28 22:46",
+"24h:1": "2026-12-28 22:46",
+"24h:2": "2026-12-28 22:46",
+"24h:3": "2026-12-28 22:46",
+"24h:5": "2026-12-28 22:46"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "nein",
+"start": "2026-12-28 22:46"
 },
 "KXNDAAHOUSE-26DEC-26DEC19": {
 "antwort": "Before Dec 19, 2026",
@@ -2440,7 +2630,7 @@
 "event_ticker": "KXRT-JUM",
 "fav0": 72.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Jumanji: Open World Rotten Tomatoes score?",
 "gekauft": {
 "2-5d:2": "2026-12-24 18:59",
@@ -2460,7 +2650,7 @@
 "event_ticker": "KXRT-JUM",
 "fav0": 65.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Jumanji: Open World Rotten Tomatoes score?",
 "gekauft": {
 "24h:1": "2026-12-21 19:14",
@@ -2479,7 +2669,7 @@
 "event_ticker": "KXRT-MRI",
 "fav0": 73.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Mr. Irrelevant Rotten Tomatoes score?",
 "gekauft": {
 "24h:2": "2026-12-21 19:14",
@@ -2491,13 +2681,46 @@
 "seite": "ja",
 "start": "2026-12-21 19:14"
 },
+"KXRT-PEN-20": {
+"antwort": "Above 20",
+"event": "Pendulum · Rotten Tomatoes score",
+"event_ticker": "KXRT-PEN",
+"fav0": 70.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Pendulum Rotten Tomatoes score?",
+"gekauft": {
+"24h:5": "2026-12-28 22:46"
+},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "ja",
+"start": "2026-12-28 22:46"
+},
+"KXRT-PEN-30": {
+"antwort": "Above 30",
+"event": "Pendulum · Rotten Tomatoes score",
+"event_ticker": "KXRT-PEN",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Pendulum Rotten Tomatoes score?",
+"gekauft": {
+"24h:3": "2026-12-28 22:46",
+"24h:5": "2026-12-28 22:46"
+},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-28 22:46"
+},
 "KXRT-WER-65": {
 "antwort": "Above 65",
 "event": "Werwulf · Rotten Tomatoes score",
 "event_ticker": "KXRT-WER",
 "fav0": 68.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Werwulf Rotten Tomatoes score?",
 "gekauft": {
 "24h:1": "2026-12-21 19:14",
@@ -2516,7 +2739,7 @@
 "event_ticker": "KXRT-WER",
 "fav0": 70.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Werwulf Rotten Tomatoes score?",
 "gekauft": {
 "24h:1": "2026-12-21 19:14",
@@ -2535,7 +2758,7 @@
 "event_ticker": "KXRTTV-HAR",
 "fav0": 72.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score?",
 "gekauft": {
 "2-5d:5": "2026-12-23 17:59"
@@ -2551,7 +2774,7 @@
 "event_ticker": "KXSILVERD-26DEC2817",
 "fav0": 69.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the silver close price be above 42.25 USD/t.oz on December 28, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-26 01:24",
@@ -2574,7 +2797,7 @@
 "event_ticker": "KXSILVERD-26DEC2817",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the silver close price be above 43.25 USD/t.oz on December 28, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-25 20:41",
@@ -2590,6 +2813,20 @@
 "schliesst": "2026-12-28T22:00",
 "seite": "nein",
 "start": "2026-12-25 20:41"
+},
+"KXSILVERMON-26DEC3117-T40.99": {
+"antwort": "Above $40.99",
+"event": "Silver price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXSILVERMON-26DEC3117",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the silver close price be above 40.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "ja",
+"start": "2026-12-28 22:46"
 },
 "KXSILVERMON-26DEC3117-T43.99": {
 "antwort": "Above $43.99",
@@ -3364,13 +3601,97 @@
 "seite": "ja",
 "start": "2026-12-19 22:21"
 },
+"KXYTVIEWSHIGH-DRA27JAN-14.75M": {
+"antwort": "Above 14.75M",
+"event": "Drake: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-DRA27JAN",
+"fav0": 69.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Drake have above 14.75M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-28 22:46"
+},
+"KXYTVIEWSHIGH-OLI27JAN-11.0M": {
+"antwort": "Above 11M",
+"event": "Olivia Rodrigo: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-OLI27JAN",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Olivia Rodrigo have above 11M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-28 22:46"
+},
+"KXYTVIEWSHIGH-POS27JAN-8.0M": {
+"antwort": "Above 8M",
+"event": "Post Malone: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-POS27JAN",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Post Malone have above 8M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-28 22:46"
+},
+"KXYTVIEWSHIGH-TAY27JAN-15.0M": {
+"antwort": "Above 15M",
+"event": "Taylor Swift: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-TAY27JAN",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Taylor Swift have above 15M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "ja",
+"start": "2026-12-28 22:46"
+},
+"KXYTVIEWSHIGH-TAY27JAN-15.1M": {
+"antwort": "Above 15.1M",
+"event": "Taylor Swift: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-TAY27JAN",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Taylor Swift have above 15.1M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "ja",
+"start": "2026-12-28 22:46"
+},
+"KXYTVIEWSHIGH-TAY27JAN-15.2M": {
+"antwort": "Above 15.2M",
+"event": "Taylor Swift: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-TAY27JAN",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Taylor Swift have above 15.2M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "ja",
+"start": "2026-12-28 22:46"
+},
 "KXYTVIEWSW-BAD26DEC27-35.0M": {
 "antwort": "Above 35M",
 "event": "Bad Bunny: Highest daily view count (December 21, 2026 - December 27, 2026)",
 "event_ticker": "KXYTVIEWSW-BAD26DEC27",
 "fav0": 71.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Bad Bunny have above 35M daily views at any point during December 21, 2026 - December 27, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -3384,7 +3705,7 @@
 "event_ticker": "KXYTVIEWSW-BAD26DEC27",
 "fav0": 65.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Bad Bunny have above 37M daily views at any point during December 21, 2026 - December 27, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
