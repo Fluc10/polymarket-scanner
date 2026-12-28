@@ -109,7 +109,7 @@
 "event_ticker": "KXAAAGASW-26DEC28",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will average **gas prices** be above $3.3400?",
 "gekauft": {
 "2-5d:1": "2026-12-23 10:30",
@@ -132,7 +132,7 @@
 "event_ticker": "KXAAAGASW-26DEC28",
 "fav0": 68.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will average **gas prices** be above $3.3500?",
 "gekauft": {
 "2-5d:2": "2026-12-23 17:59",
@@ -153,7 +153,7 @@
 "event_ticker": "KXAAAGASW-26DEC28",
 "fav0": 73.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will average **gas prices** be above $3.3800?",
 "gekauft": {
 "24h:1": "2026-12-21 19:14",
@@ -357,6 +357,20 @@
 "seite": "nein",
 "start": "2026-12-26 19:30"
 },
+"KXARTISTSTREAMSY-BIEBS26DEC31-19.0B": {
+"antwort": "Above 19B",
+"event": "Justin Bieber Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-BIEBS26DEC31",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Justin Bieber have 19000000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "nein",
+"start": "2026-12-28 11:56"
+},
 "KXARTISTSTREAMSY-BTS26DEC31-18.5B": {
 "antwort": "Above 18.5B",
 "event": "BTS Streams in 2026",
@@ -426,6 +440,20 @@
 "schliesst": "2027-01-02T15:00",
 "seite": "nein",
 "start": "2026-12-26 19:30"
+},
+"KXARTISTSTREAMSY-DTLVR26DEC31-8.75B": {
+"antwort": "Above 8.75B ",
+"event": "Don Toliver Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-DTLVR26DEC31",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Don Toliver have 8750000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "nein",
+"start": "2026-12-28 11:56"
 },
 "KXARTISTSTREAMSY-SWIFT26DEC31-28.0B": {
 "antwort": "Above 28.0B",
@@ -943,7 +971,7 @@
 "event_ticker": "KXDIESELW-26DEC28",
 "fav0": 72.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Diesel Price on December 28, 2026 be above $4.88?",
 "gekauft": {
 "24h:1": "2026-12-22 09:13",
@@ -1266,9 +1294,11 @@
 "fertig": false,
 "frage": "Will the gold close price be above 3538.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:1": "2026-12-28 11:56",
 "2-5d:2": "2026-12-28 02:58",
 "2-5d:3": "2026-12-28 02:58",
 "2-5d:5": "2026-12-28 02:58",
+"24h:1": "2026-12-28 11:56",
 "24h:2": "2026-12-28 02:58",
 "24h:3": "2026-12-28 02:58",
 "24h:5": "2026-12-28 02:58"
@@ -2800,7 +2830,7 @@
 "event_ticker": "KXTOKENUSE-26DEC28",
 "fav0": 65.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will OpenRouter token usage for Dec 21–27, 2026 be above 257T tokens?",
 "gekauft": {},
 "kategorie": "Science and Technology",
@@ -2814,7 +2844,7 @@
 "event_ticker": "KXTOKENUSE-26DEC28",
 "fav0": 72.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will OpenRouter token usage for Dec 21–27, 2026 be above 277T tokens?",
 "gekauft": {},
 "kategorie": "Science and Technology",
@@ -2919,6 +2949,24 @@
 "schliesst": "2026-12-27T15:00",
 "seite": "nein",
 "start": "2026-12-20 22:35"
+},
+"KXTRUMPACT-26DEC27-T4": {
+"antwort": "At least 4",
+"event": "How many presidential actions will Trump take this week? (12/27-1/2)",
+"event_ticker": "KXTRUMPACT-26DEC27",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be at least 4 presidential actions in the week of Dec 27, 2026?",
+"gekauft": {
+"24h:2": "2026-12-28 11:56",
+"24h:3": "2026-12-28 11:56",
+"24h:5": "2026-12-28 11:56"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-03T04:59",
+"seite": "ja",
+"start": "2026-12-28 11:56"
 },
 "KXTRUMPADMINLEAVE-26DEC31-MWAL": {
 "antwort": "Mike Waltz",
@@ -3033,7 +3081,7 @@
 "event_ticker": "KXTRUMPPHOTO-26DEC27",
 "fav0": 65.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 3 between Dec 21, 2026 and Dec 27, 2026?",
 "gekauft": {
 "24h:5": "2026-12-22 01:40"
@@ -3049,7 +3097,7 @@
 "event_ticker": "KXTRUMPPHOTO-26DEC27",
 "fav0": 68.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4 between Dec 21, 2026 and Dec 27, 2026?",
 "gekauft": {
 "24h:1": "2026-12-22 09:13",
@@ -3068,7 +3116,7 @@
 "event_ticker": "KXTRUMPPHOTO-26DEC27",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 5 between Dec 21, 2026 and Dec 27, 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-23 17:59",
@@ -3161,7 +3209,7 @@
 "event_ticker": "KXTSAW-26DEC27",
 "fav0": 72.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will more than 2500000 people be **screened by the TSA** on average this week?",
 "gekauft": {},
 "kategorie": "Economics",
