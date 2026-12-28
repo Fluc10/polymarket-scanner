@@ -1257,6 +1257,27 @@
 "seite": "ja",
 "start": "2026-12-22 16:59"
 },
+"KXGOLDW-26DEC3117-T3538.99": {
+"antwort": "Above $3538.99",
+"event": "Gold price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXGOLDW-26DEC3117",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3538.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:2": "2026-12-28 02:58",
+"2-5d:3": "2026-12-28 02:58",
+"2-5d:5": "2026-12-28 02:58",
+"24h:2": "2026-12-28 02:58",
+"24h:3": "2026-12-28 02:58",
+"24h:5": "2026-12-28 02:58"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "ja",
+"start": "2026-12-28 02:58"
+},
 "KXGOLDW-26DEC3117-T3598.99": {
 "antwort": "Above $3598.99",
 "event": "Gold price on Dec 31, 2026 at 5:00 PM EST?",
@@ -2583,6 +2604,29 @@
 "seite": "nein",
 "start": "2026-12-20 18:39"
 },
+"KXSILVERW-26DEC3117-T42.99": {
+"antwort": "Above $42.99",
+"event": "Silver price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXSILVERW-26DEC3117",
+"fav0": 73.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the silver close price be above 42.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:1": "2026-12-28 02:58",
+"2-5d:2": "2026-12-28 02:58",
+"2-5d:3": "2026-12-28 02:58",
+"2-5d:5": "2026-12-28 02:58",
+"24h:1": "2026-12-28 02:58",
+"24h:2": "2026-12-28 02:58",
+"24h:3": "2026-12-28 02:58",
+"24h:5": "2026-12-28 02:58"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "nein",
+"start": "2026-12-28 02:58"
+},
 "KXSPACEXSTARSHIP-16-26DEC22": {
 "antwort": "Before Dec 22, 2026",
 "event": "SpaceX Starship 16th launch?",
@@ -3124,6 +3168,20 @@
 "schliesst": "2026-12-28T04:59",
 "seite": "ja",
 "start": "2026-12-22 16:59"
+},
+"KXTTFMON-31DEC261659-T76P000": {
+"antwort": "Above $76.000",
+"event": "Dutch TTF gas price on December 31, 2026 at 4:59:59 PM EST",
+"event_ticker": "KXTTFMON-31DEC261659",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Dutch TTF gas above $76.000 on Dec 31 at 4:59:59 PM EST?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T21:59",
+"seite": "nein",
+"start": "2026-12-28 02:58"
 },
 "KXTTFMON-31DEC261659-T80P000": {
 "antwort": "Above $80.000",
