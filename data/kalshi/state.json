@@ -539,7 +539,7 @@
 "event_ticker": "KXBABELMANDEBWEEKLY-26DEC27",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 185 transit calls through the Bab el-Mandeb Strait from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
 "24h:3": "2026-12-22 16:59",
@@ -556,7 +556,7 @@
 "event_ticker": "KXBABELMANDEBWEEKLY-26DEC27",
 "fav0": 72.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 200 transit calls through the Bab el-Mandeb Strait from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
 "24h:2": "2026-12-22 22:13",
@@ -574,7 +574,7 @@
 "event_ticker": "KXBABELMANDEBWEEKLY-26DEC27",
 "fav0": 73.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 210 transit calls through the Bab el-Mandeb Strait from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
 "24h:5": "2026-12-23 02:38"
@@ -583,6 +583,23 @@
 "schliesst": "2026-12-29T15:00",
 "seite": "nein",
 "start": "2026-12-23 02:38"
+},
+"KXBABELMANDEBWEEKLY-27JAN03-T190": {
+"antwort": "Above 190",
+"event": "Traffic through the Bab el-Mandeb Strait? (12/28 - 1/3)",
+"event_ticker": "KXBABELMANDEBWEEKLY-27JAN03",
+"fav0": 67.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 190 transit calls through the Bab el-Mandeb Strait from Dec 28, 2026 to Jan 3, 2027?",
+"gekauft": {
+"24h:3": "2026-12-29 21:23",
+"24h:5": "2026-12-29 21:23"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-05T15:00",
+"seite": "ja",
+"start": "2026-12-29 21:23"
 },
 "KXBBSINGLE-26DEC26FEL-51T74": {
 "antwort": "Rank 51 to 74",
@@ -840,7 +857,7 @@
 "event_ticker": "KXBOSPORUSWEEKLY-26DEC27",
 "fav0": 74.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 360 transit calls through the Bosporus Strait from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -878,6 +895,7 @@
 "fertig": false,
 "frage": "Will the brent crude oil close price be above 85.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
+"2-5d:5": "2026-12-29 21:23",
 "24h:3": "2026-12-25 20:41",
 "24h:5": "2026-12-24 23:37"
 },
@@ -1322,6 +1340,29 @@
 "seite": "nein",
 "start": "2026-12-27 06:05"
 },
+"KXGOLDDIRY-26DEC31H1700-T3500": {
+"antwort": "3,500 or above",
+"event": "Gold price at year end?",
+"event_ticker": "KXGOLDDIRY-26DEC31H1700",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the price of Gold be above 3500 on December 31, 2026 at 05:00 PM EST?",
+"gekauft": {
+"2-5d:1": "2026-12-29 21:23",
+"2-5d:2": "2026-12-29 21:23",
+"2-5d:3": "2026-12-29 21:23",
+"2-5d:5": "2026-12-29 21:23",
+"24h:1": "2026-12-29 21:23",
+"24h:2": "2026-12-29 21:23",
+"24h:3": "2026-12-29 21:23",
+"24h:5": "2026-12-29 21:23"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "ja",
+"start": "2026-12-29 21:23"
+},
 "KXGOLDDIRY-26DEC31H1700-T3600": {
 "antwort": "3,600 or above",
 "event": "Gold price at year end?",
@@ -1487,6 +1528,27 @@
 "seite": "ja",
 "start": "2026-12-22 16:59"
 },
+"KXGOLDW-26DEC3117-T3498.99": {
+"antwort": "Above $3498.99",
+"event": "Gold price on Dec 31, 2026 at 5:00 PM EST?",
+"event_ticker": "KXGOLDW-26DEC3117",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3498.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:2": "2026-12-29 21:23",
+"2-5d:3": "2026-12-29 21:23",
+"2-5d:5": "2026-12-29 21:23",
+"24h:2": "2026-12-29 21:23",
+"24h:3": "2026-12-29 21:23",
+"24h:5": "2026-12-29 21:23"
+},
+"kategorie": "Commodities",
+"schliesst": "2026-12-31T22:00",
+"seite": "ja",
+"start": "2026-12-29 21:23"
+},
 "KXGOLDW-26DEC3117-T3538.99": {
 "antwort": "Above $3538.99",
 "event": "Gold price on Dec 31, 2026 at 5:00 PM EST?",
@@ -1640,7 +1702,7 @@
 "event_ticker": "KXHORMUZMAX-26DEC27",
 "fav0": 65.8,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will December 21 be the day with the most transit calls through the Strait of Hormuz (12/21 - 12/27)?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -1654,7 +1716,7 @@
 "event_ticker": "KXHORMUZMAX-26DEC27",
 "fav0": 66.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will December 25 be the day with the most transit calls through the Strait of Hormuz (12/21 - 12/27)?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -1700,7 +1762,7 @@
 "event_ticker": "KXHORMUZPEAK-26DEC27",
 "fav0": 72.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 4 from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-26 01:24",
@@ -1735,13 +1797,46 @@
 "seite": "ja",
 "start": "2026-12-16 04:47"
 },
+"KXHORMUZWEEKLY-27JAN03-T14": {
+"antwort": "Above 14",
+"event": "Traffic through the Strait of Hormuz? (12/28 - 1/3)",
+"event_ticker": "KXHORMUZWEEKLY-27JAN03",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 14 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027?",
+"gekauft": {
+"24h:5": "2026-12-29 21:23"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-05T15:00",
+"seite": "ja",
+"start": "2026-12-29 21:23"
+},
+"KXHORMUZWEEKLY-27JAN03-T20": {
+"antwort": "Above 20",
+"event": "Traffic through the Strait of Hormuz? (12/28 - 1/3)",
+"event_ticker": "KXHORMUZWEEKLY-27JAN03",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 20 transit calls through the Strait of Hormuz from Dec 28, 2026 to Jan 3, 2027?",
+"gekauft": {
+"24h:3": "2026-12-29 21:23",
+"24h:5": "2026-12-29 21:23"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-05T15:00",
+"seite": "nein",
+"start": "2026-12-29 21:23"
+},
 "KXHORMUZZERO-28JAN01-B261222": {
 "antwort": "Before Dec 22, 2026",
 "event": "Will the Strait of Hormuz have zero transits again?",
 "event_ticker": "KXHORMUZZERO-28JAN01",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the Strait of Hormuz have a zero-transit day before Dec 22, 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -2427,7 +2522,7 @@
 "event_ticker": "KXPANAMAWEEKLY-26DEC27",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 193 transit calls through the Panama Canal from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
 "24h:1": "2026-12-22 16:59",
@@ -2446,7 +2541,7 @@
 "event_ticker": "KXPANAMAWEEKLY-26DEC27",
 "fav0": 69.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 197 transit calls through the Panama Canal from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
 "2-5d:2": "2026-12-25 06:33",
@@ -2461,6 +2556,22 @@
 "schliesst": "2026-12-29T15:00",
 "seite": "nein",
 "start": "2026-12-22 16:59"
+},
+"KXPANAMAWEEKLY-27JAN03-T195": {
+"antwort": "Above 195",
+"event": "Traffic through the Panama Canal? (12/28 - 1/3)",
+"event_ticker": "KXPANAMAWEEKLY-27JAN03",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 195 transit calls through the Panama Canal from Dec 28, 2026 to Jan 3, 2027?",
+"gekauft": {
+"24h:5": "2026-12-29 21:23"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-05T15:00",
+"seite": "ja",
+"start": "2026-12-29 21:23"
 },
 "KXPCSALAW-26DEC-27JAN01": {
 "antwort": "Before Jan 1, 2027",
@@ -3001,6 +3112,20 @@
 "seite": "nein",
 "start": "2026-12-28 02:58"
 },
+"KXSOMALIAREMITBAN-26DEC-JAN03": {
+"antwort": "Before Jan 3, 2027",
+"event": "Will Trump sign an executive order banning U.S. remittances to Somalia?",
+"event_ticker": "KXSOMALIAREMITBAN-26DEC",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Trump sign an executive order banning U.S. remittances to Somalia?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-03T04:59",
+"seite": "nein",
+"start": "2026-12-29 21:23"
+},
 "KXSPACEXSTARSHIP-16-26DEC22": {
 "antwort": "Before Dec 22, 2026",
 "event": "SpaceX Starship 16th launch?",
@@ -3058,7 +3183,7 @@
 "event_ticker": "KXSUEZWEEKLY-26DEC27",
 "fav0": 73.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be more than 300 transit calls through the Suez Canal from Dec 21, 2026 to Dec 27, 2026?",
 "gekauft": {
 "24h:2": "2026-12-22 16:59",
@@ -3069,6 +3194,43 @@
 "schliesst": "2026-12-29T15:00",
 "seite": "ja",
 "start": "2026-12-22 16:59"
+},
+"KXSUEZWEEKLY-27JAN03-T290": {
+"antwort": "Above 290",
+"event": "Traffic through the Suez Canal? (12/28 - 1/3)",
+"event_ticker": "KXSUEZWEEKLY-27JAN03",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 290 transit calls through the Suez Canal from Dec 28, 2026 to Jan 3, 2027?",
+"gekauft": {
+"24h:1": "2026-12-29 21:23",
+"24h:2": "2026-12-29 21:23",
+"24h:3": "2026-12-29 21:23",
+"24h:5": "2026-12-29 21:23"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-05T15:00",
+"seite": "ja",
+"start": "2026-12-29 21:23"
+},
+"KXSUEZWEEKLY-27JAN03-T310": {
+"antwort": "Above 310",
+"event": "Traffic through the Suez Canal? (12/28 - 1/3)",
+"event_ticker": "KXSUEZWEEKLY-27JAN03",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will there be more than 310 transit calls through the Suez Canal from Dec 28, 2026 to Jan 3, 2027?",
+"gekauft": {
+"24h:2": "2026-12-29 21:23",
+"24h:3": "2026-12-29 21:23",
+"24h:5": "2026-12-29 21:23"
+},
+"kategorie": "Politics",
+"schliesst": "2027-01-05T15:00",
+"seite": "nein",
+"start": "2026-12-29 21:23"
 },
 "KXTAIWANSTRAITWEEKLY-26DEC20-T1550": {
 "antwort": "Above 1,550",
@@ -3092,11 +3254,27 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Above 9000 tuberculosis disease cases in the United States during 2026",
-"gekauft": {},
+"gekauft": {
+"2-5d:5": "2026-12-29 21:23"
+},
 "kategorie": "Science and Technology",
 "schliesst": "2027-01-01T14:59",
 "seite": "nein",
 "start": "2026-12-25 20:41"
+},
+"KXTECHLAYOFF-26NOV-T2.0": {
+"antwort": "Above 2.0%",
+"event": "Tech layoff rate in November",
+"event_ticker": "KXTECHLAYOFF-26NOV",
+"fav0": 69.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Tech layoff rate above 2.0% in Nov 2026?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-05T14:59",
+"seite": "nein",
+"start": "2026-12-29 21:23"
 },
 "KXTGAW-26DEC21-T900": {
 "antwort": "Above $900 billion",
@@ -3111,6 +3289,20 @@
 "schliesst": "2026-12-21T20:59",
 "seite": "nein",
 "start": "2026-12-17 16:44"
+},
+"KXTGAW-27JAN04-T900": {
+"antwort": "Above $900 billion",
+"event": "US Treasury cash balance as of January 1, 2027",
+"event_ticker": "KXTGAW-27JAN04",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the Treasury General Account closing balance for January 1, 2027 be above $900 billion?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-04T20:59",
+"seite": "nein",
+"start": "2026-12-29 21:23"
 },
 "KXTITLEDTUESTOP-26DEC22T3-AFIR": {
 "antwort": "Alireza Firouzja",
@@ -3473,6 +3665,20 @@
 "schliesst": "2026-12-28T15:00",
 "seite": "nein",
 "start": "2026-12-21 19:14"
+},
+"KXTRUMPPHOTO-27JAN03-4": {
+"antwort": "4",
+"event": "How many days will Trump be photographed this week? (12/28-1/3)",
+"event_ticker": "KXTRUMPPHOTO-27JAN03",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4 between Dec 28, 2026 and Jan 3, 2027?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-29 21:23"
 },
 "KXTRUMPVH-26DEC25-T36.9": {
 "antwort": "Above 36.9%",
@@ -3882,7 +4088,7 @@
 "event_ticker": "KXYTVIEWSW-KAT26DEC27",
 "fav0": 66.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will KATSEYE have above 22M daily views at any point during December 21, 2026 - December 27, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
@@ -3910,7 +4116,7 @@
 "event_ticker": "KXYTVIEWSW-POS26DEC27",
 "fav0": 75.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Post Malone have above 7.5M daily views at any point during December 21, 2026 - December 27, 2026?",
 "gekauft": {},
 "kategorie": "Entertainment",
