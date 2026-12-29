@@ -65,6 +65,23 @@
 "seite": "nein",
 "start": "2026-12-20 22:35"
 },
+"KXAAAGASM-26DEC31-3.33": {
+"antwort": "Above 3.33",
+"event": "Gas prices in the US in Dec 2026?",
+"event_ticker": "KXAAAGASM-26DEC31",
+"fav0": 69.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will average **gas prices** be above $3.33?",
+"gekauft": {
+"2-5d:5": "2026-12-29 04:44",
+"24h:5": "2026-12-29 04:44"
+},
+"kategorie": "Economics",
+"schliesst": "2026-12-31T04:59",
+"seite": "nein",
+"start": "2026-12-29 04:44"
+},
 "KXAAAGASM-26DEC31-3.34": {
 "antwort": "Above 3.34",
 "event": "Gas prices in the US in Dec 2026?",
@@ -338,6 +355,20 @@
 "schliesst": "2027-01-01T04:59",
 "seite": "nein",
 "start": "2026-12-25 06:33"
+},
+"KXALBUMRELEASEDATE-NEWDRA-27JAN01": {
+"antwort": "Before Jan 1, 2027",
+"event": "When will Drake release a new album?",
+"event_ticker": "KXALBUMRELEASEDATE-NEWDRA",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Drake release new album after issuance and before Jan 1, 2027",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-01T15:00",
+"seite": "nein",
+"start": "2026-12-29 04:44"
 },
 "KXALBUMSTREAMS-ETE26DEC17-30.0M": {
 "antwort": "Above 30M",
@@ -647,7 +678,12 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will \"It's The Most Wonderful Time Of The Year\" rank No. 5–6 on Billboard Hot 100?",
-"gekauft": {},
+"gekauft": {
+"24h:1": "2026-12-29 04:44",
+"24h:2": "2026-12-29 04:44",
+"24h:3": "2026-12-29 04:44",
+"24h:5": "2026-12-29 04:44"
+},
 "kategorie": "Entertainment",
 "schliesst": "2027-01-04T15:00",
 "seite": "nein",
@@ -681,6 +717,20 @@
 "seite": "nein",
 "start": "2026-12-28 22:46"
 },
+"KXBBSINGLE-27JAN09SAN-11T15": {
+"antwort": "Rank 11 to 15",
+"event": "\"Santa Tell Me\" · Billboard Hot 100 rank (Jan 9, 2027)",
+"event_ticker": "KXBBSINGLE-27JAN09SAN",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"Santa Tell Me\" rank No. 11–15 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-29 04:44"
+},
 "KXBILLS-CHIP": {
 "antwort": "Export-control chip security",
 "event": "Which bills will become law in 2026?",
@@ -699,6 +749,20 @@
 "schliesst": "2027-01-01T15:00",
 "seite": "ja",
 "start": "2026-12-25 20:41"
+},
+"KXBILLSSIGNED-26DEC-139": {
+"antwort": "At least 140",
+"event": "How many bills will Trump sign in Dec 2026?",
+"event_ticker": "KXBILLSSIGNED-26DEC",
+"fav0": 72.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the President sign 140 or above bills in Dec 2026?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-01T15:00",
+"seite": "ja",
+"start": "2026-12-29 04:44"
 },
 "KXBILLSSIGNED-26DEC-159": {
 "antwort": "At least 160",
@@ -1096,6 +1160,8 @@
 "fertig": false,
 "frage": "Will Diesel Price on January 4, 2027 be above $4.84?",
 "gekauft": {
+"24h:1": "2026-12-29 04:44",
+"24h:2": "2026-12-29 04:44",
 "24h:3": "2026-12-28 22:46",
 "24h:5": "2026-12-28 22:46"
 },
@@ -2401,6 +2467,20 @@
 "seite": "nein",
 "start": "2026-12-23 17:59"
 },
+"KXPHCPIYOY-27JAN04-T6.8": {
+"antwort": "Above 6.8%",
+"event": "Philippines inflation rate YoY for December",
+"event_ticker": "KXPHCPIYOY-27JAN04",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the Philippines’ headline CPI inflation rate (YoY) for December 2026 be above 6.8%?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-05T00:59",
+"seite": "nein",
+"start": "2026-12-29 04:44"
+},
 "KXPJMWESTW-11DEC26-T40": {
 "antwort": "Above $40/MWh",
 "event": "PJM Western Hub average real-time power price (Week 51)",
@@ -2690,6 +2770,7 @@
 "fertig": false,
 "frage": "Pendulum Rotten Tomatoes score?",
 "gekauft": {
+"24h:3": "2026-12-29 04:44",
 "24h:5": "2026-12-28 22:46"
 },
 "kategorie": "Entertainment",
@@ -2706,6 +2787,8 @@
 "fertig": false,
 "frage": "Pendulum Rotten Tomatoes score?",
 "gekauft": {
+"24h:1": "2026-12-29 04:44",
+"24h:2": "2026-12-29 04:44",
 "24h:3": "2026-12-28 22:46",
 "24h:5": "2026-12-28 22:46"
 },
@@ -3583,6 +3666,20 @@
 "seite": "nein",
 "start": "2026-12-26 07:28"
 },
+"KXWOODCABINET50-27": {
+"antwort": "Yes",
+"event": "Will the tariff on imported kitchen cabinets rise to 50%?",
+"event_ticker": "KXWOODCABINET50-27",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will it be reported by any of the Source Agencies that the United States has in effect a Section 232 tariff of 50% on imports of wood kitchen cabinets and vanities before Jan 2, 2027?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-02T04:59",
+"seite": "ja",
+"start": "2026-12-29 04:44"
+},
 "KXWTI-26DEC2118-T80.49": {
 "antwort": "Above $80.49",
 "event": "Oil Price (WTI) on Dec 21, 2026?",
@@ -3684,6 +3781,20 @@
 "schliesst": "2027-01-04T15:00",
 "seite": "ja",
 "start": "2026-12-28 22:46"
+},
+"KXYTVIEWSHIGH-TAY27JAN-17.0M": {
+"antwort": "Above 17M",
+"event": "Taylor Swift: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-TAY27JAN",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Taylor Swift have above 17M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-29 04:44"
 },
 "KXYTVIEWSW-BAD26DEC27-35.0M": {
 "antwort": "Above 35M",
