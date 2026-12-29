@@ -1071,6 +1071,7 @@
 "fertig": false,
 "frage": "Will ISM Manufacturing PMI be between 54.0 and 54.9 in December?",
 "gekauft": {
+"24h:1": "2026-12-29 23:32",
 "24h:2": "2026-12-29 17:57",
 "24h:3": "2026-12-29 17:57",
 "24h:5": "2026-12-29 17:57"
@@ -1673,7 +1674,7 @@
 "event": "What will be the #2 global Netflix movie this week? (December 29)",
 "event_slug": "what-will-be-the-2-global-netflix-movie-this-week-december-29",
 "fav0": 73.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will \"Dr. Seuss' The Grinch\" be the #2 global Netflix movie this week?",
 "gekauft": {},
 "kategorie": "Movies",
