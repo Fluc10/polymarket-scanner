@@ -218,6 +218,7 @@
 "fertig": false,
 "frage": "Will Alphabet’s market capitalization be less than $3.50T at the end of 2026?",
 "gekauft": {
+"2-5d:3": "2026-12-29 09:29",
 "2-5d:5": "2026-12-27 14:30",
 "24h:5": "2026-12-26 09:51"
 },
@@ -234,6 +235,9 @@
 "fertig": false,
 "frage": "Will Alphabet’s market capitalization be between $3.50T and $4.00T at the end of 2026?",
 "gekauft": {
+"2-5d:1": "2026-12-29 09:29",
+"2-5d:2": "2026-12-29 09:29",
+"2-5d:3": "2026-12-29 09:29",
 "2-5d:5": "2026-12-27 00:42"
 },
 "kategorie": "GOOGL",
@@ -967,6 +971,9 @@
 "fertig": false,
 "frage": "Next Grok Model (4.8+) released by December 31, 2026?",
 "gekauft": {
+"2-5d:2": "2026-12-29 09:29",
+"2-5d:3": "2026-12-29 09:29",
+"2-5d:5": "2026-12-29 09:29",
 "24h:1": "2026-12-25 22:49",
 "24h:2": "2026-12-25 17:42",
 "24h:3": "2026-12-25 17:42",
@@ -985,6 +992,7 @@
 "fertig": false,
 "frage": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
 "gekauft": {
+"2-5d:5": "2026-12-29 09:29",
 "24h:3": "2026-12-25 22:49",
 "24h:5": "2026-12-25 22:49"
 },
@@ -1000,7 +1008,9 @@
 "fav0": 70.0,
 "fertig": false,
 "frage": "Will Donald Trump publicly insult someone on December 30, 2026?",
-"gekauft": {},
+"gekauft": {
+"24h:5": "2026-12-29 09:29"
+},
 "kategorie": "Trump",
 "seite": "ja",
 "start": "2026-12-28 17:21"
