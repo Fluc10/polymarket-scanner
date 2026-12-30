@@ -275,6 +275,32 @@
 "seite": "nein",
 "start": "2026-12-25 14:23"
 },
+"3903926": {
+"antwort": "New England Patriots",
+"enddatum": "2027-01-05T23:59",
+"event": "Pro Football: 2026 Regular Season Win Totals",
+"event_slug": "pro-football-2026-regular-season-win-totals",
+"fav0": 66.0,
+"fertig": false,
+"frage": "Will the New England Patriots win more than 9.5 games in the 2026 NFL Regular Season?",
+"gekauft": {},
+"kategorie": "NFL",
+"seite": "nein",
+"start": "2026-12-29 23:59"
+},
+"3903928": {
+"antwort": "Pittsburgh Steelers",
+"enddatum": "2027-01-05T23:59",
+"event": "Pro Football: 2026 Regular Season Win Totals",
+"event_slug": "pro-football-2026-regular-season-win-totals",
+"fav0": 71.7,
+"fertig": false,
+"frage": "Will the Pittsburgh Steelers win more than 8.5 games in the 2026 NFL Regular Season?",
+"gekauft": {},
+"kategorie": "NFL",
+"seite": "ja",
+"start": "2026-12-29 23:59"
+},
 "3963660": {
 "antwort": "Ja",
 "enddatum": "2027-01-01T04:59",
@@ -675,6 +701,10 @@
 "fertig": false,
 "frage": "Will Andrew Scott win Best Actor at the 32nd Critics Choice Awards?",
 "gekauft": {
+"2-5d:1": "2026-12-30 06:14",
+"2-5d:2": "2026-12-30 06:14",
+"2-5d:3": "2026-12-30 06:14",
+"2-5d:5": "2026-12-30 06:14",
 "24h:5": "2026-12-28 17:43"
 },
 "kategorie": "Awards",
@@ -828,6 +858,9 @@
 "fertig": false,
 "frage": "Will The Odyssey win Best Picture at the 32nd Critics Choice Awards?",
 "gekauft": {
+"2-5d:2": "2026-12-30 06:14",
+"2-5d:3": "2026-12-30 06:14",
+"2-5d:5": "2026-12-30 06:14",
 "24h:1": "2026-12-29 01:50",
 "24h:2": "2026-12-29 01:50",
 "24h:3": "2026-12-28 17:43",
@@ -846,6 +879,9 @@
 "fertig": false,
 "frage": "Will You Can See Everything win Best Picture at the 32nd Critics Choice Awards?",
 "gekauft": {
+"2-5d:2": "2026-12-30 06:14",
+"2-5d:3": "2026-12-30 06:14",
+"2-5d:5": "2026-12-30 06:14",
 "24h:2": "2026-12-29 01:50",
 "24h:3": "2026-12-28 17:43",
 "24h:5": "2026-12-28 17:43"
@@ -1702,7 +1738,12 @@
 "fav0": 66.0,
 "fertig": false,
 "frage": "Democratic 2028 presidential odds 68-70% on January 1?",
-"gekauft": {},
+"gekauft": {
+"2-5d:3": "2026-12-30 06:14",
+"2-5d:5": "2026-12-30 06:14",
+"24h:3": "2026-12-30 06:14",
+"24h:5": "2026-12-30 06:14"
+},
 "kategorie": "Elections",
 "seite": "ja",
 "start": "2026-12-29 15:30"
