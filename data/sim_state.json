@@ -283,7 +283,9 @@
 "fav0": 66.0,
 "fertig": false,
 "frage": "Will the New England Patriots win more than 9.5 games in the 2026 NFL Regular Season?",
-"gekauft": {},
+"gekauft": {
+"24h:5": "2026-12-30 21:19"
+},
 "kategorie": "NFL",
 "seite": "nein",
 "start": "2026-12-29 23:59"
@@ -690,6 +692,9 @@
 "fertig": false,
 "frage": "Will John Malkovich win Best Actor at the 32nd Critics Choice Awards?",
 "gekauft": {
+"2-5d:2": "2026-12-30 21:19",
+"2-5d:3": "2026-12-30 21:19",
+"2-5d:5": "2026-12-30 21:19",
 "24h:5": "2026-12-28 17:43"
 },
 "kategorie": "Awards",
@@ -883,6 +888,7 @@
 "fertig": false,
 "frage": "Will You Can See Everything win Best Picture at the 32nd Critics Choice Awards?",
 "gekauft": {
+"2-5d:1": "2026-12-30 21:19",
 "2-5d:2": "2026-12-30 06:14",
 "2-5d:3": "2026-12-30 06:14",
 "2-5d:5": "2026-12-30 06:14",
@@ -1543,7 +1549,7 @@
 "event": "Russia x Ukraine any diplomatic meeting by...?",
 "event_slug": "russia-x-ukraine-any-diplomatic-meeting-by-20261215",
 "fav0": 65.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
 "gekauft": {
 "24h:5": "2026-12-25 17:42"
@@ -1575,7 +1581,7 @@
 "event": "Russia x Ukraine prisoner exchange by...?",
 "event_slug": "russia-x-ukraine-prisoner-exchange-by-20261216",
 "fav0": 67.0,
-"fertig": false,
+"fertig": true,
 "frage": "Russia x Ukraine prisoner exchange by December 31, 2026?",
 "gekauft": {
 "24h:2": "2026-12-25 17:42",
@@ -1707,6 +1713,68 @@
 "kategorie": "Music",
 "seite": "nein",
 "start": "2026-12-22 20:37"
+},
+"7988664": {
+"antwort": "AI / Artificial Intelligence (30+ times)",
+"enddatum": "2027-01-06T04:59",
+"event": "What will Jensen Huang say during his CES 2027 keynote?",
+"event_slug": "what-will-jensen-huang-say-during-his-ces-2027-keynote",
+"fav0": 69.5,
+"fertig": false,
+"frage": "Will Jensen Huang say \"AI\" or \"Artificial Intelligence\" 30+ times during his CES 2027 keynote?",
+"gekauft": {
+"24h:3": "2026-12-30 21:19",
+"24h:5": "2026-12-30 21:19"
+},
+"kategorie": "Big Tech",
+"seite": "ja",
+"start": "2026-12-30 14:46"
+},
+"7988669": {
+"antwort": "Open Source / Open Model / Open Weight (5+ times)",
+"enddatum": "2027-01-06T04:59",
+"event": "What will Jensen Huang say during his CES 2027 keynote?",
+"event_slug": "what-will-jensen-huang-say-during-his-ces-2027-keynote",
+"fav0": 67.0,
+"fertig": false,
+"frage": "Will Jensen Huang say \"Open Source\", \"Open Model\" or \"Open Weight\" 5+ times during his CES 2027 keynote?",
+"gekauft": {},
+"kategorie": "Big Tech",
+"seite": "ja",
+"start": "2026-12-30 14:46"
+},
+"7988674": {
+"antwort": "Mercedes-Benz",
+"enddatum": "2027-01-06T04:59",
+"event": "What will Jensen Huang say during his CES 2027 keynote?",
+"event_slug": "what-will-jensen-huang-say-during-his-ces-2027-keynote",
+"fav0": 70.5,
+"fertig": false,
+"frage": "Will Jensen Huang say \"Mercedes-Benz\" during his CES 2027 keynote?",
+"gekauft": {
+"24h:1": "2026-12-30 21:19",
+"24h:2": "2026-12-30 21:19",
+"24h:3": "2026-12-30 21:19",
+"24h:5": "2026-12-30 21:19"
+},
+"kategorie": "Big Tech",
+"seite": "nein",
+"start": "2026-12-30 14:46"
+},
+"7988678": {
+"antwort": "Quantum",
+"enddatum": "2027-01-06T04:59",
+"event": "What will Jensen Huang say during his CES 2027 keynote?",
+"event_slug": "what-will-jensen-huang-say-during-his-ces-2027-keynote",
+"fav0": 72.0,
+"fertig": false,
+"frage": "Will Jensen Huang say \"Quantum\" during his CES 2027 keynote?",
+"gekauft": {
+"24h:5": "2026-12-30 21:19"
+},
+"kategorie": "Big Tech",
+"seite": "nein",
+"start": "2026-12-30 14:46"
 },
 "8013169": {
 "antwort": "Dr. Seuss' The Grinch",
