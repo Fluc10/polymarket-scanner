@@ -296,7 +296,11 @@
 "fav0": 71.7,
 "fertig": false,
 "frage": "Will the Pittsburgh Steelers win more than 8.5 games in the 2026 NFL Regular Season?",
-"gekauft": {},
+"gekauft": {
+"24h:2": "2026-12-30 14:18",
+"24h:3": "2026-12-30 14:18",
+"24h:5": "2026-12-30 14:18"
+},
 "kategorie": "NFL",
 "seite": "ja",
 "start": "2026-12-29 23:59"
