@@ -463,6 +463,20 @@
 "seite": "nein",
 "start": "2026-12-26 23:48"
 },
+"KXARTISTSTREAMSY-COLE26DEC31-6.25B": {
+"antwort": "Above 6.25B",
+"event": "J. Cole Streams in 2026",
+"event_ticker": "KXARTISTSTREAMSY-COLE26DEC31",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will J. Cole have 6250000000 Streams on Luminate during January 01 - December 31, 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-02T15:00",
+"seite": "nein",
+"start": "2026-12-30 09:37"
+},
 "KXARTISTSTREAMSY-DTLVR26DEC31-10.0B": {
 "antwort": "Above 10.0B ",
 "event": "Don Toliver Streams in 2026",
@@ -1054,7 +1068,7 @@
 "event_ticker": "KXCHIBUDGET-27",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Chicago's City Council pass its 2027 budget before Dec 30, 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -2225,6 +2239,20 @@
 "seite": "nein",
 "start": "2026-12-23 10:30"
 },
+"KXNETFLIXRANKMOVIERUNNERUP-27JAN04-THE": {
+"antwort": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+"event": "#2 US Netflix Movie this week?",
+"event_ticker": "KXNETFLIXRANKMOVIERUNNERUP-27JAN04",
+"fav0": 68.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH be #2 US Netflix Movie on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-05T04:59",
+"seite": "ja",
+"start": "2026-12-30 09:37"
+},
 "KXNETFLIXRANKSHOWGLOBAL2-26DEC28-THE": {
 "antwort": "The Murder of JonBenét Ramsey: Limited Series",
 "event": "#2 Global Netflix Show this week?",
@@ -3254,6 +3282,20 @@
 "seite": "nein",
 "start": "2026-12-29 21:23"
 },
+"KXSUMMERHOUSECAST-27-LEV": {
+"antwort": "Levi Sebree",
+"event": "Summer House S11: Cast",
+"event_ticker": "KXSUMMERHOUSECAST-27",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Levi Sebree be cast in Summer House: Season 11?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-01T15:00",
+"seite": "nein",
+"start": "2026-12-30 09:37"
+},
 "KXTAIWANSTRAITWEEKLY-26DEC20-T1550": {
 "antwort": "Above 1,550",
 "event": "Traffic through the Taiwan Strait? (12/14 - 12/20)",
@@ -3697,6 +3739,8 @@
 "fertig": false,
 "frage": "Will the number of distinct days with a Getty Images editorial photo of Trump be exactly 4 between Dec 28, 2026 and Jan 3, 2027?",
 "gekauft": {
+"24h:2": "2026-12-30 09:37",
+"24h:3": "2026-12-30 09:37",
 "24h:5": "2026-12-30 01:59"
 },
 "kategorie": "Politics",
