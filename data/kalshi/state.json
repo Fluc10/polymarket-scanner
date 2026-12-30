@@ -703,6 +703,20 @@
 "seite": "ja",
 "start": "2026-12-21 19:14"
 },
+"KXBBSINGLE-27JAN09FEL-7T10": {
+"antwort": "Rank 7 to 10",
+"event": "\"Feliz Navidad\" · Billboard Hot 100 rank (Jan 9, 2027)",
+"event_ticker": "KXBBSINGLE-27JAN09FEL",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will \"Feliz Navidad\" rank No. 7–10 on Billboard Hot 100?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-30 23:49"
+},
 "KXBBSINGLE-27JAN09ITS-5T6": {
 "antwort": "Rank 5 to 6",
 "event": "\"It's The Most Wonderful Time Of The Year\" · Billboard Hot 100 rank (Jan 9, 2027)",
@@ -789,7 +803,7 @@
 "event_ticker": "KXBILLSSIGNED-26DEC",
 "fav0": 72.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the President sign 140 or above bills in Dec 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -803,7 +817,7 @@
 "event_ticker": "KXBILLSSIGNED-26DEC",
 "fav0": 73.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the President sign 160 or above bills in Dec 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -817,7 +831,7 @@
 "event_ticker": "KXBILLSSIGNED-26DEC",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the President sign 180 or above bills in Dec 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -845,7 +859,7 @@
 "event_ticker": "KXBILLSSIGNED-26DEC",
 "fav0": 70.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the President sign 100 or above bills in Dec 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -1924,7 +1938,7 @@
 "event_ticker": "KXKRCPIYOY-26DEC30",
 "fav0": 70.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will South Korea's year-over-year headline CPI inflation rate for December 2026 be above 2.7%?",
 "gekauft": {},
 "kategorie": "Economics",
@@ -2337,6 +2351,22 @@
 "seite": "nein",
 "start": "2026-12-24 18:59"
 },
+"KXNETFLIXTOPVIEWSMOVIE-27JAN04-18": {
+"antwort": "At least 18 million",
+"event": "How many views will the #1 Movie on Netflix have this week?",
+"event_ticker": "KXNETFLIXTOPVIEWSMOVIE-27JAN04",
+"fav0": 65.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the #1 Movie on Netflix have at least 18 million views?",
+"gekauft": {
+"24h:5": "2026-12-30 23:49"
+},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-05T04:59",
+"seite": "nein",
+"start": "2026-12-30 23:49"
+},
 "KXNETFLIXTOPVIEWSTV-26DEC28-12": {
 "antwort": "At least 12 million",
 "event": "How many views will the #1 Show on Netflix have this week?",
@@ -2371,6 +2401,20 @@
 "schliesst": "2026-12-29T04:59",
 "seite": "nein",
 "start": "2026-12-23 02:38"
+},
+"KXNETFLIXTOPVIEWSTV-27JAN04-12": {
+"antwort": "At least 12 million",
+"event": "How many views will the #1 Show on Netflix have this week?",
+"event_ticker": "KXNETFLIXTOPVIEWSTV-27JAN04",
+"fav0": 69.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the #1 Show on Netflix have at least 12 million views?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-05T04:59",
+"seite": "ja",
+"start": "2026-12-30 23:49"
 },
 "KXNEWDRUGAPPBEAM-RIST-27JAN01": {
 "antwort": "before 2027",
@@ -2479,7 +2523,7 @@
 "event_ticker": "KXOILRIGS-26",
 "fav0": 73.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "How many oil rigs will the US have at the end of the year?",
 "gekauft": {},
 "kategorie": "Economics",
@@ -3467,6 +3511,20 @@
 "seite": "nein",
 "start": "2026-12-22 16:59"
 },
+"KXTOKENUSE-27JAN04-T301": {
+"antwort": "Above 301T tokens",
+"event": "OpenRouter token usage in Dec 28, 2026–Jan 3, 2027",
+"event_ticker": "KXTOKENUSE-27JAN04",
+"fav0": 69.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will OpenRouter token usage for Dec 28, 2026–Jan 3, 2027 be above 301T tokens?",
+"gekauft": {},
+"kategorie": "Science and Technology",
+"schliesst": "2027-01-04T04:59",
+"seite": "nein",
+"start": "2026-12-30 23:49"
+},
 "KXTOP3WEALTH-26DEC31-LARRP": {
 "antwort": "Larry Page",
 "event": "Who will be the three wealthiest people in the world?",
@@ -3622,7 +3680,7 @@
 "event_ticker": "KXTRUMPGOLFM-26DEC31",
 "fav0": 71.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the number of days on which Donald Trump golfs be at least 12 in Dec 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -4113,6 +4171,20 @@
 "schliesst": "2027-01-04T15:00",
 "seite": "ja",
 "start": "2026-12-28 22:46"
+},
+"KXYTVIEWSHIGH-TAY27JAN-15.5M": {
+"antwort": "Above 15.5M",
+"event": "Taylor Swift: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-TAY27JAN",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Taylor Swift have above 15.5M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-30 23:49"
 },
 "KXYTVIEWSHIGH-TAY27JAN-17.0M": {
 "antwort": "Above 17M",
