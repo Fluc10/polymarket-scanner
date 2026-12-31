@@ -1875,6 +1875,20 @@
 "seite": "nein",
 "start": "2026-12-22 16:59"
 },
+"KXICNPASS-27JAN07-T6900000": {
+"antwort": "Above 6,900,000",
+"event": "Incheon Airport international passengers in December",
+"event_ticker": "KXICNPASS-27JAN07",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the total number of international passengers handled by Incheon International Airport for December 2026 be above 6,900,000?",
+"gekauft": {},
+"kategorie": "Economics",
+"schliesst": "2027-01-07T14:59",
+"seite": "nein",
+"start": "2026-12-31 15:30"
+},
 "KXIDCPIYOY-27JAN03-T2.70": {
 "antwort": "Above 2.70%",
 "event": "Indonesia inflation rate YoY for December",
@@ -2084,7 +2098,7 @@
 "event_ticker": "KXMXMORTGAGE-26DEC31",
 "fav0": 65.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Mexico’s average fixed mortgage interest rate for November 2026 be above 11.24%?",
 "gekauft": {},
 "kategorie": "Economics",
@@ -2098,7 +2112,7 @@
 "event_ticker": "KXMXMORTGAGE-26DEC31",
 "fav0": 67.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Mexico’s average fixed mortgage interest rate for November 2026 be above 11.26%?",
 "gekauft": {},
 "kategorie": "Economics",
@@ -2532,7 +2546,7 @@
 "event_ticker": "KXNYCBILLIONAIRES-26",
 "fav0": 66.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "How many billionaires will New York City lose this year?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -2574,7 +2588,7 @@
 "event_ticker": "KXOSSPEND-30DEC26",
 "fav0": 69.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Open-weight share of spend above 16.1%",
 "gekauft": {},
 "kategorie": "Science and Technology",
@@ -3318,6 +3332,10 @@
 "fertig": false,
 "frage": "Will there be more than 280 transit calls through the Suez Canal from Dec 28, 2026 to Jan 3, 2027?",
 "gekauft": {
+"2-5d:1": "2026-12-31 15:30",
+"2-5d:2": "2026-12-31 15:30",
+"2-5d:3": "2026-12-31 15:30",
+"2-5d:5": "2026-12-31 15:30",
 "24h:2": "2026-12-30 01:59",
 "24h:3": "2026-12-30 01:59",
 "24h:5": "2026-12-30 01:59"
@@ -3717,7 +3735,7 @@
 "event_ticker": "KXTRUMPGOLFM-26DEC31",
 "fav0": 65.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the number of days on which Donald Trump golfs be at least 13 in Dec 2026?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -4096,6 +4114,23 @@
 "schliesst": "2026-12-21T23:30",
 "seite": "ja",
 "start": "2026-12-19 22:21"
+},
+"KXWTI-27JAN0418-T82.99": {
+"antwort": "Above $82.99",
+"event": "Oil Price (WTI) on Jan 4, 2027?",
+"event_ticker": "KXWTI-27JAN0418",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 82.99 USD/Bbl on Jan 4, 2027?",
+"gekauft": {
+"2-5d:5": "2026-12-31 15:30",
+"24h:5": "2026-12-31 15:30"
+},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T23:30",
+"seite": "nein",
+"start": "2026-12-31 15:30"
 },
 "KXYTVIEWSHIGH-DRA27JAN-14.75M": {
 "antwort": "Above 14.75M",
