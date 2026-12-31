@@ -127,17 +127,9 @@
  "initialized": true,
  "alarme": {},
  "bewegungen": {
-  "polymarket:7829806": {
-   "mid": 3.45,
-   "zeit": "2026-12-17 08:21"
-  },
   "polymarket:7403788": {
    "mid": 42.5,
    "zeit": "2026-12-18 08:07"
-  },
-  "polymarket:7403640": {
-   "mid": 34.0,
-   "zeit": "2026-12-17 08:21"
   },
   "polymarket:7403810": {
    "mid": 4.5,
