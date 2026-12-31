@@ -44,7 +44,7 @@
 "event": "Will USD/JPY hit __ in 2026?",
 "event_slug": "will-usdjpy-hit-in-2026-479",
 "fav0": 74.4,
-"fertig": false,
+"fertig": true,
 "frage": "Will USD/JPY hit 165 (High) in 2026?",
 "gekauft": {},
 "kategorie": "Finance",
@@ -75,7 +75,7 @@
 "event": "Next Secretary-General of the United Nations",
 "event_slug": "next-secretary-general-of-the-united-nations",
 "fav0": 70.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Lana Nusseibeh be the next Secretary-General of the United Nations?",
 "gekauft": {
 "2-5d:2": "2026-12-26 02:57",
@@ -180,7 +180,7 @@
 "event": "Who will announce Presidential run before 2028?",
 "event_slug": "who-will-announce-presidential-run-before-2028-20260803142755224",
 "fav0": 71.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will Josh Hawley announce a presidential run before 2028?",
 "gekauft": {},
 "kategorie": "Elections",
@@ -1723,6 +1723,8 @@
 "fertig": false,
 "frage": "Will Jensen Huang say \"AI\" or \"Artificial Intelligence\" 30+ times during his CES 2027 keynote?",
 "gekauft": {
+"24h:1": "2026-12-31 02:37",
+"24h:2": "2026-12-31 02:37",
 "24h:3": "2026-12-30 21:19",
 "24h:5": "2026-12-30 21:19"
 },
