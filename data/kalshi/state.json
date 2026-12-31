@@ -71,7 +71,7 @@
 "event_ticker": "KXAAAGASM-26DEC31",
 "fav0": 69.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will average **gas prices** be above $3.33?",
 "gekauft": {
 "2-5d:5": "2026-12-29 04:44",
@@ -88,7 +88,7 @@
 "event_ticker": "KXAAAGASM-26DEC31",
 "fav0": 67.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will average **gas prices** be above $3.34?",
 "gekauft": {
 "2-5d:3": "2026-12-26 14:59",
@@ -1096,7 +1096,7 @@
 "event_ticker": "KXCHINACARBAN-26NOV",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will legislation banning Chinese connected cars become law before Jan 1, 2027?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -1702,7 +1702,7 @@
 "event_ticker": "KXGPT-SOL63",
 "fav0": 72.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will OpenAI release Sol 6.3 or greater before Dec 31, 2026?",
 "gekauft": {},
 "kategorie": "Science and Technology",
@@ -1874,6 +1874,29 @@
 "schliesst": "2026-12-29T13:59",
 "seite": "nein",
 "start": "2026-12-22 16:59"
+},
+"KXIDCPIYOY-27JAN03-T2.70": {
+"antwort": "Above 2.70%",
+"event": "Indonesia inflation rate YoY for December",
+"event_ticker": "KXIDCPIYOY-27JAN03",
+"fav0": 70.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Indonesia’s annual headline inflation rate for December 2026 be above 2.70%?",
+"gekauft": {
+"2-5d:1": "2026-12-31 06:55",
+"2-5d:2": "2026-12-31 06:55",
+"2-5d:3": "2026-12-31 06:55",
+"2-5d:5": "2026-12-31 06:55",
+"24h:1": "2026-12-31 06:55",
+"24h:2": "2026-12-31 06:55",
+"24h:3": "2026-12-31 06:55",
+"24h:5": "2026-12-31 06:55"
+},
+"kategorie": "Economics",
+"schliesst": "2027-01-04T03:59",
+"seite": "ja",
+"start": "2026-12-31 06:55"
 },
 "KXJOBLESSCLAIMS-26DEC23-180000": {
 "antwort": "At least 180,000",
@@ -3209,7 +3232,7 @@
 "event_ticker": "KXSOMALIAREMITBAN-26DEC",
 "fav0": 65.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Trump sign an executive order banning U.S. remittances to Somalia?",
 "gekauft": {},
 "kategorie": "Politics",
@@ -3629,7 +3652,7 @@
 "event_ticker": "KXTRUMPACT-26DEC27",
 "fav0": 66.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will there be at least 4 presidential actions in the week of Dec 27, 2026?",
 "gekauft": {
 "24h:2": "2026-12-28 11:56",
@@ -4171,6 +4194,20 @@
 "schliesst": "2027-01-04T15:00",
 "seite": "ja",
 "start": "2026-12-28 22:46"
+},
+"KXYTVIEWSHIGH-TAY27JAN-15.3M": {
+"antwort": "Above 15.3M",
+"event": "Taylor Swift: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-TAY27JAN",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will Taylor Swift have above 15.3M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "nein",
+"start": "2026-12-31 06:55"
 },
 "KXYTVIEWSHIGH-TAY27JAN-15.5M": {
 "antwort": "Above 15.5M",
