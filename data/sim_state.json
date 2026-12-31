@@ -667,7 +667,7 @@
 "event": "How many Jensen Huang affairs will be reported by December 31?",
 "event_slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
 "fav0": 71.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will 4 Jensen Huang affairs be reported by December 31?",
 "gekauft": {
 "2-5d:1": "2026-12-27 07:09",
@@ -1086,7 +1086,7 @@
 "event": "Will Trump publicly insult someone on...?",
 "event_slug": "will-trump-publicly-insult-someone-on-december-2026",
 "fav0": 70.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Donald Trump publicly insult someone on December 30, 2026?",
 "gekauft": {
 "24h:5": "2026-12-29 09:29"
@@ -1117,6 +1117,10 @@
 "fertig": false,
 "frage": "Will ISM Manufacturing PMI be between 54.0 and 54.9 in December?",
 "gekauft": {
+"2-5d:1": "2026-12-31 10:46",
+"2-5d:2": "2026-12-31 10:46",
+"2-5d:3": "2026-12-31 10:46",
+"2-5d:5": "2026-12-31 10:46",
 "24h:1": "2026-12-29 23:32",
 "24h:2": "2026-12-29 17:57",
 "24h:3": "2026-12-29 17:57",
