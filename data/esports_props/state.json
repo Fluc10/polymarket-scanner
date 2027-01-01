@@ -127,14 +127,6 @@
  "initialized": true,
  "alarme": {},
  "bewegungen": {
-  "polymarket:7403788": {
-   "mid": 42.5,
-   "zeit": "2026-12-18 08:07"
-  },
-  "polymarket:7403810": {
-   "mid": 4.5,
-   "zeit": "2026-12-18 01:28"
-  },
   "kalshi:KXLOLQUALIFIERS-27WORLDSSWISS-T1": {
    "mid": 85.5,
    "zeit": "2026-12-19 07:49"
@@ -160,8 +152,8 @@
    "zeit": "2026-12-23 13:37"
   },
   "polymarket:7289607": {
-   "mid": 5.6,
-   "zeit": "2026-12-23 19:56"
+   "mid": 23.25,
+   "zeit": "2027-01-01 09:40"
   },
   "polymarket:7829831": {
    "mid": 80.0,
@@ -210,6 +202,10 @@
   "polymarket:3963660": {
    "mid": 0.7,
    "zeit": "2026-12-30 20:45"
+  },
+  "polymarket:7289622": {
+   "mid": 5.8,
+   "zeit": "2027-01-01 09:40"
   }
  },
  "ara_offen": {}
