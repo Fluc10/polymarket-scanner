@@ -299,6 +299,7 @@
 "fertig": false,
 "frage": "Will the Pittsburgh Steelers win more than 8.5 games in the 2026 NFL Regular Season?",
 "gekauft": {
+"2-5d:2": "2027-01-01 22:43",
 "2-5d:3": "2027-01-01 16:39",
 "2-5d:5": "2027-01-01 16:39",
 "24h:2": "2026-12-30 14:18",
@@ -1142,6 +1143,9 @@
 "fertig": false,
 "frage": "Will JOLTS Job Openings be below 7.4M in November?",
 "gekauft": {
+"2-5d:2": "2027-01-01 22:43",
+"2-5d:3": "2027-01-01 22:43",
+"2-5d:5": "2027-01-01 22:43",
 "24h:5": "2026-12-29 17:57"
 },
 "kategorie": "jobs",
@@ -1844,7 +1848,7 @@
 "event": "Democratic 2028 presidential odds on January 1?",
 "event_slug": "democratic-2028-presidential-odds-on-january-1",
 "fav0": 66.5,
-"fertig": false,
+"fertig": true,
 "frage": "Democratic 2028 presidential odds 66-68% on January 1?",
 "gekauft": {},
 "kategorie": "Elections",
@@ -1857,7 +1861,7 @@
 "event": "Democratic 2028 presidential odds on January 1?",
 "event_slug": "democratic-2028-presidential-odds-on-january-1",
 "fav0": 66.0,
-"fertig": false,
+"fertig": true,
 "frage": "Democratic 2028 presidential odds 68-70% on January 1?",
 "gekauft": {
 "2-5d:3": "2026-12-30 06:14",
