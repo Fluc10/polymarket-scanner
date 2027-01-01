@@ -193,7 +193,7 @@
 "event": "Amazon’s Market Cap end of 2026?",
 "event_slug": "amazons-market-cap-end-of-2026",
 "fav0": 66.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Amazon’s market capitalization be between $2.50T and $3.00T at the end of 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-27 00:42",
@@ -213,7 +213,7 @@
 "event": "Amazon’s Market Cap end of 2026?",
 "event_slug": "amazons-market-cap-end-of-2026",
 "fav0": 73.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Amazon’s market capitalization be between $3.00T and $3.50T at the end of 2026?",
 "gekauft": {
 "2-5d:2": "2026-12-28 17:43",
@@ -230,7 +230,7 @@
 "event": "Alphabet’s Market Cap end of 2026?",
 "event_slug": "alphabets-market-cap-end-of-2026",
 "fav0": 67.5,
-"fertig": false,
+"fertig": true,
 "frage": "Will Alphabet’s market capitalization be less than $3.50T at the end of 2026?",
 "gekauft": {
 "2-5d:3": "2026-12-29 09:29",
@@ -247,7 +247,7 @@
 "event": "Alphabet’s Market Cap end of 2026?",
 "event_slug": "alphabets-market-cap-end-of-2026",
 "fav0": 67.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Alphabet’s market capitalization be between $3.50T and $4.00T at the end of 2026?",
 "gekauft": {
 "2-5d:1": "2026-12-29 09:29",
@@ -265,7 +265,7 @@
 "event": "3rd Largest Company end of December 2026?",
 "event_slug": "3rd-largest-company-end-of-december-2026",
 "fav0": 74.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will Alphabet be the third-largest company in the world by market cap on December 31?",
 "gekauft": {
 "2-5d:3": "2026-12-28 17:43",
@@ -1826,5 +1826,44 @@
 "kategorie": "Elections",
 "seite": "ja",
 "start": "2026-12-29 15:30"
+},
+"8092587": {
+"antwort": "$25M+",
+"enddatum": "2027-01-03T12:00",
+"event": "\"Dune: Part Three\" 3rd Weekend Box Office?",
+"event_slug": "dune-part-three-3rd-weekend-box-office",
+"fav0": 67.0,
+"fertig": false,
+"frage": "Will \"Dune: Part Three\" gross at least $25M on its 3rd weekend?",
+"gekauft": {},
+"kategorie": "Box Office",
+"seite": "ja",
+"start": "2026-12-31 23:56"
+},
+"8157439": {
+"antwort": "January 4",
+"enddatum": "2027-01-05T04:59",
+"event": "Next general-purpose Gemini model released by...?",
+"event_slug": "next-general-purpose-gemini-model-released-by-20261219",
+"fav0": 66.7,
+"fertig": false,
+"frage": "Next general-purpose Gemini model released by January 4, 2027?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "nein",
+"start": "2026-12-31 23:56"
+},
+"8165524": {
+"antwort": "January 2, 2027",
+"enddatum": "2027-01-03T04:59",
+"event": "US-Iran effective ceasefire continues through...?",
+"event_slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261231",
+"fav0": 67.0,
+"fertig": false,
+"frage": "US x Iran effective ceasefire continues through January 2, 2027?",
+"gekauft": {},
+"kategorie": "Iran",
+"seite": "nein",
+"start": "2026-12-31 23:56"
 }
 }
