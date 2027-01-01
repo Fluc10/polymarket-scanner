@@ -31,7 +31,7 @@
 "event": "What will Hyperliquid HIP-3 open interest reach in 2026?",
 "event_slug": "what-will-hyperliquid-hip-3-open-interest-reach-2026",
 "fav0": 73.4,
-"fertig": false,
+"fertig": true,
 "frage": "Will Hyperliquid HIP-3 open interest hit $5B in 2026?",
 "gekauft": {},
 "kategorie": "Crypto",
@@ -299,6 +299,8 @@
 "fertig": false,
 "frage": "Will the Pittsburgh Steelers win more than 8.5 games in the 2026 NFL Regular Season?",
 "gekauft": {
+"2-5d:3": "2027-01-01 16:39",
+"2-5d:5": "2027-01-01 16:39",
 "24h:2": "2026-12-30 14:18",
 "24h:3": "2026-12-30 14:18",
 "24h:5": "2026-12-30 14:18"
@@ -1623,6 +1625,23 @@
 "seite": "ja",
 "start": "2026-12-22 20:37"
 },
+"7911507": {
+"antwort": "6.4%",
+"enddatum": "2027-01-08T13:30",
+"event": "December 2026 Unemployment Rate - Canada",
+"event_slug": "december-unemployment-rate-canada",
+"fav0": 72.0,
+"fertig": false,
+"frage": "Will Canada’s December 2026 unemployment rate be 6.4%?",
+"gekauft": {
+"24h:2": "2027-01-01 16:39",
+"24h:3": "2027-01-01 16:39",
+"24h:5": "2027-01-01 16:39"
+},
+"kategorie": "jobs",
+"seite": "nein",
+"start": "2027-01-01 15:27"
+},
 "7928724": {
 "antwort": "37.5–37.9",
 "enddatum": "2026-12-26T04:59",
@@ -1728,6 +1747,8 @@
 "fertig": false,
 "frage": "Will Jensen Huang say \"AI\" or \"Artificial Intelligence\" 30+ times during his CES 2027 keynote?",
 "gekauft": {
+"2-5d:1": "2027-01-01 16:39",
+"2-5d:2": "2027-01-01 16:39",
 "2-5d:3": "2027-01-01 08:12",
 "2-5d:5": "2027-01-01 08:12",
 "24h:1": "2026-12-31 02:37",
@@ -1802,6 +1823,21 @@
 "seite": "ja",
 "start": "2026-12-26 19:11"
 },
+"8030092": {
+"antwort": "0.0%",
+"enddatum": "2027-01-08T01:30",
+"event": "December Inflation China - Monthly",
+"event_slug": "december-inflation-china-monthly-2026",
+"fav0": 70.0,
+"fertig": false,
+"frage": "Will China's monthly inflation increase by 0.0% in December?",
+"gekauft": {
+"24h:5": "2027-01-01 16:39"
+},
+"kategorie": "CPI",
+"seite": "nein",
+"start": "2027-01-01 15:27"
+},
 "8091553": {
 "antwort": "66-68%",
 "enddatum": "2027-01-01T17:00",
@@ -1871,5 +1907,38 @@
 "kategorie": "Iran",
 "seite": "nein",
 "start": "2026-12-31 23:56"
+},
+"8165525": {
+"antwort": "January 3, 2027",
+"enddatum": "2027-01-04T04:59",
+"event": "US-Iran effective ceasefire continues through...?",
+"event_slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261231",
+"fav0": 72.5,
+"fertig": false,
+"frage": "US x Iran effective ceasefire continues through January 3, 2027?",
+"gekauft": {
+"2-5d:2": "2027-01-01 16:39",
+"2-5d:3": "2027-01-01 16:39",
+"2-5d:5": "2027-01-01 16:39",
+"24h:2": "2027-01-01 16:39",
+"24h:3": "2027-01-01 16:39",
+"24h:5": "2027-01-01 16:39"
+},
+"kategorie": "Iran",
+"seite": "ja",
+"start": "2027-01-01 15:27"
+},
+"8165526": {
+"antwort": "January 4, 2027",
+"enddatum": "2027-01-05T04:59",
+"event": "US-Iran effective ceasefire continues through...?",
+"event_slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261231",
+"fav0": 66.5,
+"fertig": false,
+"frage": "US x Iran effective ceasefire continues through January 4, 2027?",
+"gekauft": {},
+"kategorie": "Iran",
+"seite": "ja",
+"start": "2027-01-01 15:27"
 }
 }
