@@ -945,7 +945,7 @@
 "event_ticker": "KXBRENTMON-26DEC3117",
 "fav0": 72.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the brent crude oil close price be above 85.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:5": "2026-12-29 21:23",
@@ -963,7 +963,7 @@
 "event_ticker": "KXBRENTMON-26DEC3117",
 "fav0": 71.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the brent crude oil close price be above 89.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:2": "2026-12-27 18:58",
@@ -1005,7 +1005,7 @@
 "event_ticker": "KXBRENTW-26DEC3117",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the brent crude oil close price be above 89.99 USD/Bbl on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-26 23:48",
@@ -1399,7 +1399,7 @@
 "event_ticker": "KXGOLDDIRY-26DEC31H1700",
 "fav0": 68.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the price of Gold be above 3500 on December 31, 2026 at 05:00 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-29 21:23",
@@ -1422,7 +1422,7 @@
 "event_ticker": "KXGOLDDIRY-26DEC31H1700",
 "fav0": 72.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the price of Gold be above 3600 on December 31, 2026 at 05:00 PM EST?",
 "gekauft": {
 "2-5d:2": "2026-12-27 13:41",
@@ -1444,7 +1444,7 @@
 "event_ticker": "KXGOLDDIRY-26DEC31H1700",
 "fav0": 68.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the price of Gold be above 3700 on December 31, 2026 at 05:00 PM EST?",
 "gekauft": {
 "2-5d:2": "2026-12-27 22:59",
@@ -1479,7 +1479,7 @@
 "event_ticker": "KXGOLDMON-26DEC3117",
 "fav0": 69.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the gold close price be above 3686.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:3": "2026-12-27 18:58",
@@ -1587,7 +1587,7 @@
 "event_ticker": "KXGOLDW-26DEC3117",
 "fav0": 75.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the gold close price be above 3498.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:2": "2026-12-29 21:23",
@@ -1609,7 +1609,7 @@
 "event_ticker": "KXGOLDW-26DEC3117",
 "fav0": 73.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the gold close price be above 3538.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-28 11:56",
@@ -1632,7 +1632,7 @@
 "event_ticker": "KXGOLDW-26DEC3117",
 "fav0": 68.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the gold close price be above 3558.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:3": "2026-12-29 13:45",
@@ -1651,7 +1651,7 @@
 "event_ticker": "KXGOLDW-26DEC3117",
 "fav0": 70.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the gold close price be above 3598.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-26 23:48",
@@ -1674,7 +1674,7 @@
 "event_ticker": "KXGOLDW-26DEC3117",
 "fav0": 69.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the gold close price be above 3698.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-27 18:58",
@@ -2163,7 +2163,7 @@
 "event_ticker": "KXNATGASMON-26DEC3117",
 "fav0": 71.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the natural gas close price be above 2.899 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:2": "2026-12-27 13:41",
@@ -2184,7 +2184,7 @@
 "event_ticker": "KXNATGASMON-26DEC3117",
 "fav0": 69.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the natural gas close price be above 3.199 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "24h:5": "2026-12-25 06:33"
@@ -2200,7 +2200,7 @@
 "event_ticker": "KXNATGASW-26DEC3117",
 "fav0": 65.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the natural gas close price be above 2.799 USD/MMBtu on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-28 22:46",
@@ -2299,7 +2299,16 @@
 "fee_mult": 1.0,
 "fertig": false,
 "frage": "Will Give Me Some Sugah be #2 Global Netflix Movie on Jan 4, 2027?",
-"gekauft": {},
+"gekauft": {
+"2-5d:1": "2027-01-01 02:55",
+"2-5d:2": "2027-01-01 02:55",
+"2-5d:3": "2027-01-01 02:55",
+"2-5d:5": "2027-01-01 02:55",
+"24h:1": "2027-01-01 02:55",
+"24h:2": "2027-01-01 02:55",
+"24h:3": "2027-01-01 02:55",
+"24h:5": "2027-01-01 02:55"
+},
 "kategorie": "Entertainment",
 "schliesst": "2027-01-05T04:59",
 "seite": "nein",
@@ -2392,6 +2401,20 @@
 "schliesst": "2026-12-29T04:59",
 "seite": "nein",
 "start": "2026-12-24 03:30"
+},
+"KXNETFLIXRANKSHOWRUNNERUP-27JAN04-TWI": {
+"antwort": "The Twin: Limited Series",
+"event": "#2 US Netflix Show this week?",
+"event_ticker": "KXNETFLIXRANKSHOWRUNNERUP-27JAN04",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will The Twin: Limited Series be #2 US Netflix Show on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-05T04:59",
+"seite": "nein",
+"start": "2027-01-01 02:55"
 },
 "KXNETFLIXTOPVIEWSMOVIE-26DEC21-30": {
 "antwort": "At least 30 million",
@@ -3217,7 +3240,7 @@
 "event_ticker": "KXSILVERMON-26DEC3117",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the silver close price be above 40.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {},
 "kategorie": "Commodities",
@@ -3231,7 +3254,7 @@
 "event_ticker": "KXSILVERMON-26DEC3117",
 "fav0": 74.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the silver close price be above 43.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:2": "2026-12-26 23:48",
@@ -3274,7 +3297,7 @@
 "event_ticker": "KXSILVERW-26DEC3117",
 "fav0": 73.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Will the silver close price be above 42.99 USD/t.oz on December 31, 2026 at 5:00 PM EST?",
 "gekauft": {
 "2-5d:1": "2026-12-28 02:58",
@@ -3668,7 +3691,9 @@
 "fertig": false,
 "frage": "Will Last Christmas be #1 on the Billboard Hot 100 during the week of Jan 9, 2027",
 "gekauft": {
+"2-5d:3": "2027-01-01 02:55",
 "2-5d:5": "2026-12-31 21:59",
+"24h:3": "2027-01-01 02:55",
 "24h:5": "2026-12-31 21:59"
 },
 "kategorie": "Entertainment",
@@ -4028,7 +4053,7 @@
 "event_ticker": "KXTTFMON-31DEC261659",
 "fav0": 66.0,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Dutch TTF gas above $76.000 on Dec 31 at 4:59:59 PM EST?",
 "gekauft": {},
 "kategorie": "Commodities",
@@ -4042,7 +4067,7 @@
 "event_ticker": "KXTTFMON-31DEC261659",
 "fav0": 73.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "Dutch TTF gas above $80.000 on Dec 31 at 4:59:59 PM EST?",
 "gekauft": {},
 "kategorie": "Commodities",
@@ -4227,6 +4252,20 @@
 "schliesst": "2027-01-04T15:00",
 "seite": "nein",
 "start": "2026-12-30 17:49"
+},
+"KXYTVIEWSHIGH-KAT27JAN-25.0M": {
+"antwort": "Above 25M",
+"event": "KATSEYE: Highest daily view count (December 2026)",
+"event_ticker": "KXYTVIEWSHIGH-KAT27JAN",
+"fav0": 70.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will KATSEYE have above 25M daily views at any point during December 2026?",
+"gekauft": {},
+"kategorie": "Entertainment",
+"schliesst": "2027-01-04T15:00",
+"seite": "ja",
+"start": "2027-01-01 02:55"
 },
 "KXYTVIEWSHIGH-OLI27JAN-11.0M": {
 "antwort": "Above 11M",
