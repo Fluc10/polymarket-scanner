@@ -774,7 +774,7 @@ def nachtrag(res, now):
     ms = {k: m for k, m in et.fetch_markets(list(res)).items() if not m.get("closed")}
     ev = lambda m: (m.get("events") or [{}])[0]
     paper.signale([(paper.NEU, m, ev(m), {"ArAIstotle": res[k].get("einschaetzung_prozent")})
-                   for k, m in ms.items()], now)
+                   for k, m in ms.items()], datetime.now(timezone.utc))
     return [paper.markt_meldung(ev(m).get("slug"), paper.frage_von(m, ev(m)), paper.ja_preis(m),
                                 {"ArAIstotle": res[k].get("einschaetzung_prozent")})
             for k, m in ms.items() if paper.ja_preis(m) is not None]
@@ -845,7 +845,7 @@ def main():
     log_markets(fresh, now)
     trades = {}
     try:
-        trades = paper.signale([(paper.NEU, e["markets"][0], e["_event"], probs_of(e)) for e in fresh], now)
+        trades = paper.signale([(paper.NEU, e["markets"][0], e["_event"], probs_of(e)) for e in fresh], datetime.now(timezone.utc))
     except Exception as ex:
         print("Paper-Trade-Fehler:", ex)
 

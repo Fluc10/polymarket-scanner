@@ -14,8 +14,16 @@ Fuer jede Einschaetzung von ArAIstotle, Exa und Exa Pro - je Tool getrennt:
 
 Taker-Gebuehr (Schaetzung wie in endgame_sim.py) zaehlt bei Sofortkauf und Stop-Loss; wartende
 Limit-Orders sind gebuehrenfrei.
-Einsatz PAPER_EINSATZ (10 $) je Signal. Geprueft wird bei jedem Lauf gegen das echte Orderbuch;
-was zwischen zwei Laeufen kurz erreicht wurde, zaehlt nicht (eher zu vorsichtig gerechnet).
+Einsatz PAPER_EINSATZ (10 $) je Signal. Geprueft wird bei jedem Lauf gegen das echte Orderbuch und
+gegen jeden echten Trade seit dem letzten Lauf. Eine wartende Order gilt als ausgefuehrt, wenn genug
+Anteile zu einem BESSEREN Preis als dem Limit gehandelt wurden (Kauf: darunter, Verkauf: darueber) -
+dann waere unsere Order vorher dran gewesen. Trades genau zum Limit zaehlen nicht als Kauf, weil andere
+Orders zuerst dran gewesen sein koennten; "beruehrt" haelt fest, wann das Limit zum ersten Mal erreicht war.
+
+Preisverlauf: data/signal_verlauf_JJJJ-MM.csv, je Markt mit Signal eine Zeile pro Stunde (Ja-Seite):
+ja_prozent = Preis, ja_tief / ja_hoch = niedrigster / hoechster echter Trade, anteile, trades.
+Damit laesst sich jede Limit-Order nachrechnen: Ja-Order erreicht, wenn ja_tief <= Limit,
+Nein-Order, wenn ja_hoch >= 100 - Limit. Laeuft mindestens VERLAUF_TAGE und solange ein Trade offen ist.
 
 Datei: data/paper_trades.csv (eine Zeile je Tool und Markt) · Google Sheet: Blatt "Paper-Trades"
 Start: python paper.py (Schritt im Workflow "Neue Maerkte")
@@ -47,8 +55,11 @@ NEU, ENDSPURT = "neu", "endspurt"
 FIELDS = ["id", "erstellt", "quelle", "tool", "market_id", "frage", "event_slug", "enddatum", "seite",
           "schaetzung", "markt", "hoechstpreis", "ziel", "status", "kauf_zeit", "kaufpreis", "anteile",
           "einsatz", "gebuehr", "stop", "stop_zeit", "verkauf_zeit", "verkaufspreis", "gewinn", "preis_jetzt",
-          "geprueft"]
+          "geprueft", "beruehrt", "menge", "trades_bis"]
 OFFEN, GEKAUFT = "order offen", "gekauft"
+VERLAUF_TAGE = et.env_float("PAPER_VERLAUF_TAGE", 14)
+VERLAUF_FIELDS = ["stunde", "market_id", "ja_prozent", "ja_tief", "ja_hoch", "anteile", "trades"]
+PUFFER = 300                                 # Sekunden, bis neue Trades sicher in der Schnittstelle stehen
 STATUS_ENDE = {"nicht gekauft", "ziel erreicht", "stop-loss", "aufgelöst"}
 
 
@@ -57,7 +68,7 @@ def num(v):
 
 
 def load():
-    return et.read_csv(FILE)
+    return [{k: r.get(k) or "" for k in FIELDS} for r in et.read_csv(FILE)]   # aeltere Dateien: neue Spalten leer
 
 
 def save(rows):
@@ -203,6 +214,7 @@ TABELLEN_CSS = (".p{font-size:17px} .plus{color:#0a7a3d} .minus{color:#c22} "
 
 def signale(eintraege, now):
     """Legt Paper-Trades an. eintraege: Liste (quelle, markt, event, {tool: Ja-% oder None}).
+    now: Zeitpunkt NACH der Analyse, vorher haette es die Order nicht geben koennen.
     Je Quelle, Tool und Markt nur einmal. Rueckgabe: {(market_id, tool): trade}."""
     rows = load()
     ids = {r["id"] for r in rows}
@@ -276,6 +288,85 @@ def endwert(m, seite):
     return v if seite == "ja" else 100 - v
 
 
+def bis_trade(t, trades, ab, bis, treffer, bedarf):
+    """Zaehlt Trades im Zeitraum (ab, bis], die `treffer` erfuellen, in t["menge"] weiter.
+    Rueckgabe: Zeitpunkt, an dem `bedarf` Anteile erreicht sind, sonst None."""
+    menge = num(t["menge"]) or 0.0
+    for zeitpunkt, ja, anteile in trades:
+        preis = ja if t["seite"] == "ja" else 100 - ja
+        if ab < zeitpunkt <= bis and treffer(preis):
+            menge += anteile
+            if menge >= bedarf - 1e-6:
+                t["menge"] = ""
+                return datetime.fromtimestamp(zeitpunkt, timezone.utc)
+    t["menge"] = round(menge, 2) if menge else ""
+    return None
+
+
+def trades_pruefen(t, trades, now):
+    """Echte Trades seit der letzten Pruefung auswerten. Rueckgabe: Liste der Ereignisse."""
+    ereignisse = []
+    bis = now.timestamp() - PUFFER
+    ab = (zeit(t["trades_bis"]) or zeit(t["erstellt"])).timestamp()
+    if t["status"] == OFFEN:
+        limit = num(t["hoechstpreis"])
+        ende = min(bis, (zeit(t["erstellt"]) + timedelta(hours=ORDER_STUNDEN)).timestamp())
+        if not t["beruehrt"]:
+            for zeitpunkt, ja, _ in trades:
+                if ab < zeitpunkt <= ende and (ja if t["seite"] == "ja" else 100 - ja) <= limit + 1e-6:
+                    t["beruehrt"] = iso(datetime.fromtimestamp(zeitpunkt, timezone.utc))
+                    break
+        wann = bis_trade(t, trades, ab, ende, lambda p: p < limit - 1e-6, EINSATZ / (limit / 100))
+        if wann:
+            kaufen(t, limit, wann)
+            ereignisse.append(f"🛒 gekauft für {c(limit)} ¢ ({wann:%d.%m. %H:%M} UTC)")
+    if t["status"] == GEKAUFT and t["quelle"] == NEU:
+        ziel = num(t["ziel"])
+        wann = bis_trade(t, trades, max(ab, zeit(t["kauf_zeit"]).timestamp()), bis,
+                         lambda p: p > ziel + 1e-6, num(t["anteile"]))
+        if wann:
+            beenden(t, "ziel erreicht", ziel, wann)
+            ereignisse.append(f"🎯 Ziel {c(ziel)} ¢ erreicht, {num(t['gewinn']):+.2f} $")
+    t["trades_bis"] = iso(datetime.fromtimestamp(bis, timezone.utc))
+    return ereignisse
+
+
+def verlauf_dateien(now):
+    vor = now.replace(day=1) - timedelta(days=1)
+    return [os.path.join("data", f"signal_verlauf_{d:%Y-%m}.csv") for d in (vor, now)]
+
+
+def verlauf_stand(now):
+    """{market_id: letzte gespeicherte Stunde (unix)}"""
+    stand = {}
+    for f in verlauf_dateien(now):
+        for x in et.read_csv(f):
+            h = zeit(x["stunde"]).timestamp()
+            stand[x["market_id"]] = max(h, stand.get(x["market_id"], 0))
+    return stand
+
+
+def verlauf_zeilen(m, trades, ab, now):
+    """Abgeschlossene Stunden ab `ab` (unix, volle Stunde) fuer einen Markt."""
+    ende = int((now.timestamp() - PUFFER) // 3600) * 3600
+    if ab >= ende:
+        return []
+    preise = {t // 3600 * 3600: p for t, p in orderbook.price_history(
+        m, datetime.fromtimestamp(ab, timezone.utc), (ende - ab) / 3600)}
+    je_stunde = {}
+    for t, ja, n in trades:
+        je_stunde.setdefault(t // 3600 * 3600, []).append((ja, n))
+    rows = []
+    for h in range(int(ab), ende, 3600):
+        x = je_stunde.get(h, [])
+        rows.append({"stunde": datetime.fromtimestamp(h, timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                     "market_id": str(m.get("id")),
+                     "ja_prozent": round(preise[h] * 100, 1) if h in preise else "",
+                     "ja_tief": min(p for p, _ in x) if x else "", "ja_hoch": max(p for p, _ in x) if x else "",
+                     "anteile": round(sum(n for _, n in x), 1) if x else "", "trades": len(x) or ""})
+    return rows
+
+
 def schritt(t, m, books, now):
     """Ein Pruefschritt fuer einen laufenden Trade. Rueckgabe: Ereignis-Text oder ''."""
     seite = t["seite"]
@@ -288,12 +379,13 @@ def schritt(t, m, books, now):
     ende = endwert(m, seite)
 
     if t["status"] == OFFEN:
-        alt = now - zeit(t["erstellt"])
+        alt = now - timedelta(seconds=PUFFER) - zeit(t["erstellt"])
         if alt >= timedelta(hours=ORDER_STUNDEN) or (m or {}).get("closed"):
             t["status"] = "nicht gekauft"
             return "🗑 Order löschen, nicht gekauft"
         limit = num(t["hoechstpreis"])
-        if kauf_sofort(asks, limit, EINSATZ) is not None:
+        if (now - zeit(t["erstellt"]) < timedelta(hours=ORDER_STUNDEN)
+                and kauf_sofort(asks, limit, EINSATZ) is not None):
             kaufen(t, limit, now)                 # wartende Order wird zum eigenen Limit bedient
             return f"🛒 gekauft für {c(limit)} ¢"
         return ""
@@ -326,23 +418,51 @@ def schritt(t, m, books, now):
 def update(now):
     rows = load()
     offen = [t for t in rows if t["status"] not in STATUS_ENDE]
-    if not offen:
+    frisch = [t for t in rows if now - zeit(t["erstellt"]) < timedelta(days=VERLAUF_TAGE)]
+    if not offen and not frisch:
         print("Paper-Trades: nichts offen")
         return rows, []
-    markets = et.fetch_markets({t["market_id"] for t in offen})
-    live = [m for m in markets.values() if not m.get("closed")]
+    markets = et.fetch_markets({t["market_id"] for t in offen + frisch})
+    offen_ids = {t["market_id"] for t in offen}
+    live = [m for k, m in markets.items() if k in offen_ids and not m.get("closed")]
+
+    # Ab wann je Markt Trades gebraucht werden: letzte Pruefung bzw. letzte gespeicherte Stunde
+    stand = verlauf_stand(now)
+    start, ab_stunde = {}, {}
+    for t in offen + frisch:
+        k = t["market_id"]
+        erste = zeit(t["erstellt"]).timestamp() // 3600 * 3600
+        ab_stunde[k] = stand[k] + 3600 if k in stand else min(erste, ab_stunde.get(k, erste))
+        ab = ab_stunde[k]
+        if t["status"] not in STATUS_ENDE:
+            ab = min(ab, (zeit(t["trades_bis"]) or zeit(t["erstellt"])).timestamp())
+        start[k] = min(ab, start.get(k, ab))
     with ThreadPoolExecutor(max_workers=6) as pool:
         books = dict(zip((str(m.get("id")) for m in live), pool.map(orderbook.books_of, live)))
+        alle = dict(zip(markets, pool.map(lambda k: orderbook.trades_since(markets[k], start[k] - 1), markets)))
+        teile = list(pool.map(lambda k: [] if alle[k] is None else
+                              verlauf_zeilen(markets[k], alle[k], ab_stunde[k], now), markets))
+    for datei in verlauf_dateien(now):
+        monat = datei[-11:-4]
+        neu = [x for teil in teile for x in teil if x["stunde"][:7] == monat]
+        if neu:
+            orderbook.csv_append(datei, VERLAUF_FIELDS, neu)
+
     ereignisse = []
     for t in offen:
-        m = markets.get(t["market_id"])
+        k = t["market_id"]
+        m = markets.get(k)
         if not m:
             continue
-        text = schritt(t, m, books.get(t["market_id"]), now)
-        if text:
-            ereignisse.append((t, text))
+        if alle[k] is None:                       # ohne Trades nichts entscheiden, naechster Lauf holt es nach
+            continue
+        texte = trades_pruefen(t, alle[k], now)
+        if t["status"] not in STATUS_ENDE:
+            texte.append(schritt(t, m, books.get(k), now))
+        ereignisse += [(t, x) for x in texte if x]
     save(rows)
-    print(f"Paper-Trades: {len(offen)} geprüft, {len(ereignisse)} Ereignisse")
+    print(f"Paper-Trades: {len(offen)} geprüft, {len(ereignisse)} Ereignisse, "
+          f"{sum(map(len, teile))} Stunden Preisverlauf für {len(markets)} Märkte")
     return rows, ereignisse
 
 
@@ -378,17 +498,18 @@ def sheet_tabs(rows):
     rs = sorted(rows, key=lambda t: t["erstellt"], reverse=True)
     liste = {"title": "Paper-Trades",
              "header": ["Erstellt (UTC)", "Bereich", "Tool", "Frage", "Seite", "Schätzung %", "Markt ¢",
-                        "Höchstpreis ¢", "Verkauf bei ¢", "Status", "Kaufpreis ¢", "Preis jetzt ¢", "Stop ¢",
+                        "Höchstpreis ¢", "Verkauf bei ¢", "Status", "Limit erreicht (UTC)", "Kaufpreis ¢", "Preis jetzt ¢", "Stop ¢",
                         "Verkaufspreis ¢", "Gewinn $"],
              "rows": [[t["erstellt"][:16].replace("T", " "), "Endspurt" if t["quelle"] == ENDSPURT else "Neu",
                        t["tool"], t["frage"], seite_text(t["seite"]), num(t["schaetzung"]), num(t["markt"]),
                        num(t["hoechstpreis"]), num(t["ziel"]) if t["ziel"] else "bis Ende", t["status"],
+                       (t["beruehrt"] or t["kauf_zeit"])[:16].replace("T", " "),
                        num(t["kaufpreis"]), num(t["preis_jetzt"]), num(t["stop"]), num(t["verkaufspreis"]),
                        num(t["gewinn"])] for t in rs],
              "links": [f"https://polymarket.com/event/{t['event_slug']}" if t["event_slug"] else "" for t in rs],
-             "link_col": 3, "widths": [16, 10, 11, 60, 7, 11, 9, 12, 12, 14, 11, 12, 8, 14, 10],
-             "num_cols": {5: "0.0", 6: "0.0", 7: "0.0", 10: "0.0", 11: "0.0", 12: "0.0", 13: "0.0",
-                          14: "+0.00;-0.00;0.00"}, "posneg_cols": [14]}
+             "link_col": 3, "widths": [16, 10, 11, 60, 7, 11, 9, 12, 12, 14, 16, 11, 12, 8, 14, 10],
+             "num_cols": {5: "0.0", 6: "0.0", 7: "0.0", 11: "0.0", 12: "0.0", 13: "0.0", 14: "0.0",
+                          15: "+0.00;-0.00;0.00"}, "posneg_cols": [15]}
     return [stats, liste]
 
 

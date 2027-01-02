@@ -77,6 +77,42 @@ def price_history(m, start, stunden):
     return []
 
 
+def trades_since(m, seit, tries=3):
+    """Alle echten Trades eines Gamma-Markts nach `seit` (unix), aelteste zuerst: Liste (zeit, ja_preis ¢, anteile).
+    Nein-Trades sind in den Ja-Preis umgerechnet (Nein 60 ¢ = Ja 40 ¢). None, wenn die Abfrage scheitert."""
+    if not m.get("conditionId"):
+        return None
+    out, cursor = [], None
+    while True:
+        params = {"condition": m["conditionId"], "limit": 1000}
+        if cursor:
+            params["cursor"] = cursor
+        data = None
+        for i in range(tries):
+            try:
+                r = requests.get(f"{DATA}/v2/trades", params=params, timeout=20)
+                if r.status_code == 200:
+                    data = r.json()
+                    break
+                if r.status_code not in (429, 500, 502, 503, 504):
+                    print("trades:", r.status_code, r.text[:150])
+                    return None
+            except (requests.RequestException, ValueError):
+                pass
+            time.sleep(2 * (i + 1))
+        if data is None:
+            return None
+        page = data.get("data") or []
+        for x in page:
+            if x["outcome_index"] in (0, 1) and x["timestamp"] > seit:
+                p = float(x["price"]) * 100
+                out.append((int(x["timestamp"]), round(p if x["outcome_index"] == 0 else 100 - p, 2),
+                            float(x["size"])))
+        cursor = (data.get("pagination") or {}).get("next_cursor")
+        if not cursor or not page or page[-1]["timestamp"] <= seit:     # neueste zuerst
+            return sorted(out)
+
+
 def walk(asks, usd=None, window=None):
     """Kauf ueber die Ask-Stufen innerhalb von `window` Cent ueber dem besten Ask.
     Rueckgabe: dict(avg Cent, gefuellt $, anteile, voll True/False) oder None."""

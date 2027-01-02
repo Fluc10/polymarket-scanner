@@ -949,7 +949,7 @@ def main():
     eintraege += [(paper.ENDSPURT, m, (m.get("events") or [{}])[0],
                    {"ArAIstotle": a.get("einschaetzung_prozent")}) for m, a in ara_late.values()]
     try:
-        paper.signale(eintraege, now)
+        paper.signale(eintraege, datetime.now(timezone.utc))
         paper.sync_sheet(paper.load())
     except Exception as ex:
         print("Paper-Trade-Fehler:", ex)
