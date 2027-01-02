@@ -75,7 +75,7 @@ def collect_trades(log, fs_log, eg_log=()):
         if book["einstieg_ja"] is None and book["einstieg_nein"] is None:
             continue
         sources.append(("FutureSearch", x, et.num(x.get("fs_prozent")), book, x.get("geprueft_am", "")))
-    for x in eg_log:  # Endspurt-Scanner: Maerkte 2-7 Tage vor Ablauf
+    for x in eg_log:  # Endspurt-Scanner: Maerkte 2-10 Tage vor Ablauf
         book = {k: et.num(x.get(k)) for k in BOOK_KEYS}
         if book["einstieg_ja"] is None and book["einstieg_nein"] is None:
             continue
@@ -273,7 +273,7 @@ def build_tables(trades, board, curve_rows, now):
         "Edge = Wahrscheinlichkeit des Tools für die gekaufte Seite minus echter Durchschnitts-Einstiegspreis aus dem Orderbuch (in Cent).",
         f"Füllung: Es werden nur Orderbuch-Stufen bis {orderbook.FILL_WINDOW:.0f} ¢ über dem besten Ask genutzt. Ist dort weniger als {T} Liquidität, wird nur der gefüllte Betrag gehandelt (Ø Füllung).",
         "Exa, Exa Pro und ArAIstotle bewerten jeden neuen Markt, FutureSearch nur die 2 Märkte mit dem größten Exa-Delta pro Tag. "
-        "„Endspurt“ = eigene Strategie: Märkte 2–7 Tage vor Ablauf (Ja 15–85 %), geprüft auf schon feststehende, noch nicht eingepreiste Ergebnisse. "
+        "„Endspurt“ = eigene Strategie: Märkte 2–10 Tage vor Ablauf (Ja 10–90 %, bis 01.01.2027: 2–7 Tage, 15–85 %), geprüft auf schon feststehende, noch nicht eingepreiste Ergebnisse. "
         "Deshalb sind Rendite % und Trefferquote fairer zum Vergleichen als Gesamt $; die Kopf-an-Kopf-Tabelle zeigt nur gemeinsame Märkte.",
         "Gewinnkurve: siehe Diagramm unten und Blatt „Competition Verlauf“.",
     ]:

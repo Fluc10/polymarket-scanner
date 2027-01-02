@@ -4,7 +4,10 @@ Endspurt-Scanner fuer Polymarket.
 Sucht Maerkte, die in ENDGAME_MIN_DAYS bis ENDGAME_MAX_DAYS Tagen ablaufen, deren Ja-Preis
 zwischen ENDGAME_P_LOW und ENDGAME_P_HIGH Prozent liegt (10-90 %) und die noch nicht aufgeloest
 oder von UMA vorgeschlagen sind. Ab 02.01.2027 nur noch Firmen & Technik (themen.py), alle Antworten
-je Event, kein Filter fuer Spread.
+je Event. Kein Volumenfilter, dafuer das Orderbuch: auf beiden Seiten (Ja und Nein) muessen
+ENDGAME_MIN_TIEFE (100) $ bis 3 ¢ ueber dem besten Preis kaufbar sein, Spread hoechstens 5 ¢.
+Laeuft etwa stuendlich; bewertet wird ein Markt einmal, sobald er kaufbar ist. Hat ihn der
+Neue-Maerkte-Scanner schon bewertet, gilt dessen Regel und er wird hier uebersprungen.
 Handelsregel (paper.py): Limit-Order 5 ¢ unter ArAIstotle bzw. 10 ¢ unter Exa / Exa Pro, nach 48 h
 ohne Kauf loeschen, sonst bis zum Ende halten. Laeuft als Paper-Trade mit 10 $ je Tool mit.
 
@@ -24,7 +27,7 @@ Dateien (vom Workflow committed):
   data/endgame_prices.csv    - Tagespreise je Markt mit Tagen bis Ablauf
   data/endgame_results.csv   - Ergebnisse nach Ablauf
   data/endgame_log.csv       - Exa-Analysen inkl. Orderbuch und Edge
-  data/endgame_books_JJJJ-MM.csv - volles Orderbuch aller offenen Maerkte bei jedem Lauf (ab 07.12.2026):
+  data/endgame_books_JJJJ-MM.csv - volles Orderbuch aller offenen Maerkte, hoechstens alle 5 h (ab 07.12.2026):
                                je Markt eine Zeile fuer Ja und eine fuer Nein. Preise in Cent, Mengen in $.
                                ask_usd_Xct  = so viel $ kann man bis best Ask + X ¢ kaufen
                                avg_kauf_N   = Durchschnittspreis fuer einen Kauf von N $ (leer = Buch reicht nicht)
@@ -67,8 +70,10 @@ ARA_FIELDS = ["erfasst_am", "market_id", "event", "frage", "antwort", "enddatum"
 EXA_API_KEY = os.environ.get("EXA_API_KEY", "")
 env = et.env_float
 MIN_DAYS = env("ENDGAME_MIN_DAYS", 2)
-MAX_DAYS = env("ENDGAME_MAX_DAYS", 7)
-MIN_VOLUME = env("ENDGAME_MIN_VOLUME", 2000)
+MAX_DAYS = env("ENDGAME_MAX_DAYS", 10)
+MIN_TIEFE = env("ENDGAME_MIN_TIEFE", 100)           # $ je Seite (Ja und Nein), sofort kaufbar ...
+TIEFE_CENT = env("ENDGAME_TIEFE_CENT", 3)           # ... bis best Ask + X ¢
+MAX_SPREAD = env("ENDGAME_MAX_SPREAD", 5)           # Spread in ¢
 P_LOW = env("ENDGAME_P_LOW", 10)
 P_HIGH = env("ENDGAME_P_HIGH", 90)
 EXA_MAX = int(env("ENDGAME_EXA_MAX", 0))           # Maerkte pro Lauf mit Exa-Pruefung (0 = aus)
@@ -81,6 +86,9 @@ MODEL_MAIN = MODELS[0] if MODELS else "exa"
 MODEL_PRO = MODELS[1] if len(MODELS) > 1 else ""
 ARA_ON = os.environ.get("ENDGAME_ARAISTOTLE", "1").strip() != "0"
 ARA_WAIT = int(env("ENDGAME_ARA_WAIT", 900))
+
+# Ab hier gilt die Handelsregel: jeder Markt wird nur von einem der beiden Scanner bewertet (UTC)
+REGEL_AB = "2027-01-02 11:40"
 
 EXCLUDE_TAGS = {"games", "crypto-prices", "up-or-down", "weather", "hide-from-new", "tweet-markets"}
 GAME_RE = re.compile(r"\bvs\.?\b|\bv\.\s|game \d|map \d|o/u|over/under|spread|handicap|moneyline|"
@@ -103,6 +111,7 @@ PRICE_FIELDS = ["datum", "market_id", "tage_bis_ende", "ja_prozent", "uma_status
 RESULT_FIELDS = ["market_id", "ergebnis", "erkannt_am"]
 # Volles Orderbuch je Lauf: eine Zeile je Markt und Seite (Kauf von Ja- bzw. Nein-Anteilen)
 BOOKS_ON = os.environ.get("ENDGAME_BOOKS", "1") != "0"
+BOOKS_STUNDEN = env("ENDGAME_BOOKS_STUNDEN", 5)     # hoechstens alle X Stunden, sonst wird die Datei zu gross
 BOOK_FIELDS = ["zeit", "market_id", "seite", "tage_bis_ende", "ja_prozent", *orderbook.PROFILE_FIELDS]
 BOOK_KEYS = ["ja_bid", "ja_ask", "nein_bid", "nein_ask", "einstieg_ja", "gefuellt_ja",
              "einstieg_nein", "gefuellt_nein"]
@@ -135,32 +144,36 @@ def get_json(url, params=None, tries=4):
     return None
 
 
-def fetch_window(now):
-    """Offene Maerkte mit Ablauf im Fenster und Mindestvolumen."""
+def fetch_slice(von, bis):
+    """Alle offenen Maerkte mit Ablauf zwischen von und bis."""
     params = {"closed": "false", "limit": 100, "include_tag": "true",
-              "volume_num_min": int(MIN_VOLUME),
-              "end_date_min": (now + timedelta(days=MIN_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ"),
-              "end_date_max": (now + timedelta(days=MAX_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+              "end_date_min": von.strftime("%Y-%m-%dT%H:%M:%SZ"), "end_date_max": bis.strftime("%Y-%m-%dT%H:%M:%SZ")}
     out, cursor = [], None
-    for _ in range(60):
-        p = dict(params, **({"after_cursor": cursor} if cursor else {}))
-        data = get_json(f"{GAMMA}/markets/keyset", p)
+    for _ in range(100):
+        data = get_json(f"{GAMMA}/markets/keyset", dict(params, **({"after_cursor": cursor} if cursor else {})))
         if data is None:
             break
-        page = data if isinstance(data, list) else (data.get("markets") or data.get("data") or [])
+        page = data.get("markets") or []
         out.extend(page)
-        cursor = None if isinstance(data, list) else data.get("next_cursor")
+        cursor = data.get("next_cursor")
         if not cursor or not page:
             return out
-    if out:
-        return out
-    # Fallback: klassische Seitenabfrage
-    for offset in range(0, 3000, 100):
-        page = get_json(f"{GAMMA}/markets", dict(params, offset=offset)) or []
-        out.extend(page)
-        if len(page) < 100:
-            break
+    print(f"Marktliste unvollständig: Ablauf {von:%d.%m. %H:%M} bis {bis:%d.%m. %H:%M}, naechster Lauf holt den Rest nach")
     return out
+
+
+def fetch_window(now):
+    """Offene Maerkte mit Ablauf im Fenster. Ohne Volumenfilter sind das ueber 20.000 (alle Themen),
+    deshalb in Abschnitten von 12 Stunden parallel."""
+    start, ende = now + timedelta(days=MIN_DAYS), now + timedelta(days=MAX_DAYS)
+    teile = []
+    while start < ende:
+        bis = min(start + timedelta(hours=12), ende)
+        teile.append((start, bis))
+        start = bis
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        listen = list(pool.map(lambda x: fetch_slice(*x), teile))
+    return list({str(m.get("id")): m for liste in listen for m in liste}.values())
 
 
 def yes_price(m):
@@ -212,7 +225,21 @@ def days_left(m, now):
     return (t - now).total_seconds() / 86400
 
 
+def kaufbar(books):
+    """Orderbuch-Filter: auf beiden Seiten MIN_TIEFE $ bis best Ask + TIEFE_CENT kaufbar, Spread <= MAX_SPREAD."""
+    if not books:
+        return False
+    (bids, asks), (_, nein_asks) = books
+    if not bids or not asks or not nein_asks or (asks[0][0] - bids[0][0]) * 100 > MAX_SPREAD + 1e-6:
+        return False
+    return all(sum(p * s for p, s in seite if p <= seite[0][0] + TIEFE_CENT / 100 + 1e-9) >= MIN_TIEFE
+               for seite in (asks, nein_asks))
+
+
 def candidates(now):
+    """Firmen-/Technik-Maerkte im Fenster, die jetzt kaufbar sind. Zu duenne Maerkte kommen bei jedem Lauf
+    erneut dran. Was der Neue-Maerkte-Scanner schon bewertet hat, bleibt bei dessen Regel."""
+    bewertet = {x["market_id"] for x in et.read_csv(et.LOG_FILE) if x["erfasst_am"] >= REGEL_AB}
     out = []
     for m in fetch_window(now):
         p = yes_price(m)
@@ -223,10 +250,14 @@ def candidates(now):
             continue
         if not (MIN_DAYS <= d <= MAX_DAYS) or not (P_LOW <= p * 100 <= P_HIGH):
             continue
-        if float(m.get("volumeNum") or m.get("volume") or 0) < MIN_VOLUME or excluded(m) or not themen.passt(m):
+        if excluded(m) or not themen.passt(m) or str(m.get("id")) in bewertet:
             continue
         out.append(m)
-    return out
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        books = list(pool.map(orderbook.books_of, out))
+    gut = [m for m, b in zip(out, books) if kaufbar(b)]
+    print(f"{len(out)} Märkte im Fenster, {len(gut)} davon kaufbar, {sum(b is None for b in books)} ohne Orderbuch")
+    return gut
 
 
 # ---------------------------------------------------------------- Exa
@@ -357,7 +388,7 @@ def needs_check(m, state, now):
 # ---------------------------------------------------------------- Statistik
 
 BUCKETS = [(50, 60), (60, 70), (70, 75), (75, 80), (80, 85), (85, 90), (90, 95), (95, 100.01)]
-DAY_GROUPS = [("6–7 Tage", 5.5, 99), ("4–5 Tage", 3.5, 5.5), ("2–3 Tage", 1.5, 3.5), ("0–1 Tage", -1, 1.5)]
+DAY_GROUPS = [("8–10 Tage", 7.5, 99), ("6–7 Tage", 5.5, 7.5), ("4–5 Tage", 3.5, 5.5), ("2–3 Tage", 1.5, 3.5), ("0–1 Tage", -1, 1.5)]
 
 
 def day_group(d):
@@ -666,6 +697,10 @@ def books_file(now):
 
 
 def record_books(markets_now, open_ids, resolved_ids, now, stamp):
+    alt = et.read_csv(books_file(now))
+    if alt and now - datetime.strptime(alt[-1]["zeit"], "%Y-%m-%d %H:%M").replace(
+            tzinfo=timezone.utc) < timedelta(hours=BOOKS_STUNDEN):
+        return
     ms = []
     for mid in open_ids:
         m = markets_now.get(mid)
@@ -786,7 +821,6 @@ def main():
     stamp = now.strftime("%Y-%m-%d %H:%M")
 
     cands = candidates(now)
-    print(f"{len(cands)} Kandidaten im Fenster")
 
     # 1) Neue Maerkte fuer die Statistik registrieren
     known = {x["market_id"] for x in et.read_csv(MARKETS_FILE)}
@@ -885,7 +919,7 @@ def main():
     if new_results:
         orderbook.csv_append(RESULTS_FILE, RESULT_FIELDS, new_results)
 
-    # 3b) Volles Orderbuch (Ja + Nein) aller offenen beobachteten Maerkte, bei jedem Lauf
+    # 3b) Volles Orderbuch (Ja + Nein) aller offenen beobachteten Maerkte, hoechstens alle BOOKS_STUNDEN
     if BOOKS_ON:
         record_books(markets_now, open_ids, {r["market_id"] for r in new_results}, now, stamp)
 
@@ -983,7 +1017,7 @@ def main():
             et.send(msg)
             msg = kopf + " (Fortsetzung)"
         msg += "\n\n" + b
-    if blocks or head != kopf:                # nichts Neues: keine Nachricht
+    if blocks:                                # nichts Neues: keine Nachricht
         et.send(msg)
     if blocks:
         stamp_l = local.strftime("%Y-%m-%d_%H%M")

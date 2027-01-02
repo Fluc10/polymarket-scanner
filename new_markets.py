@@ -715,6 +715,13 @@ def antworten(e):
     return out
 
 
+def im_endspurt_bewertet():
+    """Antworten, die der Endspurt-Scanner zuerst bewertet hat: dort gilt dessen Regel, keine zweite Bewertung."""
+    import endgame
+    ab = endgame.REGEL_AB.replace(" ", "T")
+    return {k for k, v in endgame.load_state().items() if v["t"] >= ab}
+
+
 def alter_stunden(e, now):
     t = parse_time(e.get("createdAt"))
     return None if t is None else (now - t).total_seconds() / 3600
@@ -813,8 +820,9 @@ def main():
     seen = {k: v for k, v in seen.items() if (parse_time(v) or now) >= keep_after}
     maerkte = {k: v for k, v in maerkte.items() if (parse_time(v) or now) >= keep_after}
 
+    endspurt = im_endspurt_bewertet()
     fresh = [a for e in sorted(events, key=lambda e: e.get("createdAt") or "") if str(e["id"]) not in seen
-             for a in antworten(e) if a["id"] not in maerkte]
+             for a in antworten(e) if a["id"] not in maerkte and a["id"] not in endspurt]
     fresh = fresh[:MAX_PER_RUN]           # aelteste zuerst; der Rest bleibt fuer den naechsten Lauf
     maerkte.update({a["id"]: now.isoformat() for a in fresh})
     state.update({"initialized": True, "seen": seen, "maerkte": maerkte})

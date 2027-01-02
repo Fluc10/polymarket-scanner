@@ -2,11 +2,8 @@ name: Endspurt-Scanner
 
 on:
   schedule:
-    # 4x täglich: 8, 12, 16 und 20 Uhr Wien. Start 7 Minuten vorher, weil GitHub zur vollen Stunde
-    # oft verspätet startet und der Lauf bis zu 15 min auf ArAIstotle wartet.
-    # Winterzeit (UTC+1): 07:53 / 11:53 / 15:53 / 19:53 Wien. Ab Sommerzeit (29.03.2027) eine Stunde
-    # später -> dann auf "53 5,9,13,17 * * *" umstellen.
-    - cron: "53 6,10,14,18 * * *"
+    # Etwa stündlich. Drei Zeiten pro Stunde, weil GitHub viele geplante Läufe auslässt.
+    - cron: "2,22,42 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -47,7 +44,10 @@ jobs:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           GOOGLE_SHEET_ID: ${{ vars.GOOGLE_SHEET_ID }}
           ENDGAME_EXA_MAX: "100"
-          ENDGAME_MIN_VOLUME: "2000"
+          ENDGAME_MIN_DAYS: "2"
+          ENDGAME_MAX_DAYS: "10"
+          ENDGAME_MIN_TIEFE: "100"   # $ auf beiden Seiten, bis 3 ¢ über dem besten Preis
+          ENDGAME_MAX_SPREAD: "5"
           COMP_MIN_EDGE: ${{ vars.COMP_MIN_EDGE || '10' }}
         run: python endgame.py
 
