@@ -592,23 +592,17 @@ def build_html(rows, stamp, exa, ara, trades):
     for r in rows:
         x, a = exa.get(r["id"]) or {}, ara.get(r["id"]) or {}
         url = f"https://polymarket.com/event/{r['slug']}"
-        sp = "" if r["spread"] is None else f"{r['spread']:.0f} ¢"
+        werte = {"ArAIstotle": a.get("ara_prozent"), "Exa": x.get("exa_prozent"), "Exa Pro": x.get("exa_pro_prozent")}
+        je_tool = {t["tool"]: t for t in trades.get(r["id"], [])}
+        tools = "".join(paper.tool_zelle(et.num(v), r["ja"], je_tool.get(tool)) for tool, v in werte.items())
         trs.append(
-            f"<tr><td>{'🆕' if r['neu'] else ''}</td>"
-            f'<td><a href="{escape(url)}" target="_blank">{escape(r["frage"])}</a></td>'
-            f'<td class="n" data-v="{r["tage"]:.2f}">{r["tage"]:.1f}</td>'
-            f'<td class="n" data-v="{r["ja"]:.1f}">{r["ja"]:.0f} %</td>'
-            + paper.regel_zelle(trades.get(r["id"], []))
-            + paper.tool_zelle(et.num(a.get("ara_prozent")), et.num(a.get("markt_prozent")), a.get("begruendung"))
-            + paper.tool_zelle(et.num(x.get("exa_prozent")), et.num(x.get("markt_prozent")), x.get("exa_begruendung"))
-            + paper.tool_zelle(et.num(x.get("exa_pro_prozent")), et.num(x.get("markt_prozent")),
-                               x.get("exa_pro_begruendung")) +
-            f'<td class="n" data-v="{r["spread"] if r["spread"] is not None else 999}">{sp}</td>'
+            f'<tr><td>{"🆕 " if r["neu"] else ""}<a href="{escape(url)}" target="_blank">{escape(r["frage"])}</a></td>'
+            f'<td data-v="{r["ja"]:.1f}"><b class="p">{r["ja"]:.0f} %</b></td>{tools}'
+            f'<td class="n" data-v="{r["spread"] if r["spread"] is not None else 999}">'
+            f'{"–" if r["spread"] is None else f"{r['spread']:.0f} ¢"}</td>'
             f'<td class="n" data-v="{r["vol"]:.0f}">{money(r["vol"])}</td>'
-            f'<td class="n" data-v="{r["vol24"]:.0f}">{money(r["vol24"])}</td>'
-            f'<td class="n" data-v="{r["liq"]:.0f}">{money(r["liq"])}</td></tr>')
-    cols = ["Neu", "Frage", "Tage bis Ende", "Ja", "Limit-Orders", "ArAIstotle", "Exa", "Exa Pro", "Spread", "Volumen",
-            "Vol. 24h", "Liquidität"]
+            f'<td class="n" data-v="{r["tage"]:.2f}">{r["tage"]:.1f} Tage</td></tr>')
+    cols = ["Markt", "Marktpreis", "ArAIstotle", "Exa", "Exa Pro", "Spread", "Volumen", "Endet in"]
     head = "".join(f'<th onclick="sortBy({i})">{c}</th>' for i, c in enumerate(cols))
     return f"""<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -619,12 +613,9 @@ table{{border-collapse:collapse;width:100%;background:#fff;font-size:14px}}
 th,td{{padding:6px 10px;border-bottom:1px solid #e5e5e5;text-align:left;vertical-align:top}}
 th{{background:#0b5f3a;color:#fff;cursor:pointer;position:sticky;top:0}}
 td.n{{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}}
-td.r{{min-width:230px}} td.t{{width:20%;min-width:180px}} summary{{color:#0b5fff;cursor:pointer}} tr:hover{{background:#f0fff6}} a{{color:#0b5fff;text-decoration:none}} p{{color:#444;font-size:14px}}</style></head><body>
+{paper.TABELLEN_CSS} tr:hover{{background:#f0fff6}} a{{color:#0b5fff;text-decoration:none}} p{{color:#444;font-size:14px}}</style></head><body>
 <h2>Endspurt – {stamp} – {len(rows)} Märkte</h2>
-<p>Märkte mit Ablauf in {MIN_DAYS:.0f}–{MAX_DAYS:.0f} Tagen, Ja-Preis {P_LOW:.0f}–{P_HIGH:.0f} %, ab {money(MIN_VOLUME)} Volumen,
-nicht aufgelöst oder vorgeschlagen. Nur Firmen &amp; Technik.
-Limit-Order: {paper.ABSTAND["ArAIstotle"]:.0f} ¢ unter ArAIstotle, {paper.ABSTAND["Exa"]:.0f} ¢ unter Exa und Exa Pro, nach {paper.ORDER_STUNDEN:.0f} h ohne Kauf löschen, sonst bis zum Ende halten.
-Die Einschätzungen stammen vom ersten Check („Markt" = Preis damals). Spaltenkopf anklicken zum Sortieren.</p>
+<p>Alle Prozente gelten für „Ja“, in Klammern der Abstand zum jetzigen Marktpreis. Darunter der Limit-Preis, dann bis zum Ende halten. Spaltenkopf anklicken zum Sortieren.</p>
 <input id="q" placeholder="Suchen …" oninput="filter()">
 <table id="t"><thead><tr>{head}</tr></thead><tbody>{''.join(trs)}</tbody></table>
 <script>
@@ -1002,7 +993,7 @@ def main():
                 je_markt.setdefault(t["market_id"], []).append(t)
         send_html(f"endspurt_{stamp_l}.html", build_html(
             mrows, stamp_l, exa, {x["market_id"]: x for x in et.read_csv(ARA_FILE)}, je_markt),
-                  "Details und Begründungen")
+                  "Tabelle mit Limit-Preisen")
     if blocks and not url:
         et.send_document(f"endspurt_{today}.xlsx", et.build_excel(tabs), "🎯 Endspurt – in Excel öffnen")
     print(f"{len(cands)} Kandidaten, {len(new)} neu, {len(log_rows)} geprüft, {len(signals)} Signale")

@@ -23,7 +23,6 @@ Start: python paper.py (Schritt im Workflow "Neue Maerkte")
 import csv
 import math
 import os
-import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from html import escape
@@ -180,42 +179,26 @@ def markt_meldung(slug, titel, markt, probs, offen=()):
     return line
 
 
-# Zellen fuer die HTML-Tabellen (neue Maerkte und Endspurt)
+# Zelle fuer die HTML-Tabellen (neue Maerkte und Endspurt)
 
-def kurz_html(text, n=420):
-    """Begruendung ohne Links; lange Texte gekuerzt mit "mehr" zum Aufklappen."""
-    text = re.sub(r"[,;]?\s*https?://[^\s)\]]+", "", str(text or "")).strip()
-    if len(text) <= n:
-        return f"<small>{escape(text)}</small>"
-    i = text.rfind(" ", 0, n)
-    i = i if i > 0 else n
-    return (f"<small>{escape(text[:i])} …<details><summary>mehr</summary>{escape(text[i:].strip())}"
-            "</details></small>")
-
-
-def tool_zelle(prob, markt, grund="", mehr=""):
-    """Einschaetzung eines Tools: Signal, Markt -> Tool (Ja-%), Begruendung. Sortiert nach Abstand."""
+def tool_zelle(prob, markt, trade=None, offen=False):
+    """Je Tool: Ja-Prozent, Abstand zum Marktpreis, darunter Limit-Preis und Verkaufspreis. Keine Begruendung."""
     if prob is None:
-        text = "unklar" if grund or mehr else "nicht analysiert"
-        return f'<td class="t" data-v="-999"><b>❔ {text}</b><br>{kurz_html(grund)}{mehr}</td>'
-    d = prob - markt
-    sig = "⚪ fair" if abs(d) < 2 else "🟢 unterbewertet" if d > 0 else "🔴 überbewertet"
-    return (f'<td class="t" data-v="{d:.1f}"><b>{sig}</b><br>Ja: Markt {markt:.0f} % → <b>{prob:.0f} %</b>'
-            f'<br>{kurz_html(grund)}{mehr}</td>')
+        return f'<td data-v="-999">{"läuft noch" if offen else "–"}</td>'
+    d = round(prob) - round(markt)
+    farbe = "plus" if d > 0 else "minus" if d < 0 else ""
+    zelle = (f'<td data-v="{d}"><b class="p">{prob:.0f} %</b> '
+             f'<span class="{farbe}">({"±0" if d == 0 else f"{d:+d}"})</span>')
+    if trade:
+        zelle += f'<br><small>{seite_text(trade["seite"])} bis {c(num(trade["hoechstpreis"]))} ¢'
+        if num(trade["ziel"]) is not None:
+            zelle += f', Verkauf {c(num(trade["ziel"]))} ¢'
+        zelle += "</small>"
+    return zelle + "</td>"
 
 
-def regel_zelle(trades):
-    """Limit-Orders nach der Handelsregel, eine je Tool."""
-    teile = []
-    for t in trades:
-        s = seite_text(t["seite"])
-        ende = "halten bis Ende" if t["quelle"] == ENDSPURT else f"Verkauf {c(num(t['ziel']))} ¢"
-        kauf = num(t["kaufpreis"])
-        stand = (f"✅ Paper-Kauf für {c(kauf)} ¢" if kauf is not None
-                 else "⏳ Limit-Order offen" if t["status"] == OFFEN else "🗑 nicht gekauft")
-        teile.append(f"{ICON[t['tool']]} {t['tool']}: <b>{s} bis {c(num(t['hoechstpreis']))} ¢</b><br>"
-                     f"<small>{ende} · {stand}</small>")
-    return f'<td class="r">{"<br>".join(teile) or "<small>kein Trade</small>"}</td>'
+TABELLEN_CSS = (".p{font-size:17px} .plus{color:#0a7a3d} .minus{color:#c22} "
+                "small{color:#555;white-space:nowrap} td{white-space:nowrap} td:first-child{white-space:normal;min-width:180px}")
 
 
 def signale(eintraege, now):

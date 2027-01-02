@@ -373,25 +373,17 @@ def build_html(groups, now, stamp, trades):
         age_h = alter_stunden(e, now) or 0
         vol = float(e.get("volume") or 0)
         sp = orderbook.spread(e["_book"], "ja") if e.get("_book") else None
-        exa, pro, ara = e.get("_exa") or {}, e.get("_exa_pro") or {}, e.get("_ara") or {}
-        srcs = " ".join(f'<a href="{escape(q["url"])}" target="_blank">[{escape(q.get("date") or "Quelle")}]</a>'
-                        for q in exa.get("quellen") or [])
-        news = exa.get("nachrichtenlage")
-        mehr = (f"<br><small><i>{escape(str(news))}</i></small>" if news else "") + (
-            f"<br><small>{srcs}</small>" if srcs else "")
-        ara_grund = ara.get("begruendung") or ("rechnet noch, kommt als Nachtrag" if e.get("_ara_pending") else "")
+        tools = "".join(paper.tool_zelle(v, markt, trades.get((str(m.get("id")), tool)),
+                                         tool == "ArAIstotle" and bool(e.get("_ara_pending")))
+                        for tool, v in probs_of(e).items())
         rows.append(
             f'<tr><td><a href="https://polymarket.com/event/{escape(e.get("slug", ""))}" target="_blank">'
-            f'{escape(e.get("title") or "")}</a></td>'
-            f'<td data-v="{markt:.1f}"><b>{escape(str(m.get("groupItemTitle") or "Ja"))}</b><br>Ja {markt:.0f} %'
-            + ("" if sp is None else f"<br><small>Spread {sp:.0f} ¢</small>") + "</td>"
-            + paper.regel_zelle([trades[k] for t in paper.ABSTAND if (k := (str(m.get("id")), t)) in trades])
-            + paper.tool_zelle(exa_prob(e, "_ara"), markt, ara_grund)
-            + paper.tool_zelle(exa_prob(e, "_exa"), markt, exa.get("begruendung"), mehr)
-            + paper.tool_zelle(exa_prob(e, "_exa_pro"), markt, pro.get("begruendung"))
-            + f'<td class="n" data-v="{vol:.0f}">{vol:,.0f} $</td>'
+            f'{escape(paper.frage_von(m, e["_event"]))}</a></td>'
+            f'<td data-v="{markt:.1f}"><b class="p">{markt:.0f} %</b></td>{tools}'
+            f'<td class="n" data-v="{999 if sp is None else sp}">{"–" if sp is None else f"{sp:.0f} ¢"}</td>'
+            f'<td class="n" data-v="{vol:.0f}">{money(vol)}</td>'
             f'<td class="n" data-v="{age_h:.1f}">{age_h:.0f} h</td></tr>')
-    cols = ["Event", "Antwort", "Limit-Orders", "ArAIstotle", "Exa", "Exa Pro", "Volumen", "Alter"]
+    cols = ["Markt", "Marktpreis", "ArAIstotle", "Exa", "Exa Pro", "Spread", "Volumen", "Alter"]
     head = "".join(f'<th onclick="sortBy({i})">{c}</th>' for i, c in enumerate(cols))
     return f"""<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -402,13 +394,10 @@ table{{border-collapse:collapse;width:100%;background:#fff;font-size:14px}}
 th,td{{padding:6px 10px;border-bottom:1px solid #e5e5e5;text-align:left;vertical-align:top}}
 th{{background:#0b5f3a;color:#fff;cursor:pointer;position:sticky;top:0}}
 td.n{{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}}
-td.r{{min-width:230px}} td.t{{width:20%;min-width:180px}} summary{{color:#0b5fff;cursor:pointer}} tr:hover{{background:#f0fff6}} a{{color:#0b5fff;text-decoration:none}}
+{paper.TABELLEN_CSS} tr:hover{{background:#f0fff6}} a{{color:#0b5fff;text-decoration:none}}
 p{{color:#444;font-size:14px;max-width:900px}}</style></head><body>
 <h2>Neue Märkte – {stamp} – {len(rows)} Antworten</h2>
-<p>Neu in den letzten {MAX_AGE_HOURS:.0f} h, ab {money(MIN_VOLUME)} Volumen. Nur Firmen &amp; Technik, alle Antworten mit Ja-Preis {P_LOW:.0f}–{P_HIGH:.0f} %.
-Limit-Order: {paper.ABSTAND["ArAIstotle"]:.0f} ¢ unter ArAIstotle, {paper.ABSTAND["Exa"]:.0f} ¢ unter Exa und Exa Pro, nach {paper.ORDER_STUNDEN:.0f} h ohne Kauf löschen.
-🟢 unterbewertet · 🔴 überbewertet · ⚪ fair · ❔ unklar – automatische KI-Einschätzung, immer selbst prüfen.
-Spaltenkopf anklicken zum Sortieren.</p>
+<p>Alle Prozente gelten für „Ja“, in Klammern der Abstand zum Marktpreis. Darunter der Limit-Preis. Spaltenkopf anklicken zum Sortieren.</p>
 <input id="q" placeholder="Suchen …" oninput="filter()">
 <table id="t"><thead><tr>{head}</tr></thead><tbody>{''.join(rows)}</tbody></table>
 <script>
@@ -877,7 +866,7 @@ def main():
 
     stamp = now.astimezone(TZ).strftime("%Y-%m-%d_%H%M")
     send_document(f"neue_maerkte_{stamp}.html", build_html(list(je_event.values()), now, stamp, trades),
-                  "Details und Begründungen")
+                  "Tabelle mit Limit-Preisen")
     print(f"{len(fresh)} neue Antworten gemeldet")
 
 
