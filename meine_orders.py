@@ -41,7 +41,7 @@ PAUSE = et.env_float("ORDERS_PAUSE_MIN", 10) * 60
 RUECKBLICK = timedelta(days=8)       # so weit zurueck werden Kaeufe und Verkaeufe gelesen
 ZU_ALT = timedelta(days=5)           # aeltere Erinnerungen werden nicht nachgeholt
 ERSTER_LAUF = timedelta(hours=24)    # beim ersten Lauf nur so weit zurueck melden
-KOPF = "👤 <b>Deine echten Orders</b>"
+KOPF = "👤 <b>Deine Orders</b>"
 
 
 class Fehler(Exception):
@@ -155,12 +155,9 @@ def ausfuehrungen(trades, bekannt, ab):
         if anteile <= 0:
             continue
         cent = 100 * sum(float(x["size"]) * float(x["price"]) for _, x in ts) / anteile
-        zeit = datetime.fromtimestamp(max(x["timestamp"] for _, x in ts), et.TZ)
-        kauf = side == "BUY"
-        text = (f"{'🛒 <b>Gekauft</b>' if kauf else '💰 <b>Verkauft</b>'}: {link(t.get('event_slug'), t.get('title'))}\n"
-                f"{escape(seite_von(t.get('outcome')))} · {anteile:.1f} Anteile zu {paper.c(round(cent, 1))} ¢ "
-                f"= {anteile * cent / 100:.2f} $ · {zeit:%d.%m. %H:%M}\n"
-                "<i>War deine Order größer, ist der Rest noch offen.</i>")
+        kopf = "🛒 <b>Gekauft</b>" if side == "BUY" else "💰 <b>Verkauft</b>"
+        text = (f"{kopf}: {link(t.get('event_slug'), t.get('title'))}\n"
+                f"{escape(seite_von(t.get('outcome')))} · {anteile:.0f} Anteile · {paper.c(round(cent, 1))} ¢")
         out.append(([m for m, _ in ts], text))
     return out
 
@@ -209,17 +206,16 @@ def erinnerungen(rows, trades, bekannt, now, ab):
             gruppen.setdefault((r["market_id"], r["seite"]), []).append((m, r))
     for (_, seite), ms in gruppen.items():
         r = ms[0][1]
-        preise = ", ".join(f"{x['tool']} {paper.c(paper.num(x['hoechstpreis']))} ¢" for _, x in ms)
+        preise = " / ".join(dict.fromkeys(paper.c(paper.num(x["hoechstpreis"])) for _, x in ms))
         out.append(([m for m, _ in ms],
-                    f"⏰ <b>{paper.ORDER_STUNDEN:.0f} Stunden um, kein Kauf</b>: {link(r['event_slug'], r['frage'])}\n"
-                    f"{paper.seite_text(seite)} · Limit {escape(preise)}\n"
-                    "<i>Falls du hier eine Order gesetzt hast: jetzt löschen.</i>"))
+                    f"⏰ <b>{paper.ORDER_STUNDEN:.0f} h um, Order löschen</b>: {link(r['event_slug'], r['frage'])}\n"
+                    f"{paper.seite_text(seite)} · Limit {preise} ¢"))
     return out
 
 
 def ziele(rows, positionen, bekannt, maerkte):
     """Gehaltene Positionen, deren bestes Gebot den Verkaufspreis eines Tools erreicht hat."""
-    gehalten = {p["token_id"]: p for p in positionen if float(p.get("current_size") or 0) >= 1}
+    gehalten = {p["token_id"] for p in positionen if float(p.get("current_size") or 0) >= 1}
     offen = [(marke(f"ziel|{r['id']}"), r) for r in rows if r["quelle"] == paper.NEU and paper.num(r["ziel"])]
     offen = [(m, r) for m, r in offen if m not in bekannt]
     if not gehalten or not offen:
@@ -241,15 +237,11 @@ def ziele(rows, positionen, bekannt, maerkte):
         da = [(m, r) for m, r in ms if gebot >= paper.num(r["ziel"]) - 1e-6]
         if not da:
             continue
-        p, r = gehalten[token], da[0][1]
-        preise = ", ".join(f"{x['tool']} {paper.c(paper.num(x['ziel']))} ¢" for _, x in da)
-        kauf = paper.num(p.get("avg_price"))
+        r = da[0][1]
+        preise = " / ".join(dict.fromkeys(paper.c(paper.num(x["ziel"])) for _, x in da))
         out.append(([m for m, _ in da],
                     f"🎯 <b>Verkaufspreis erreicht</b>: {link(r['event_slug'], r['frage'])}\n"
-                    f"{paper.seite_text(r['seite'])} · Ziel {escape(preise)} · bestes Gebot jetzt "
-                    f"{paper.c(round(gebot, 1))} ¢\n"
-                    f"Du hältst {float(p['current_size']):.1f} Anteile"
-                    + (f", gekauft zu {paper.c(round(kauf * 100, 1))} ¢" if kauf else "")))
+                    f"{paper.seite_text(r['seite'])} · Ziel {preise} ¢ · jetzt {paper.c(round(gebot, 1))} ¢"))
     return out
 
 
@@ -263,7 +255,7 @@ def pruefen(zustand, maerkte, now):
     trades = data_api("activity", type="TRADE", limit=1000, start=int((now - RUECKBLICK).timestamp()))
     positionen = data_api("positions", status="OPEN", limit=100)
     rows = signale()
-    if erster and not senden(f"{KOPF}\n\n✅ Die Meldungen sind aktiv. Offene Positionen gefunden: {len(positionen)}"):
+    if erster and not senden(f"{KOPF}\n\n✅ Meldungen aktiv, {len(positionen)} Positionen"):
         return None
     meldungen = (ausfuehrungen(trades, bekannt, ab) + erinnerungen(rows, trades, bekannt, now, ab)
                  + ziele(rows, positionen, bekannt, maerkte))
