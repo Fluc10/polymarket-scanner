@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 45   # wartet bis zu 15 min auf ArAIstotle
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # neuester Stand beim Start, nicht beim Einreihen (sonst Konflikte in data/)
 
       - uses: actions/setup-python@v5
         with:
