@@ -619,7 +619,7 @@ table{{border-collapse:collapse;width:100%;background:#fff;font-size:14px}}
 th,td{{padding:6px 10px;border-bottom:1px solid #e5e5e5;text-align:left;vertical-align:top}}
 th{{background:#0b5f3a;color:#fff;cursor:pointer;position:sticky;top:0}}
 td.n{{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}}
-td.r{{min-width:230px}} tr:hover{{background:#f0fff6}} a{{color:#0b5fff;text-decoration:none}} p{{color:#444;font-size:14px}}</style></head><body>
+td.r{{min-width:230px}} td.t{{width:20%;min-width:180px}} summary{{color:#0b5fff;cursor:pointer}} tr:hover{{background:#f0fff6}} a{{color:#0b5fff;text-decoration:none}} p{{color:#444;font-size:14px}}</style></head><body>
 <h2>Endspurt – {stamp} – {len(rows)} Märkte</h2>
 <p>Märkte mit Ablauf in {MIN_DAYS:.0f}–{MAX_DAYS:.0f} Tagen, Ja-Preis {P_LOW:.0f}–{P_HIGH:.0f} %, ab {money(MIN_VOLUME)} Volumen,
 nicht aufgelöst oder vorgeschlagen. Nur Firmen &amp; Technik.
