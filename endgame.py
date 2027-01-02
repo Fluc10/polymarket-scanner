@@ -2,17 +2,19 @@
 Endspurt-Scanner fuer Polymarket.
 
 Sucht Maerkte, die in ENDGAME_MIN_DAYS bis ENDGAME_MAX_DAYS Tagen ablaufen, deren Ja-Preis
-zwischen ENDGAME_P_LOW und ENDGAME_P_HIGH Prozent liegt (also noch keine Seite ueber 85 ¢)
-und die noch nicht aufgeloest oder von UMA vorgeschlagen sind. Ausgeschlossen: Sportspiele,
-Esports-Spiele, Krypto-Preise, Wetter, Anzahl Tweets/Posts, Schiffsverkehr durch Kanaele/Meerengen.
+zwischen ENDGAME_P_LOW und ENDGAME_P_HIGH Prozent liegt (10-90 %) und die noch nicht aufgeloest
+oder von UMA vorgeschlagen sind. Ab 02.01.2027 nur noch Firmen & Technik (themen.py), alle Antworten
+je Event, kein Filter fuer Spread.
+Handelsregel (paper.py): Limit-Order 5 ¢ unter ArAIstotle bzw. 10 ¢ unter Exa / Exa Pro, nach 48 h
+ohne Kauf loeschen, sonst bis zum Ende halten. Laeuft als Paper-Trade mit 10 $ je Tool mit.
 
 1. Exa + Exa Pro pruefen (einmal je Markt, beim ersten Fund), ob das Ergebnis laut aktuellen Nachrichten schon (nahezu) feststeht,
    obwohl der Preis es noch nicht zeigt. Signale mit echtem Einstieg (100 $, Fuellung <= 5 ¢)
    gehen per Telegram raus und laufen in der Trading Competition mit.
-1b. ArAIstotle (Facticity) nur fuer neue Kaufkandidaten mit Favorit 65-75 % (ein Markt je Event,
-   wie in der Telegram-Liste). Laeuft parallel zu Exa; die Meldung wartet bis ENDGAME_ARA_WAIT Sekunden
-   (Standard 900) auf das Ergebnis. Nicht fertige Analysen kommen im naechsten Lauf als Nachtrag.
-   ENDGAME_ARAISTOTLE=0 schaltet es aus. Protokoll: data/endgame_araistotle.csv
+1b. ArAIstotle (Facticity) fuer dieselben Maerkte, einmal je Markt. Laeuft parallel zu Exa; die Meldung
+   wartet bis ENDGAME_ARA_WAIT Sekunden (Standard 900). Was nicht fertig wird oder ueber der Grenze pro
+   Lauf liegt, kommt im naechsten Lauf als Nachtrag. ENDGAME_ARAISTOTLE=0 schaltet es aus.
+   Protokoll: data/endgame_araistotle.csv
 2. Kalibrierung: Fuer ALLE gefundenen Maerkte wird taeglich der Preis gespeichert (auch wenn er
    spaeter aus dem Band laeuft) und nach Ablauf das Ergebnis. Daraus entsteht die Statistik,
    wie oft z. B. ein 85-%-Favorit 2-3 Tage vor Ende wirklich gewinnt.
@@ -47,6 +49,8 @@ import araistotle
 import exa_tracker as et
 import gsheet
 import orderbook
+import paper
+import themen
 
 GAMMA = "https://gamma-api.polymarket.com"
 MARKETS_FILE = os.path.join("data", "endgame_markets.csv")
@@ -65,8 +69,8 @@ env = et.env_float
 MIN_DAYS = env("ENDGAME_MIN_DAYS", 2)
 MAX_DAYS = env("ENDGAME_MAX_DAYS", 7)
 MIN_VOLUME = env("ENDGAME_MIN_VOLUME", 2000)
-P_LOW = env("ENDGAME_P_LOW", 15)
-P_HIGH = env("ENDGAME_P_HIGH", 85)
+P_LOW = env("ENDGAME_P_LOW", 10)
+P_HIGH = env("ENDGAME_P_HIGH", 90)
 EXA_MAX = int(env("ENDGAME_EXA_MAX", 0))           # Maerkte pro Lauf mit Exa-Pruefung (0 = aus)
 RECHECK = os.environ.get("ENDGAME_RECHECK", "0") == "1"  # 1 = bei starker Preisbewegung erneut pruefen
 REEVAL_PP = env("ENDGAME_REEVAL_PP", 10)            # neu pruefen, wenn Preis so stark bewegt
@@ -219,7 +223,7 @@ def candidates(now):
             continue
         if not (MIN_DAYS <= d <= MAX_DAYS) or not (P_LOW <= p * 100 <= P_HIGH):
             continue
-        if float(m.get("volumeNum") or m.get("volume") or 0) < MIN_VOLUME or excluded(m):
+        if float(m.get("volumeNum") or m.get("volume") or 0) < MIN_VOLUME or excluded(m) or not themen.passt(m):
             continue
         out.append(m)
     return out
@@ -528,13 +532,6 @@ def num_field(m, *keys):
     return None
 
 
-# ---------------------------------------------------------------- Kaufkandidaten (manueller Handel, ab 07.12.2026)
-# Auswertung 17.11.-06.12.: Favorit 65-75 % beim ersten Check, bis zur Aufloesung halten, ein Markt pro Event.
-CAND_GROUPS = [("🟢 Kern: Favorit 65–75 %", 65, 75), ("🟡 Vorsichtiger: Favorit 75–85 %", 75, 85)]
-STOP_LEVEL = 50          # verkaufen, wenn der gekaufte Favorit unter diesen Preis faellt
-EXACT_RE = re.compile(r"\bbetween\b|\bexactly\b|\d+\s*[-–]\s*\d+", re.I)
-
-
 def fav_info(m):
     """(Seite 'JA'/'NEIN', Preis ¢, Ask ¢ oder None) des Favoriten."""
     p = yes_price(m) * 100
@@ -549,150 +546,6 @@ def exa_by_market(log):
     out = {}
     for x in log:
         out[x["market_id"]] = x
-    return out
-
-
-def exa_line(x, side, price, detail=False):
-    """Exa-Bewertung als Zeile unter dem Markt: Wahrscheinlichkeit fuer die genannte Seite + Abstand zum Preis."""
-    if not x:
-        return ""
-    def fav(v):
-        v = et.num(v)
-        return None if v is None else (v if side == "JA" else 100 - v)
-    p1, p2 = fav(x.get("exa_prozent")), fav(x.get("exa_pro_prozent"))
-
-    def gap(v):
-        d = round(v - price)
-        return "" if price is None else f" ({'±0' if d == 0 else f'{d:+d}'} ¢)"
-    parts = []
-    if p1 is not None:
-        t = f"Exa {side} {p1:.0f} %" + gap(p1)
-        st = STATUS_TEXT.get(x.get("exa_status"), x.get("exa_status") or "")
-        if st and st != "offen":
-            t += f" · {st}"
-        parts.append(t)
-    elif x.get("exa_status"):
-        parts.append("Exa unklar")
-    if p2 is not None:
-        parts.append(f"Pro {p2:.0f} %" + gap(p2))
-    if not parts:
-        return ""
-    line = "   🔎 " + " · ".join(parts)
-    why = (x.get("exa_ereignis") or x.get("exa_begruendung") or "").strip()
-    if detail and why:
-        line += f"\n   <i>{escape(why[:200])}</i>"
-    return line
-
-
-KALSHI_ON = os.environ.get("ENDGAME_KALSHI", "1") != "0"
-KALSHI_TYPE = {"eng": "eng", "aehnlich": "ähnlich", "schwach": "schwach – Regeln prüfen"}
-
-
-def kalshi_matches(markets, now):
-    """Aehnlichster Kalshi-Markt je Polymarket-Markt (live abgefragt): {market_id: Zeile fuer Telegram}."""
-    if not KALSHI_ON or not markets:
-        return {}
-    import kalshi_match as xv                     # spaet importieren (kalshi_match importiert endgame)
-    try:
-        ks = [xv.k_record(ev, m) for ev, m in xv.fetch_kalshi(now)]
-    except Exception as ex:
-        print("Kalshi-Abruf fehlgeschlagen:", ex)
-        return {}
-    if not ks:
-        return {}
-    pm = [xv.pm_record(m, now) for m in markets]
-    pm_idx, k_idx = xv.Index(pm), xv.Index(ks)
-    out = {}
-    for i, (j, sc, same, _) in xv.best_matches(range(len(pm)), pm_idx, ks, k_idx).items():
-        r = pm[i]
-        if j is None or sc < xv.MIN_SCORE:
-            out[r["id"]] = "   🔁 Kalshi: kein ähnlicher Markt"
-            continue
-        k = ks[j]
-        diff = (abs((r["end_dt"] - k["end_dt"]).total_seconds()) / 86400
-                if r["end_dt"] and k["end_dt"] else None)
-        typ = KALSHI_TYPE.get(xv.kind(sc, same, diff), "schwach")
-        q = k["frage"] + (f" – {k['antwort']}" if k["antwort"] and k["antwort"].lower() not in k["frage"].lower() else "")
-        url = f"https://kalshi.com/markets/{k['series'].lower()}" if k["series"] else "https://kalshi.com"
-        quote = "kein Preis"
-        if k["mid"] is not None:
-            quote = f"Ja {k['mid']:.0f} %" + (f" = Nein {100 - k['mid']:.0f} %" if r["mid"] is not None and r["mid"] < 50 else "")
-            if k["bid"] and k["ask"]:
-                quote += f" (Bid {k['bid']:.0f} / Ask {k['ask']:.0f})"
-            if r["mid"] is not None:
-                d = r["mid"] - k["mid"]
-                quote += f" · PM−Kalshi {d:+.0f} pp"
-                if abs(r["mid"] - (100 - k["mid"])) + 15 < abs(d):
-                    quote += " · evtl. umgekehrt formuliert"
-        end = k["ende"].replace("T", " ")
-        out[r["id"]] = (f'   🔁 Kalshi ({typ}): <a href="{escape(url)}">{escape(q[:90])}</a>\n'
-                        f'      {quote} · endet {end} UTC')
-    return out
-
-
-def candidate_lines(cands, new_ids, now, exa=None, kalshi=None, ara=None, ara_open=None):
-    """Neue Maerkte dieses Laufs mit Favorit 65-85 %, je Event nur der hoechste Favorit."""
-    best = {}
-    for m in cands:
-        if str(m.get("id")) not in new_ids:
-            continue
-        side, fav, ask = fav_info(m)
-        ev = (m.get("events") or [{}])[0].get("slug") or str(m.get("id"))
-        if not (CAND_GROUPS[0][1] <= fav < CAND_GROUPS[-1][2]):
-            continue
-        if ev not in best or fav > best[ev][1]:
-            best[ev] = (m, fav, side, ask)
-    out = []
-    for title, lo, hi in CAND_GROUPS:
-        group = sorted([v for v in best.values() if lo <= v[1] < hi], key=lambda v: days_left(v[0], now))
-        if not group:
-            continue
-        out.append(f"\n<b>{title}</b> ({len(group)})")
-        for m, fav, side, ask in group:
-            ev = (m.get("events") or [{}])[0]
-            q = m.get("question") or ev.get("title") or ""
-            if m.get("groupItemTitle") and m["groupItemTitle"].lower() not in q.lower():
-                q = f"{ev.get('title', '')} – {m['groupItemTitle']}"
-            url = f"https://polymarket.com/event/{ev.get('slug') or m.get('slug') or ''}"
-            ask_txt = f" · Ask {ask:.1f} ¢" if ask is not None else ""
-            warn = " · ⚠️ exakter Wert" if side == "JA" and EXACT_RE.search(q) else ""
-            end = (m.get("endDate") or "")[:16].replace("T", " ")
-            out.append(f'• <a href="{escape(url)}">{escape(q[:100])}</a>\n'
-                       f'   Kauf <b>{side} {fav:.0f} ¢</b>{ask_txt} · endet in {days_left(m, now):.1f} T ({end} UTC)'
-                       f' · {money(num_field(m, "volumeNum", "volume") or 0)} Vol.{warn}\n'
-                       f'   Stop: verkaufen, wenn {side} unter {STOP_LEVEL} ¢ fällt')
-            el = exa_line((exa or {}).get(str(m.get("id"))), side, ask if ask is not None else fav, detail=True)
-            if el:
-                out.append(el)
-            if lo == CAND_GROUPS[0][1]:            # ArAIstotle nur fuer die Kern-Gruppe 65-75 %
-                a = (ara or {}).get(str(m.get("id")))
-                if a:
-                    out.append(ara_text(a, side, ask if ask is not None else fav))
-                elif str(m.get("id")) in (ara_open or set()):
-                    out.append("   ⏳ ArAIstotle rechnet noch – kommt im nächsten Lauf als Nachtrag")
-            kl = (kalshi or {}).get(str(m.get("id")))
-            if kl:
-                out.append(kl)
-    return out
-
-
-def stop_lines(tracked, markets_now, now):
-    """Fruehere Kandidaten (65-85 % beim ersten Check), deren Favorit jetzt unter STOP_LEVEL steht."""
-    out = []
-    for x in tracked:
-        p0 = et.num(x.get("erster_preis"))
-        m = markets_now.get(x["market_id"])
-        if p0 is None or not m or m.get("closed") or yes_price(m) is None:
-            continue
-        fav0 = max(p0, 100 - p0)
-        if not (CAND_GROUPS[0][1] <= fav0 < CAND_GROUPS[-1][2]):
-            continue
-        side = "JA" if p0 >= 50 else "NEIN"
-        now_p = yes_price(m) * 100 if side == "JA" else 100 - yes_price(m) * 100
-        d = days_left(m, now)
-        if now_p < STOP_LEVEL and d is not None and d > 0:
-            out.append(f'• <a href="https://polymarket.com/event/{escape(x["event_slug"])}">{escape(x["frage"][:90])}</a>'
-                       f"\n   {side} jetzt {now_p:.0f} ¢ (Einstieg {fav0:.0f} ¢) · endet in {d:.1f} T")
     return out
 
 
@@ -807,34 +660,6 @@ def order_sheets():
     sh.batch_update({"requests": req})
 
 
-def signal_block(m, row, now):
-    e1, e2 = et.num(row["edge_pp"]), et.num(row["edge_pro_pp"])
-    use_pro = e2 is not None and (e1 is None or e2 > e1)
-    side = row["richtung_pro"] if use_pro else row["richtung"]
-    edge = e2 if use_pro else e1
-    entry = et.num(row["einstieg_pro"]) if use_pro else et.num(row["einstieg"])
-    filled = et.num(row.get(f"gefuellt_{side}")) if side else None
-    sp = orderbook.spread({k: et.num(row.get(k)) for k in BOOK_KEYS}, side) if side else None
-    ok = side and sp is not None and sp <= orderbook.MAX_SPREAD and (filled or 0) >= orderbook.TRADE_SIZE - 0.01
-    lines = [f'🎯 <a href="https://polymarket.com/event/{row["event_slug"]}">{escape(row["frage"][:110])}</a>'
-             f" – endet in {float(row['tage_bis_ende']):.1f} Tagen"]
-    t = f"   Markt Ja {float(row['markt_prozent']):.0f}%"
-    if row["exa_prozent"]:
-        t += f" · Exa {float(row['exa_prozent']):.0f}% ({STATUS_TEXT.get(row['exa_status'], '')})"
-    if row["exa_pro_prozent"]:
-        t += f" · Exa Pro {float(row['exa_pro_prozent']):.0f}%"
-    lines.append(t)
-    if side and entry is not None:
-        lines.append(f"   💧 Einstieg {'Ja' if side == 'ja' else 'Nein'} {entry:.1f}¢ für "
-                     f"{min(orderbook.TRADE_SIZE, filled or 0):.0f}$ (Spread {sp or 0:.0f}¢) · "
-                     f"Edge <b>{edge:+.1f}¢</b> ({'Exa Pro' if use_pro else 'Exa'}) · "
-                     f"{'✅ handelbar' if ok else '⚠️ dünnes Orderbuch'}")
-    why = row["exa_ereignis"] or row["exa_begruendung"]
-    if why:
-        lines.append(f"   <i>{escape(why[:220])}</i>")
-    return "\n".join(lines)
-
-
 # ---------------------------------------------------------------- Orderbuch-Aufzeichnung
 
 def books_file(now):
@@ -867,22 +692,7 @@ def record_books(markets_now, open_ids, resolved_ids, now, stamp):
 
 # ---------------------------------------------------------------- Ablauf
 
-# ---------------------------------------------------------------- ArAIstotle (nur Kern 65-75 %)
-
-def core_candidates(cands, new_ids):
-    """Neue Kaufkandidaten der Kern-Gruppe 65-75 % - genau die Maerkte, die candidate_lines dort zeigt."""
-    best = {}
-    for m in cands:
-        if str(m.get("id")) not in new_ids:
-            continue
-        side, fav, ask = fav_info(m)
-        if not (CAND_GROUPS[0][1] <= fav < CAND_GROUPS[-1][2]):
-            continue
-        ev = (m.get("events") or [{}])[0].get("slug") or str(m.get("id"))
-        if ev not in best or fav > best[ev][1]:
-            best[ev] = (m, fav)
-    return [m for m, fav in best.values() if CAND_GROUPS[0][1] <= fav < CAND_GROUPS[0][2]]
-
+# ---------------------------------------------------------------- ArAIstotle
 
 def ara_row(m, a, now, nachtrag=False):
     side, fav, _ = fav_info(m)
@@ -916,7 +726,7 @@ def ara_run(markets, now, wait):
     by = {str(m.get("id")): m for m in markets}
     for k, a in res.items():
         ara_set_signal(a, by[k])
-    return res, set(info.get("pending_keys") or []), info
+    return res, set(info.get("pending_keys") or []) | set(info.get("rest_keys") or []), info
 
 
 def ara_load_pending():
@@ -933,29 +743,28 @@ def ara_save_pending(pend):
         json.dump(pend, f)
 
 
+def ara_todo(cands):
+    """Maerkte im Fenster, die ArAIstotle noch nicht bewertet hat (offene Analysen holt ara_fill_pending)."""
+    done = {x["market_id"] for x in et.read_csv(ARA_FILE)} | set(ara_load_pending())
+    return sorted([m for m in cands if str(m.get("id")) not in done],
+                  key=lambda m: -(num_field(m, "volumeNum", "volume") or 0))
+
+
 def ara_fill_pending(now):
-    """Im letzten Lauf nicht fertig gewordene Analysen abholen. Rueckgabe: Telegram-Zeilen."""
+    """Im letzten Lauf nicht fertig gewordene Analysen abholen. Rueckgabe: {market_id: (markt, antwort)}."""
     pend = ara_load_pending()
     if not pend or not ARA_ON or not araistotle.enabled():
-        return []
+        return {}
     limit = now - timedelta(days=2)
     pend = {k: v for k, v in pend.items() if (parse_iso(v.get("seit")) or limit) > limit}
     ms = et.fetch_markets(list(pend)) if pend else {}
     ms = {k: m for k, m in ms.items() if not m.get("closed")}
     res, still, _ = ara_run(list(ms.values()), now, wait=120)
-    rows, lines = [], []
-    for k, a in res.items():
-        m = ms[k]
-        rows.append(ara_row(m, a, now, nachtrag=True))
-        side, fav, ask = fav_info(m)
-        ev = (m.get("events") or [{}])[0]
-        url = f"https://polymarket.com/event/{ev.get('slug') or m.get('slug') or ''}"
-        lines.append(f'• <a href="{escape(url)}">{escape((m.get("question") or ev.get("title", ""))[:90])}</a> · '
-                     f"{side} jetzt {fav:.0f} ¢\n" + ara_text(a, side, ask if ask is not None else fav))
+    rows = [ara_row(ms[k], a, now, nachtrag=True) for k, a in res.items()]
     if rows:
         orderbook.csv_append(ARA_FILE, ARA_FIELDS, rows)
-    ara_save_pending({k: v for k, v in pend.items() if k in still or (k not in res and k in ms)})
-    return lines
+    ara_save_pending({k: v for k, v in pend.items() if k in still})
+    return {k: (ms[k], a) for k, a in res.items()}
 
 
 def parse_iso(v):
@@ -965,17 +774,31 @@ def parse_iso(v):
         return None
 
 
-def ara_text(a, side, price):
-    """ArAIstotle als Zeile fuer die genannte Seite + Abstand zum Preis."""
-    p = a.get("einschaetzung_prozent")
-    if p is None:
-        return ""
-    p = p if side == "JA" else 100 - p
-    gap = "" if price is None else f" ({round(p - price):+d} ¢)".replace("(+0 ¢)", "(±0 ¢)")
-    line = f"   🧠 ArAIstotle {side} {p:.0f} %{gap}"
-    why = str(a.get("begruendung") or "").strip()
-    if why:
-        line += f"\n   <i>{escape(why[:200])}</i>"
+def market_block(m, now, ara, ara_open, exa_row, trades):
+    """Ein Markt: Preis und je Tool Seite und Hoechstpreis."""
+    mid = str(m.get("id"))
+    ev = (m.get("events") or [{}])[0]
+    bid, ask = num_field(m, "bestBid"), num_field(m, "bestAsk")
+    sp = "" if bid is None or ask is None else f" · Spread {(ask - bid) * 100:.0f} ¢"
+    line = (f'• <a href="https://polymarket.com/event/{escape(ev.get("slug") or m.get("slug") or "")}">'
+            f"{escape(paper.frage_von(m, ev)[:110])}</a>\n"
+            f"   Markt Ja {yes_price(m) * 100:.0f} % · endet in {days_left(m, now):.1f} T · "
+            f'{money(num_field(m, "volumeNum", "volume") or 0)} Vol.{sp}')
+    x = exa_row or {}
+    gruende = {"ArAIstotle": (ara or {}).get("begruendung"),
+               "Exa": x.get("exa_ereignis") or x.get("exa_begruendung"), "Exa Pro": ""}
+    werte = {"ArAIstotle": (ara or {}).get("einschaetzung_prozent"), "Exa": et.num(x.get("exa_prozent")),
+             "Exa Pro": et.num(x.get("exa_pro_prozent"))}
+    for tool in paper.ABSTAND:
+        t = trades.get((mid, tool))
+        if t:
+            line += "\n" + paper.signal_zeile(t, gruende[tool])
+        elif werte[tool] is not None:
+            line += f"\n   {paper.ICON[tool]} {tool}: Ja {werte[tool]:.0f} %, kein Trade"
+        elif tool == "ArAIstotle" and mid in ara_open:
+            line += f"\n   {paper.ICON[tool]} ArAIstotle rechnet noch, kommt als Nachtrag"
+        elif tool != "ArAIstotle" and x:
+            line += f"\n   {paper.ICON[tool]} {tool}: unklar"
     return line
 
 
@@ -1006,10 +829,9 @@ def main():
         orderbook.csv_append(MARKETS_FILE, MARKET_FIELDS, new)
     tracked = et.read_csv(MARKETS_FILE)
 
-    # 1b) ArAIstotle fuer neue Kern-Kandidaten 65-75 % - laeuft parallel zum Rest des Laufs
-    new_ids = {x["market_id"] for x in new}
+    # 1b) ArAIstotle fuer alle noch nicht bewerteten Maerkte - laeuft parallel zum Rest des Laufs
     ara_pool = ThreadPoolExecutor(max_workers=2)
-    ara_fut = ara_pool.submit(ara_run, core_candidates(cands, new_ids), now, ARA_WAIT)
+    ara_fut = ara_pool.submit(ara_run, ara_todo(cands), now, ARA_WAIT)
     ara_fill_fut = ara_pool.submit(ara_fill_pending, now)
 
     # 2) Exa-Pruefung (neu oder stark bewegt), naechster Ablauf zuerst
@@ -1125,7 +947,7 @@ def main():
             print("Google-Sheet-Fehler:", ex)
 
     # 5b) ArAIstotle-Ergebnisse abwarten (max. ENDGAME_ARA_WAIT) und protokollieren
-    ara_res, ara_open, ara_info, ara_late = {}, set(), {}, []
+    ara_res, ara_open, ara_info, ara_late = {}, set(), {}, {}
     try:
         ara_late = ara_fill_fut.result()
         ara_res, ara_open, ara_info = ara_fut.result()
@@ -1140,48 +962,49 @@ def main():
         pend.update({k: {"seit": now.isoformat()} for k in ara_open})
         ara_save_pending(pend)
 
-    # 6) Telegram: Zusammenfassung, neue Maerkte, HTML-Datei mit allen
+    # 5c) Handelsregel + Paper-Trades fuer alles, was in diesem Lauf neu bewertet wurde
+    by_id = {str(m.get("id")): m for m in cands}
+    exa_neu = {r["market_id"]: r for r in log_rows}
+    eintraege = [(paper.ENDSPURT, by_id[mid], (by_id[mid].get("events") or [{}])[0],
+                  {"ArAIstotle": (ara_res.get(mid) or {}).get("einschaetzung_prozent"),
+                   "Exa": et.num((exa_neu.get(mid) or {}).get("exa_prozent")),
+                   "Exa Pro": et.num((exa_neu.get(mid) or {}).get("exa_pro_prozent"))})
+                 for mid in by_id if mid in ara_res or mid in exa_neu]
+    eintraege += [(paper.ENDSPURT, m, (m.get("events") or [{}])[0],
+                   {"ArAIstotle": a.get("einschaetzung_prozent")}) for m, a in ara_late.values()]
+    trades = {}
+    try:
+        trades = paper.signale(eintraege, now)
+        paper.sync_sheet(paper.load())
+    except Exception as ex:
+        print("Paper-Trade-Fehler:", ex)
+
+    # 6) Telegram: Zusammenfassung, neu bewertete Maerkte, HTML-Datei mit allen
     local = now.astimezone(et.TZ)
     signals = [r for r in log_rows
                if (et.num(r["edge_pp"]) or -99) >= MIN_EDGE or (et.num(r["edge_pro_pp"]) or -99) >= MIN_EDGE]
-    signals.sort(key=lambda r: -max(et.num(r["edge_pp"]) or -99, et.num(r["edge_pro_pp"]) or -99))
-    fresh = [r for r in mrows if r["neu"]]
-    head = (f"🎯 <b>Endspurt {local:%d.%m. %H:%M}</b>\n"
+    head = (f"🎯 <b>Endspurt: Firmen &amp; Technik</b> ({local:%d.%m. %H:%M})\n"
             f"<b>{len(cands)} Märkte</b> laufen in {MIN_DAYS:.0f}–{MAX_DAYS:.0f} Tagen ab "
-            f"(Ja {P_LOW:.0f}–{P_HIGH:.0f} %, ab {money(MIN_VOLUME)} Vol.) · {len(fresh)} neu"
+            f"(Ja {P_LOW:.0f}–{P_HIGH:.0f} %, ab {money(MIN_VOLUME)} Vol.) · {len(new)} neu"
             + (f" · {len(new_results)} aufgelöst" if new_results else ""))
-    if log_rows:
-        head += f" · {len(log_rows)} mit Exa geprüft, {len(signals)} Signale ≥ {MIN_EDGE:.0f} ¢"
-    exa = exa_by_market(log)
-    core = [m for m in cands if str(m.get("id")) in new_ids
-            and CAND_GROUPS[0][1] <= fav_info(m)[1] < CAND_GROUPS[0][2]]   # Kern 65-75 %: Kalshi-Vergleich
-    cand = candidate_lines(cands, new_ids, now, exa, kalshi_matches(core, now), ara_res, ara_open)
-    head += ("\n\n🛒 <b>Kaufkandidaten</b> (neu, ein Markt je Event, bis zur Auflösung halten)" + "\n".join(cand)
-             if cand else "\n\n🛒 Keine neuen Kaufkandidaten (Favorit 65–85 %) in diesem Lauf.")
     c = ara_info.get("credits_left")
     if ara_info.get("fehler") and "credit" in ara_info["fehler"].lower():
         head += "\n🚨 <b>Facticity-Credits leer</b> – ArAIstotle analysiert nicht mehr. Aufladen auf app.facticity.ai"
     elif c is not None and c < araistotle.LOW_CREDITS:
         head += f"\n⚠️ Facticity-Credits fast leer: noch {c:.0f} (neue Analyse = 10)"
-    if ara_late:
-        head += "\n\n🧠 <b>ArAIstotle-Nachtrag</b> (Kandidaten aus dem letzten Lauf)\n" + "\n".join(ara_late)
-    stops = stop_lines(tracked, markets_now, now)
-    if stops:
-        head += f"\n\n🛑 <b>Stop prüfen</b> – frühere Kandidaten, Favorit jetzt unter {STOP_LEVEL} ¢ (falls gekauft: verkaufen)\n" + "\n".join(stops)
-    lines = []
-    for r in fresh[:30]:
-        lines.append(f'• <a href="https://polymarket.com/event/{r["slug"]}">{escape(r["frage"][:90])}</a>\n'
-                     f'   Ja {r["ja"]:.0f} % · endet in {r["tage"]:.1f} Tagen · {money(r["vol"])} Vol.'
-                     + (f' · Spread {r["spread"]:.0f} ¢' if r["spread"] is not None else ""))
-        el = exa_line(exa.get(r["id"]), "JA", r["ja"])
-        if el:
-            lines.append(el)
-    if len(fresh) > 30:
-        lines.append(f"… und {len(fresh) - 30} weitere in der Datei")
-    msg = head + ("\n\n<b>Neu im Fenster:</b>\n" + "\n".join(lines) if lines else "")
-    blocks = [signal_block(None, r, now) for r in signals[:10]]
-    if blocks:
-        msg += "\n\n<b>Exa-Signale:</b>\n\n" + "\n\n".join(blocks)
+    exa = exa_by_market(log)
+    zeigen = [m for m in cands if str(m.get("id")) in ara_res or str(m.get("id")) in exa_neu]
+    zeigen.sort(key=lambda m: days_left(m, now))
+    msg = head
+    if zeigen:
+        msg += (f"\nNicht gekauft nach {paper.ORDER_STUNDEN:.0f} h: Order löschen. Gekauft: bis zum Ende halten."
+                "\n\n<b>Neu bewertet:</b>\n"
+                + "\n".join(market_block(m, now, ara_res.get(str(m.get("id"))), ara_open,
+                                         exa.get(str(m.get("id"))), trades) for m in zeigen))
+    late = {k: v for k, v in ara_late.items() if (k, "ArAIstotle") in trades}
+    if late:
+        msg += "\n\n🧠 <b>ArAIstotle-Nachtrag</b>\n" + "\n".join(
+            market_block(m, now, a, set(), None, trades) for m, a in late.values())
     if url:
         msg += f'\n\n📄 <a href="{url}">Endspurt-Märkte + Statistik im Google Sheet</a>'
     chunk = ""

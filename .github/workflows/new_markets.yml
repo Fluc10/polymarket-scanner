@@ -2,7 +2,9 @@ name: Neue Märkte
 
 on:
   schedule:
-    - cron: "27 * * * *"   # stündlich zur Minute 27
+    # Dreimal pro Stunde eingetragen, weil GitHub viele geplante Läufe auslässt (im Dezember kamen von
+    # 24 stündlichen Läufen nur 3 bis 5 am Tag an). Ein Lauf ohne neue Märkte dauert unter einer Minute.
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,7 +17,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60   # wartet bis zu 10 min auf ArAIstotle
     steps:
       - uses: actions/checkout@v4
 
@@ -32,33 +34,44 @@ jobs:
           key: new-markets-state-${{ github.run_id }}
           restore-keys: new-markets-state-
 
-      - name: Neue Märkte prüfen + Exa-Analyse + Google Sheet (ArAIstotle nur noch bei eSports-Props und Endspurt)
+      - name: Paper-Trades prüfen (keine echten Orders)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SHEET_ID: ${{ vars.GOOGLE_SHEET_ID }}
+        run: python paper.py
+
+      # Filter stehen fest hier (nicht mehr als Repo-Variablen), damit alte Werte nichts überschreiben
+      - name: Neue Märkte (Firmen & Technik) + ArAIstotle, Exa, Exa Pro
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
-          # ArAIstotle hier aus (Credits sparen). Variable NEW_ARAISTOTLE=1 schaltet es wieder ein.
-          NEW_ARAISTOTLE: ${{ vars.NEW_ARAISTOTLE || '0' }}
-          FACTICITY_API_KEY: ${{ vars.NEW_ARAISTOTLE == '1' && secrets.FACTICITY_API_KEY || '' }}
+          FACTICITY_API_KEY: ${{ secrets.FACTICITY_API_KEY }}
+          ARAISTOTLE_LOW_CREDITS: ${{ vars.ARAISTOTLE_LOW_CREDITS }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           GOOGLE_SHEET_ID: ${{ vars.GOOGLE_SHEET_ID }}
-          EXA_MAX_PER_RUN: ${{ vars.EXA_MAX_PER_RUN }}
-          NEW_MIN_VOLUME: ${{ vars.NEW_MIN_VOLUME }}
-          NEW_MAX_AGE_HOURS: ${{ vars.NEW_MAX_AGE_HOURS }}
-          NEW_EXCLUDE_TAGS: ${{ vars.NEW_EXCLUDE_TAGS }}
-          NEW_ESPORTS_MIN_VOLUME: ${{ vars.NEW_ESPORTS_MIN_VOLUME }}
-          NEW_ESPORTS_MAX_AGE_HOURS: ${{ vars.NEW_ESPORTS_MAX_AGE_HOURS }}
+          THEMEN_FILTER: "1"
+          NEW_ARAISTOTLE: "1"
+          NEW_MIN_VOLUME: "1000"
+          NEW_MAX_AGE_HOURS: "168"
+          NEW_P_LOW: "10"
+          NEW_P_HIGH: "90"
+          NEW_MAX_PER_RUN: "20"
         run: python new_markets.py
 
       - name: Protokoll speichern
+        if: always()
         run: |
-          if [ -d data ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898315+github-actions[bot]@users.noreply.github.com"
-            git add data/
-            if ! git diff --cached --quiet; then
-              git commit -m "Exa-Protokoll aktualisiert"
-              git pull --rebase
-              git push
-            fi
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898315+github-actions[bot]@users.noreply.github.com"
+          git add data/ || true
+          if git diff --cached --quiet; then echo "Nichts zu speichern"; exit 0; fi
+          git commit -m "Neue Märkte + Paper-Trades $(date -u +%Y-%m-%d_%H%M)"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1

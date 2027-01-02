@@ -1,12 +1,14 @@
 name: eSports-Props
 
 on:
-  schedule:
-    # Voller Lauf alle 2 Stunden (neue Props, Exa, Preisverlauf, Sheet)
-    - cron: "13 */2 * * *"
-    # Nur Preisalarme: dazwischen und jeweils zur halben Stunde -> Alarme alle 30 Minuten
-    - cron: "13 1-23/2 * * *"
-    - cron: "43 * * * *"
+  # PAUSIERT seit 02.01.2027 (Fokus auf Firmen & Technik). Daten bleiben erhalten.
+  # Zum Fortsetzen die Zeilen wieder einkommentieren:
+  #   schedule:
+  #     # Voller Lauf alle 2 Stunden (neue Props, Exa, Preisverlauf, Sheet)
+  #     - cron: "13 */2 * * *"
+  #     # Nur Preisalarme: dazwischen und jeweils zur halben Stunde -> Alarme alle 30 Minuten
+  #     - cron: "13 1-23/2 * * *"
+  #     - cron: "43 * * * *"
   workflow_dispatch:
     inputs:
       modus:

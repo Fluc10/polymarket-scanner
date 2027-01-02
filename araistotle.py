@@ -8,10 +8,11 @@ REST-API https://api.facticity.ai (Header X-API-KEY):
 
 Kosten (Facticity-Credits): vorhandene Analyse 2 Credits, neue Analyse 10 Credits.
 
-Eingesetzt (ab 14.12.2026) nur noch fuer:
-  - eSports-Props (esports_props.py): neue Events, starke Bewegungen, Preisalarme (nur Polymarket)
-  - Endspurt (endgame.py): neue Kaufkandidaten mit Favorit 65-75 %
-Im Neue-Maerkte-Alarm ist ArAIstotle aus (NEW_ARAISTOTLE=1 schaltet es wieder ein).
+Eingesetzt (ab 02.01.2027) fuer alle Firmen- und Technik-Maerkte mit Ja-Preis 10-90 %:
+  - Neue Maerkte (new_markets.py), abschaltbar mit NEW_ARAISTOTLE=0
+  - Endspurt (endgame.py), abschaltbar mit ENDGAME_ARAISTOTLE=0
+Kein Tageslimit. Was ARAISTOTLE_MAX_PER_RUN uebersteigt, steht in info["rest_keys"] und kommt
+im naechsten Lauf dran. (eSports-Props sind pausiert.)
 Neue Analysen laufen asynchron - wir fragen nach ARAISTOTLE_WAIT Sekunden erneut nach.
 
 Secret:   FACTICITY_API_KEY
@@ -155,12 +156,15 @@ def to_answer(d, name):
 def analyze(items, wait=None):
     """items: Liste (key, polymarket_market_id, antwort-name).
     wait: max. Wartezeit auf neue Analysen in Sekunden (Standard ARAISTOTLE_WAIT).
-    Rueckgabe: ({key: antwort-dict}, info-dict mit credits_left / fehler / neu / pending_keys)."""
+    Rueckgabe: ({key: antwort-dict}, info-dict mit credits_left / fehler / neu / pending_keys /
+    rest_keys). rest_keys: noch nicht angestossen (Grenze pro Lauf, Fehler, kein Guthaben) -
+    im naechsten Lauf erneut versuchen."""
     info = {"credits_left": None, "fehler": "", "neu": 0, "vorhanden": 0, "offen": 0,
-            "pending_keys": []}
+            "pending_keys": [], "rest_keys": []}
     out = {}
     if not enabled() or not items:
         return out, info
+    info["rest_keys"] = [key for key, _, _ in items]
     fc = Client()
     credits = fc.credits()
     if credits is None:
@@ -170,11 +174,12 @@ def analyze(items, wait=None):
     if credits < 2:
         info["fehler"] = "Zu wenig Facticity-Credits"
         return out, info
-    waiting = []
+    waiting, erledigt = [], set()
     for key, mid, name in items[:MAX_PER_RUN]:
         st = fc.status(mid)
         stage = str(st.get("status") or "").lower()
         if stage == "resolved":
+            erledigt.add(key)
             continue
         was_ready = bool(st.get("ready"))
         if not was_ready and st.get("exists"):
@@ -213,6 +218,8 @@ def analyze(items, wait=None):
         waiting = still
     info["offen"] = len(waiting)
     info["pending_keys"] = [k for k, _, _ in waiting]
+    fertig = erledigt | set(out) | set(info["pending_keys"])
+    info["rest_keys"] = [k for k, _, _ in items if k not in fertig]
     c = fc.credits()
     if c is not None:
         info["credits_left"] = c

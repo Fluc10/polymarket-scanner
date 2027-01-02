@@ -53,6 +53,29 @@ def get_book(token_id, tries=3):
     return None
 
 
+def price_history(m, start, stunden):
+    """Stuendlicher Ja-Preis eines Gamma-Markts ab `start` (datetime): Liste (unix-zeit, preis 0-1)."""
+    try:
+        token = json.loads(m.get("clobTokenIds") or "[]")[0]
+    except (ValueError, TypeError, IndexError):
+        return []
+    a = int(start.timestamp())
+    for i in range(3):
+        try:
+            r = requests.get(f"{CLOB}/prices-history", timeout=20,
+                             params={"market": token, "startTs": a, "endTs": a + int(stunden * 3600),
+                                     "fidelity": 60})
+            if r.status_code == 200:
+                return [(int(x["t"]), float(x["p"])) for x in r.json().get("history") or []]
+            if r.status_code not in (429, 500, 502, 503, 504):
+                print("prices-history:", r.status_code, r.text[:150])
+                return []
+        except (requests.RequestException, ValueError, KeyError):
+            pass
+        time.sleep(2 * (i + 1))
+    return []
+
+
 def walk(asks, usd=None, window=None):
     """Kauf ueber die Ask-Stufen innerhalb von `window` Cent ueber dem besten Ask.
     Rueckgabe: dict(avg Cent, gefuellt $, anteile, voll True/False) oder None."""

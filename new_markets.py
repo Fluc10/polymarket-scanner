@@ -1,16 +1,20 @@
 """
 Neue-Maerkte-Alarm fuer Polymarket.
 
-Meldet per Telegram neue Events (erstellt in den letzten NEW_MAX_AGE_HOURS
-Stunden), sobald sie NEW_MIN_VOLUME Volumen erreichen.
-Sport, Krypto-Preise, Wetter und wiederkehrende Maerkte werden ignoriert.
-Zusaetzlich: neue Esports-Maerkte ohne Spielwetten (Roster, Transfers, Props).
-Jeder neue Markt wird mit Exa (/answer) analysiert - Hauptmodell und Vergleichsmodell
-(EXA_MODELS, Standard "exa,exa-pro"): Nachrichtenlage, eigene
-Einschaetzung und Signal (unterbewertet / fair / ueberbewertet / unklar).
+Ab 02.01.2027 nur noch Firmen & Technik (themen.py): neue Events (erstellt in den letzten
+NEW_MAX_AGE_HOURS Stunden), sobald sie NEW_MIN_VOLUME (1.000 $) Volumen erreichen.
+Geprueft wird jede Antwort mit Ja-Preis NEW_P_LOW bis NEW_P_HIGH (10-90 %), auch wenn sie erst
+spaeter in den Bereich kommt. Kein Filter fuer Spread, Laufzeit oder Anzahl pro Event.
+ArAIstotle, Exa und Exa Pro bewerten jede dieser Antworten. Pro Lauf hoechstens NEW_MAX_PER_RUN,
+der Rest kommt im naechsten Lauf dran. Handelsregel und Paper-Trades: paper.py.
 Ergebnis: Telegram-Nachricht + eigene Datei neue_maerkte_*.html
 
-Zustand: .state/new_markets_state.json (bereits gemeldete Events).
+Zusaetzlich: Preisverlauf aller neuen Firmen-/Technik-Maerkte in den ersten 48 Stunden
+(data/neue_preise.csv), um zu pruefen, ob neue Maerkte am Anfang falsch bepreist sind.
+  quelle=live    - bei jedem Lauf mit Bid, Ask und Volumen
+  quelle=verlauf - nach 48 h einmal der stuendliche Verlauf von Polymarket, lueckenlos ab Start
+
+Zustand: .state/new_markets_state.json ("maerkte": gepruefte Antworten, "seen": Events vor 2027).
 """
 import json
 import os
@@ -25,11 +29,17 @@ import requests
 
 import araistotle
 import orderbook
+import paper
+import themen
 
 GAMMA = "https://gamma-api.polymarket.com"
 STATE_FILE = os.path.join(".state", "new_markets_state.json")
 # Dauerhaftes Protokoll im Repo (wird vom Workflow committed) fuer exa_tracker.py
 LOG_FILE = os.path.join("data", "exa_log.csv")
+PREIS_FILE = os.path.join("data", "neue_preise.csv")
+PREIS_FIELDS = ["zeit", "event_id", "market_id", "antwort", "alter_h", "ja_prozent", "ja_bid", "ja_ask",
+                "volumen", "quelle"]
+PREIS_STUNDEN = 48
 TZ = ZoneInfo("Europe/Vienna")
 
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
@@ -49,22 +59,17 @@ def env_list(name, default):
     return [x.strip().lower() for x in raw.split(",") if x.strip()]
 
 
-MIN_VOLUME = env_float("NEW_MIN_VOLUME", 5000)
+MIN_VOLUME = env_float("NEW_MIN_VOLUME", 1000)
+P_LOW = env_float("NEW_P_LOW", 10)
+P_HIGH = env_float("NEW_P_HIGH", 90)
 MAX_AGE_HOURS = env_float("NEW_MAX_AGE_HOURS", 168)
-# Esports-Nebenmaerkte (Roster, Transfers, Turniersieger, Props) - keine Spielwetten
-ESPORTS_MIN_VOLUME = env_float("NEW_ESPORTS_MIN_VOLUME", 1000)
-ESPORTS_MAX_AGE_HOURS = env_float("NEW_ESPORTS_MAX_AGE_HOURS", 168)
-# Seit 14.12.2026 laufen Esports-Props im eigenen Modul esports_props.py (eigene Kategorie).
-# Nur mit NEW_ESPORTS_IN_ALARM=1 meldet dieser Alarm sie zusaetzlich wie frueher.
-ESPORTS_IN_ALARM = os.environ.get("NEW_ESPORTS_IN_ALARM", "0").strip() == "1"
-# Exa-Analyse: wie viele neue Maerkte pro Lauf maximal analysiert werden (Kostenbremse)
-EXA_MAX_PER_RUN = int(env_float("EXA_MAX_PER_RUN", 20))
+# Antworten pro Lauf; der Rest kommt im naechsten Lauf dran (kein Tageslimit)
+MAX_PER_RUN = int(env_float("NEW_MAX_PER_RUN", 20))
 # Exa-Modelle: erstes = Hauptmodell (Signal, Einstieg), zweites = Vergleichsmodell.
 # Beide bewerten dieselbe Antwort, damit sie im Tracking direkt verglichen werden koennen.
 EXA_MODELS = env_list("EXA_MODELS", "exa,exa-pro")
 EXA_MODEL_MAIN = EXA_MODELS[0] if EXA_MODELS else "exa"
 EXA_MODEL_PRO = EXA_MODELS[1] if len(EXA_MODELS) > 1 else ""
-MATCH_RE = re.compile(r"\bvs\.?\b|game \d+ winner|map \d+ winner", re.I)
 EXCLUDE_TAGS = env_list(
     "NEW_EXCLUDE_TAGS",
     "sports,games,esports,crypto-prices,up-or-down,recurring,weather,hide-from-new",
@@ -77,14 +82,6 @@ GENERIC_TAGS = {
     "sports", "games", "esports", "hide-from-new", "props",
 }
 EXCLUDE_TITLE = re.compile(r"\bvs\.?\b|up or down|price of .* on|above .* on|highest temperature", re.I)
-
-STOPWORDS = {
-    "will", "who", "what", "which", "when", "where", "how", "the", "and", "for", "with", "by",
-    "before", "after", "end", "new", "next", "many", "much", "be", "in", "of", "on", "to",
-    "january", "february", "march", "april", "may", "june", "july", "august", "september",
-    "october", "november", "december", "2026", "2027", "2028", "yes", "no", "out", "win",
-}
-
 
 # ---------------------------------------------------------------- API
 
@@ -211,7 +208,7 @@ def exa_analyze(e, model=None, focus=None, platform="Polymarket"):
     query = (
         f"{platform}-Frage: \"{e.get('title')}\"\n"
         f"Frist/Enddatum: {end or 'unbekannt'}\n"
-        f"Aktuelle Marktpreise (Ja-Preis je Antwort): {market_prices(e)}\n"
+        f"Aktuelle Marktpreise (Ja-Preis je Antwort): {market_prices(e.get('_event') or e)}\n"
         f"Aufloesungsregeln: {rules}\n"
         "Was sagen die neuesten Nachrichten? Welche Antwort ist im Vergleich zu den Quellen "
         "am ehesten falsch bepreist?"
@@ -262,27 +259,17 @@ def exa_analyze(e, model=None, focus=None, platform="Polymarket"):
 
 
 def analyze_all(events):
-    """Analysiert die volumenstaerksten neuen Events (max. EXA_MAX_PER_RUN).
-    Schritt 1: Hauptmodell waehlt die am ehesten falsch bepreiste Antwort.
-    Schritt 2: Vergleichsmodell bewertet genau diese Antwort (gleiche Basis fuer den Vergleich)."""
-    if not EXA_API_KEY or EXA_MAX_PER_RUN <= 0:
+    """Haupt- und Vergleichsmodell bewerten jede Antwort gezielt (ein Eintrag = eine Antwort)."""
+    if not EXA_API_KEY:
         return
-    todo = sorted(events, key=lambda e: -float(e.get("volume") or 0))[:EXA_MAX_PER_RUN]
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        for e, res in zip(todo, pool.map(lambda x: exa_analyze(x, EXA_MODEL_MAIN), todo)):
-            if res:
-                e["_exa"] = res
-    if EXA_MODEL_PRO:
-        def run_pro(x):
-            m, _, _ = pick_market(x)
-            if not m:
-                return None
-            focus = m.get("groupItemTitle") if len(open_markets(x)) > 1 else None
-            return exa_analyze(x, EXA_MODEL_PRO, focus)
+    todo = events
+    for key, model in (("_exa", EXA_MODEL_MAIN), ("_exa_pro", EXA_MODEL_PRO)):
+        if not model:
+            continue
         with ThreadPoolExecutor(max_workers=4) as pool:
-            for e, res in zip(todo, pool.map(run_pro, todo)):
+            for e, res in zip(todo, pool.map(lambda x: exa_analyze(x, model, x.get("_focus")), todo)):
                 if res:
-                    e["_exa_pro"] = res
+                    e[key] = res
     for key, name in (("_exa", EXA_MODEL_MAIN), ("_exa_pro", EXA_MODEL_PRO)):
         if not name:
             continue
@@ -375,20 +362,6 @@ def attach_books(events):
             e["_book"] = b
 
 
-def trade_short(e, key="_exa"):
-    """Telegram-Zeile mit echtem Einstiegspreis."""
-    t = trade_info(e, key)
-    if not t:
-        return ""
-    side = "Ja" if t["richtung"] == "ja" else "Nein"
-    if t["einstieg"] is None:
-        return f"💧 {side}: kein Orderbuch"
-    flag = "✅ handelbar" if t["handelbar"] else f"⚠️ {t['grund']}"
-    edge = "" if t["edge"] is None else f" · Edge nach Einstieg <b>{t['edge']:+.1f} PP</b>"
-    return (f"💧 Einstieg {side} {t['einstieg']:.1f}¢ für {orderbook.TRADE_SIZE:.0f}$"
-            f" (Spread {t['spread']:.0f}¢){edge} · {flag}")
-
-
 def agreement(e):
     """Vergleich Haupt- vs. Vergleichsmodell auf derselben Antwort."""
     s1, p1 = exa_direction(e, "_exa")
@@ -404,36 +377,6 @@ def agreement(e):
 
 
 # ---------------------------------------------------------------- Gruppierung
-
-def keywords(title):
-    words = re.findall(r"[A-Z][A-Za-z0-9'\.\-]{2,}", title or "")
-    return {w.strip(".'").lower() for w in words} - STOPWORDS
-
-
-def group_events(events):
-    """Fasst Events zum selben Thema zusammen: mindestens 2 gemeinsame
-    Schluesselwoerter im Titel (z. B. 'Jensen Huang') oder mindestens
-    2 gemeinsame spezifische Tags (z. B. 'faa' + 'outage')."""
-    parent = list(range(len(events)))
-
-    def find(i):
-        while parent[i] != i:
-            parent[i] = parent[parent[i]]
-            i = parent[i]
-        return i
-
-    kws = [keywords(e.get("title")) for e in events]
-    tgs = [tag_slugs(e) - GENERIC_TAGS for e in events]
-    for i in range(len(events)):
-        for j in range(i + 1, len(events)):
-            if len(kws[i] & kws[j]) >= 2 or len(tgs[i] & tgs[j]) >= 2:
-                parent[find(i)] = find(j)
-    groups = {}
-    for i, e in enumerate(events):
-        groups.setdefault(find(i), []).append(e)
-    out = [sorted(g, key=lambda e: -float(e.get("volume") or 0)) for g in groups.values()]
-    return sorted(out, key=lambda g: -sum(float(e.get("volume") or 0) for e in g))
-
 
 def topic_name(group):
     """Name des Themas: das spezifische Tag, das in den meisten Events der Gruppe vorkommt."""
@@ -471,36 +414,9 @@ def top_answers(e, n=3):
             continue
         rows.append((p, m.get("groupItemTitle") or ""))
     if len(rows) == 1:
-        return f"Ja {rows[0][0] * 100:.0f}%"
+        return f"{escape(rows[0][1] or 'Ja')} {rows[0][0] * 100:.0f}%"
     rows.sort(reverse=True)
     return " · ".join(f"{escape(name[:25])} {p * 100:.0f}%" for p, name in rows[:n])
-
-
-def event_line(e, now):
-    created = parse_time(e.get("createdAt"))
-    age_h = (now - created).total_seconds() / 3600 if created else 0
-    age = f"{age_h:.0f}h alt" if age_h < 48 else f"{age_h / 24:.0f} Tage alt"
-    line = (f'<a href="https://polymarket.com/event/{e.get("slug", "")}">{escape(e.get("title") or "")}</a>\n'
-            f'   {money(e.get("volume"))} Vol · {money(e.get("liquidity"))} Liq · {age}\n'
-            f'   {top_answers(e)}')
-    if e.get("_exa"):
-        line += "\n   " + exa_short(e["_exa"], model_label(EXA_MODEL_MAIN))
-    if e.get("_exa_pro"):
-        line += "\n   " + exa_short(e["_exa_pro"], model_label(EXA_MODEL_PRO), reason_len=150)
-        agree = agreement(e)
-        if agree:
-            line += "\n   " + agree
-    ts = trade_short(e)
-    if ts:
-        line += "\n   " + ts
-    if e.get("_ara"):
-        line += "\n   " + exa_short(e["_ara"], "ArAIstotle", reason_len=150)
-        ta = trade_short(e, "_ara")
-        if ta:
-            line += "\n   " + ta
-    elif e.get("_ara_pending"):
-        line += "\n   ⏳ ArAIstotle-Analyse läuft – Ergebnis kommt in die Tabelle"
-    return line
 
 
 def pro_html(e):
@@ -573,7 +489,7 @@ def build_html(groups, now, stamp):
                 f"{trade_cell}"
                 "</tr>"
             )
-    cols = ["Art", "Thema", "Event", "Volumen", "Liquidität", "Alter", "Top-Antworten (Ja-Preis)",
+    cols = ["Art", "Thema", "Event", "Volumen", "Liquidität", "Alter", "Antwort (Ja-Preis)",
             "Exa-Analyse", f"Einstieg ({orderbook.TRADE_SIZE:.0f} $, ≤{orderbook.FILL_WINDOW:.0f}¢)"]
     head = "".join(f'<th onclick="sortBy({i})">{c}</th>' for i, c in enumerate(cols))
     return f"""<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
@@ -587,9 +503,8 @@ th{{background:#0b5f3a;color:#fff;cursor:pointer;position:sticky;top:0}}
 td.n{{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}}
 tr:hover{{background:#f0fff6}} a{{color:#0b5fff;text-decoration:none}}
 p{{color:#444;font-size:14px;max-width:900px}}</style></head><body>
-<h2>Neue Märkte – {stamp} – {len(rows)} Events</h2>
-<p>Allgemein: neu in den letzten {MAX_AGE_HOURS:.0f} h, ab {money(MIN_VOLUME)} Volumen (ohne Sport, Krypto-Preise, Wetter, wiederkehrende Märkte).
-Esports: neu in den letzten {ESPORTS_MAX_AGE_HOURS / 24:.0f} Tagen, ab {money(ESPORTS_MIN_VOLUME)} Volumen, keine Spielwetten.
+<h2>Neue Märkte – {stamp} – {len(rows)} Antworten</h2>
+<p>Neu in den letzten {MAX_AGE_HOURS:.0f} h, ab {money(MIN_VOLUME)} Volumen. Nur Firmen &amp; Technik, alle Antworten mit Ja-Preis {P_LOW:.0f}–{P_HIGH:.0f} %.
 Exa-Analyse: 🟢 unterbewertet · 🔴 überbewertet · ⚪ fair · ❔ unklar – automatische KI-Einschätzung, immer selbst prüfen.
 Spaltenkopf anklicken zum Sortieren.</p>
 <input id="q" placeholder="Suchen …" oninput="filter()">
@@ -719,7 +634,7 @@ def log_markets(events, now):
         t = trade_info(e) or {}
         rows.append({
             "erfasst_am": now.strftime("%Y-%m-%d %H:%M"),
-            "event_id": e.get("id"),
+            "event_id": (e.get("_event") or e).get("id"),
             "event_slug": e.get("slug", ""),
             "event": e.get("title", ""),
             "art": "Esports" if e.get("_esports") else "Allgemein",
@@ -783,9 +698,8 @@ def ara_fields(e, mkt):
     }
 
 
-# ArAIstotle laeuft seit 14.12.2026 nur noch bei eSports-Props und Endspurt 65-75 % (Credits sparen).
-# NEW_ARAISTOTLE=1 schaltet es im Neue-Maerkte-Alarm wieder ein.
-ARA_IN_NEW = os.environ.get("NEW_ARAISTOTLE", "0").strip() == "1"
+# Seit 02.01.2027 wieder fuer alle neuen Maerkte an. NEW_ARAISTOTLE=0 schaltet es aus.
+ARA_IN_NEW = (os.environ.get("NEW_ARAISTOTLE") or "1").strip() != "0"
 
 
 def run_araistotle(events, state):
@@ -808,7 +722,7 @@ def run_araistotle(events, state):
         e["_ara"] = a
     pend = state.setdefault("ara_pending", {})
     now_iso = datetime.now(timezone.utc).isoformat()
-    waiting = set(info.get("pending_keys") or [])
+    waiting = set(info.get("pending_keys") or []) | set(info.get("rest_keys") or [])
     for key, mid, name in items:
         if key in waiting:
             by_id[key]["_ara_pending"] = True
@@ -826,15 +740,17 @@ def set_ara_signal(a, mkt):
 
 
 def fill_pending_araistotle(state):
-    """Im letzten Lauf angestossene ArAIstotle-Analysen abholen und im Protokoll nachtragen."""
+    """Im letzten Lauf nicht fertige ArAIstotle-Analysen abholen und im Protokoll nachtragen.
+    Rueckgabe: ({market_id: antwort}, info)."""
     pend = state.get("ara_pending") or {}
     if not pend or not ARA_IN_NEW or not araistotle.enabled():
         if pend and not ARA_IN_NEW:
             state["ara_pending"] = {}
-        return {}
+        return {}, {}
     limit = datetime.now(timezone.utc) - timedelta(days=2)
     pend = {k: v for k, v in pend.items() if (parse_time(v.get("seit")) or limit) > limit}
-    res, info = araistotle.analyze([(mid, mid, v.get("name") or "Ja") for mid, v in pend.items()])
+    res, info = araistotle.analyze([(mid, mid, v.get("name") or "Ja") for mid, v in pend.items()], wait=120)
+    offen = set(info.get("pending_keys") or []) | set(info.get("rest_keys") or [])
     if res:
         import csv
         try:
@@ -864,8 +780,8 @@ def fill_pending_araistotle(state):
             w.writeheader()
             w.writerows(rows)
         print(f"ArAIstotle: {len(res)} Analysen aus dem letzten Lauf nachgetragen")
-    state["ara_pending"] = {k: v for k, v in pend.items() if k not in res}
-    return info
+    state["ara_pending"] = {k: v for k, v in pend.items() if k in offen}
+    return res, info
 
 
 def orderbook_num(v):
@@ -891,6 +807,119 @@ def save_state(state):
         json.dump(state, f)
 
 
+# ---------------------------------------------------------------- Firmen & Technik: je Antwort ein Eintrag
+
+def antworten(e):
+    """Zerlegt ein Event in seine offenen Antworten mit Ja-Preis P_LOW bis P_HIGH."""
+    mk = open_markets(e)
+    out = []
+    for m, p in mk:
+        if not (P_LOW <= p * 100 <= P_HIGH) or m.get("acceptingOrders") is False:
+            continue
+        # Leeres Orderbuch: Polymarket zeigt dann 50 %, obwohl es noch keinen Preis gibt. Spaeter erneut ansehen.
+        if float(m.get("bestBid") or 0) <= 0.01 and float(m.get("bestAsk") or 1) >= 0.99:
+            continue
+        out.append({**e, "id": str(m.get("id")), "markets": [m], "_event": e,
+                    "_focus": (m.get("groupItemTitle") or m.get("question")) if len(mk) > 1 else None})
+    return out
+
+
+def alter_stunden(e, now):
+    t = parse_time(e.get("createdAt"))
+    return None if t is None else (now - t).total_seconds() / 3600
+
+
+def preise_schreiben(events, now):
+    """Preise aller neuen Firmen-/Technik-Maerkte in den ersten 48 Stunden (unabhaengig vom Volumen)."""
+    import exa_tracker as et
+    cent = lambda v: "" if et.num(v) is None else round(et.num(v) * 100, 1)
+    rows = []
+    for e in events:
+        alter = alter_stunden(e, now)
+        if alter is None or alter > PREIS_STUNDEN:
+            continue
+        for m, p in open_markets(e):
+            rows.append({"zeit": now.strftime("%Y-%m-%d %H:%M"), "event_id": e.get("id"),
+                         "market_id": m.get("id"), "antwort": m.get("groupItemTitle") or "Ja",
+                         "alter_h": round(alter, 1), "ja_prozent": round(p * 100, 1),
+                         "ja_bid": cent(m.get("bestBid")), "ja_ask": cent(m.get("bestAsk")),
+                         "volumen": round(et.num(m.get("volumeNum")) or et.num(m.get("volume")) or 0),
+                         "quelle": "live"})
+    # Lueckenloser Stundenverlauf: einmal je Markt, sobald die 48 Stunden vorbei sind
+    fertig = {r["market_id"] for r in et.read_csv(PREIS_FILE) if r["quelle"] == "verlauf"}
+    todo = [(e, m) for e in events if PREIS_STUNDEN < (alter_stunden(e, now) or 0)
+            and float(e.get("volume") or 0) >= MIN_VOLUME
+            for m, _ in open_markets(e) if str(m.get("id")) not in fertig]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for (e, m), punkte in zip(todo, pool.map(lambda x: orderbook.price_history(
+                x[1], parse_time(x[0]["createdAt"]), PREIS_STUNDEN), todo)):
+            start = parse_time(e["createdAt"]).timestamp()
+            for t, p in punkte:
+                rows.append({"zeit": datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d %H:%M"),
+                             "event_id": e.get("id"), "market_id": m.get("id"),
+                             "antwort": m.get("groupItemTitle") or "Ja", "alter_h": round((t - start) / 3600, 1),
+                             "ja_prozent": round(p * 100, 1), "quelle": "verlauf"})
+    if rows:
+        orderbook.csv_append(PREIS_FILE, PREIS_FIELDS, rows)
+    print(f"Preisverlauf: {len(rows)} Zeilen ({len(todo)} Märkte nachgeladen)")
+
+
+def probs_of(e):
+    """Ja-% je Tool fuer paper.signale()."""
+    return {"ArAIstotle": exa_prob(e, "_ara"), "Exa": exa_prob(e, "_exa"), "Exa Pro": exa_prob(e, "_exa_pro")}
+
+
+def event_kopf(e, now):
+    alter = alter_stunden(e, now) or 0
+    return (f'🆕 <a href="https://polymarket.com/event/{e.get("slug", "")}"><b>{escape(e.get("title") or "")}</b></a>\n'
+            f'   {money(e.get("volume"))} Vol · ' + (f"{alter:.0f} h alt" if alter < 48 else f"{alter / 24:.0f} Tage alt")
+            + f' · Ende {(e.get("endDate") or "")[:10] or "offen"}')
+
+
+def antwort_block(e, trades):
+    """Eine Antwort: Marktpreis und je Tool Seite, Hoechstpreis und Verkaufspreis."""
+    m, p = open_markets(e)[0]
+    b = e.get("_book") or {}
+    sp = orderbook.spread(b, "ja") if b else None
+    line = (f'• <b>{escape(str(m.get("groupItemTitle") or "Ja")[:60])}</b>: Markt Ja {p * 100:.0f} %'
+            + (f" · Spread {sp:.0f} ¢" if sp is not None else ""))
+    for tool, key in (("ArAIstotle", "_ara"), ("Exa", "_exa"), ("Exa Pro", "_exa_pro")):
+        a, t = e.get(key), trades.get((str(m.get("id")), tool))
+        icon = paper.ICON[tool]
+        if t:
+            line += "\n" + paper.signal_zeile(t, (a or {}).get("begruendung") if tool != "Exa Pro" else "")
+        elif a:
+            v = exa_prob(e, key)
+            line += f"\n   {icon} {tool}: " + ("unklar" if v is None else f"Ja {v:.0f} %, kein Trade")
+        elif tool == "ArAIstotle" and e.get("_ara_pending"):
+            line += f"\n   {icon} ArAIstotle rechnet noch, kommt als Nachtrag"
+    return line
+
+
+def nachtrag(res, now):
+    """ArAIstotle-Ergebnisse aus frueheren Laeufen: Paper-Trade anlegen, Telegram-Bloecke zurueckgeben."""
+    if not res:
+        return []
+    import exa_tracker as et
+    ms = {k: m for k, m in et.fetch_markets(list(res)).items() if not m.get("closed")}
+    ev = lambda m: (m.get("events") or [{}])[0]
+    trades = paper.signale([(paper.NEU, m, ev(m), {"ArAIstotle": res[k].get("einschaetzung_prozent")})
+                            for k, m in ms.items()], now)
+    return [f'• <a href="https://polymarket.com/event/{t["event_slug"]}">{escape(t["frage"][:110])}</a>\n'
+            + paper.signal_zeile(t, res[mid].get("begruendung")) for (mid, _), t in trades.items()]
+
+
+def credit_hinweis(info, leer):
+    credits = info.get("credits_left")
+    if info.get("fehler") and "credit" in info["fehler"].lower():
+        return "\n🚨 <b>Facticity-Credits leer</b> – ArAIstotle analysiert nicht mehr. Aufladen auf app.facticity.ai"
+    if credits is not None and credits < araistotle.LOW_CREDITS:
+        return f"\n⚠️ Facticity-Credits fast leer: noch {credits:.0f} (neue Analyse = 10)"
+    if info.get("fehler") and leer:
+        return f"\n⚠️ ArAIstotle nicht erreichbar: {escape(info['fehler'][:150])}"
+    return ""
+
+
 # ---------------------------------------------------------------- Main
 
 def main():
@@ -898,51 +927,42 @@ def main():
         raise SystemExit("TELEGRAM_BOT_TOKEN oder TELEGRAM_CHAT_ID fehlt – Secrets prüfen.")
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(hours=MAX_AGE_HOURS)
-
-    events = [
-        e for e in fetch_new_events(cutoff, MIN_VOLUME)
-        if (parse_time(e.get("createdAt")) or now) >= cutoff
-        and float(e.get("volume") or 0) >= MIN_VOLUME
-        and not is_junk(e)
-    ]
-
-    # Esports: alles ausser Spielwetten (Roster, Transfers, Turniersieger, Props, Awards)
-    if ESPORTS_IN_ALARM and ESPORTS_MIN_VOLUME > 0:
-        es_cutoff = now - timedelta(hours=ESPORTS_MAX_AGE_HOURS)
-        known_ids = {str(e["id"]) for e in events}
-        for e in fetch_new_events(es_cutoff, ESPORTS_MIN_VOLUME, tag="esports"):
-            if (str(e["id"]) in known_ids
-                    or (parse_time(e.get("createdAt")) or now) < es_cutoff
-                    or float(e.get("volume") or 0) < ESPORTS_MIN_VOLUME
-                    or MATCH_RE.search(e.get("title") or "")):
-                continue
-            e["_esports"] = True
-            events.append(e)
+    alle = [e for e in fetch_new_events(cutoff, 0)
+            if (parse_time(e.get("createdAt")) or now) >= cutoff and not is_junk(e) and themen.passt(e)]
+    try:
+        preise_schreiben(alle, now)
+    except Exception as ex:
+        print("Preisverlauf fehlgeschlagen:", ex)
+    events = [e for e in alle if float(e.get("volume") or 0) >= MIN_VOLUME]
 
     state = load_state()
-    seen = state.get("seen", {})
-    first_run = not state.get("initialized")
-
-    fresh = [e for e in events if str(e["id"]) not in seen]
-    for e in fresh:
-        seen[str(e["id"])] = now.isoformat()
-
-    # Gemeldete Events 30 Tage merken
+    seen = state.get("seen", {})          # Events, die schon vor der Umstellung gemeldet wurden
+    maerkte = state.get("maerkte", {})    # gepruefte Antworten (market_id)
     keep_after = now - timedelta(days=30)
     seen = {k: v for k, v in seen.items() if (parse_time(v) or now) >= keep_after}
-    state.update({"initialized": True, "seen": seen})
-    save_state(state)
+    maerkte = {k: v for k, v in maerkte.items() if (parse_time(v) or now) >= keep_after}
 
-    # ArAIstotle-Analysen aus dem letzten Lauf nachtragen (sind inzwischen fertig)
-    ara_info = {}
+    fresh = [a for e in sorted(events, key=lambda e: e.get("createdAt") or "") if str(e["id"]) not in seen
+             for a in antworten(e) if a["id"] not in maerkte]
+    rest = len(fresh) - MAX_PER_RUN
+    fresh = fresh[:MAX_PER_RUN]           # aelteste zuerst; der Rest bleibt fuer den naechsten Lauf
+    maerkte.update({a["id"]: now.isoformat() for a in fresh})
+    state.update({"initialized": True, "seen": seen, "maerkte": maerkte})
+
+    # ArAIstotle-Analysen aus frueheren Laeufen nachtragen
+    ara_info, late = {}, []
     try:
-        ara_info = fill_pending_araistotle(state)
+        res, ara_info = fill_pending_araistotle(state)
+        late = nachtrag(res, now)
     except Exception as ex:
         print("ArAIstotle-Nachtrag fehlgeschlagen:", ex)
     save_state(state)
 
+    now_local = now.astimezone(TZ).strftime("%d.%m. %H:%M")
+    if late:
+        send_blocks(f"🧠 <b>ArAIstotle-Nachtrag</b> ({now_local})" + credit_hinweis(ara_info, False), late)
     if not fresh:
-        print(f"Keine neuen Events (geprüft: {len(events)})")
+        print(f"Keine neuen Märkte (geprüft: {len(events)} Events)")
         return
 
     analyze_all(fresh)
@@ -953,6 +973,11 @@ def main():
         print("ArAIstotle-Fehler:", ex)
     save_state(state)
     log_markets(fresh, now)
+    trades = {}
+    try:
+        trades = paper.signale([(paper.NEU, e["markets"][0], e["_event"], probs_of(e)) for e in fresh], now)
+    except Exception as ex:
+        print("Paper-Trade-Fehler:", ex)
 
     # Google Sheet sofort mit den neuen Maerkten aktualisieren (Fehler stoppen den Alarm nicht)
     sheet_link = ""
@@ -963,36 +988,27 @@ def main():
             sheet_link = f'\n📄 <a href="{exa_tracker.gsheet.sheet_url()}">Tracking-Tabelle öffnen</a>'
         except Exception as ex:
             print("Google-Sheet-Fehler:", ex)
+        paper.sync_sheet(paper.load())
 
-    groups = group_events(fresh)
+    je_event = {}
+    for e in fresh:
+        je_event.setdefault(str(e["_event"]["id"]), []).append(e)
     blocks = []
-    for g in groups:
-        if len(g) == 1:
-            icon = "🎮" if g[0].get("_esports") else "🆕"
-            blocks.append(icon + " " + event_line(g[0], now))
-        else:
-            total = sum(float(e.get("volume") or 0) for e in g)
-            icon = "🎮" if all(e.get("_esports") for e in g) else "🧵"
-            head = f"{icon} <b>{escape(topic_name(g))}: {len(g)} neue Märkte</b> ({money(total)} gesamt)"
-            blocks.append(head + "\n" + "\n".join("• " + event_line(e, now) for e in g[:6]))
-
-    now_local = now.astimezone(TZ).strftime("%d.%m. %H:%M")
-    title = "Neue Märkte der letzten" if first_run else "Neue Märkte"
-    header = (f"🆕 <b>{title} {MAX_AGE_HOURS:.0f}h</b> ({now_local})" if first_run
-              else f"🆕 <b>{title}</b> ab {money(MIN_VOLUME)} Volumen ({now_local})")
-    credits = ara_info.get("credits_left")
-    if ara_info.get("fehler") and "credit" in ara_info["fehler"].lower():
-        header += "\n🚨 <b>Facticity-Credits leer</b> – ArAIstotle analysiert nicht mehr. Aufladen auf app.facticity.ai"
-    elif credits is not None and credits < araistotle.LOW_CREDITS:
-        header += f"\n⚠️ Facticity-Credits fast leer: noch {credits:.0f} (neue Analyse = 10)"
-    elif ara_info.get("fehler") and not any(e.get("_ara") for e in fresh):
-        header += f"\n⚠️ ArAIstotle nicht erreichbar: {escape(ara_info['fehler'][:150])}"
+    for gruppe in je_event.values():
+        teile = [antwort_block(e, trades) for e in gruppe]
+        blocks.append(event_kopf(gruppe[0]["_event"], now) + "\n" + teile[0])
+        blocks.extend(teile[1:])
+    header = (f"🆕 <b>Neue Märkte: Firmen &amp; Technik</b> ({now_local})\n{len(fresh)} Antworten in "
+              f"{len(je_event)} Märkten, ab {money(MIN_VOLUME)} Volumen, Ja {P_LOW:.0f} bis {P_HIGH:.0f} %"
+              + (f" · {rest} weitere im nächsten Lauf" if rest > 0 else "")
+              + f"\nNicht gekauft nach {paper.ORDER_STUNDEN:.0f} h: Order löschen")
+    header += credit_hinweis(ara_info, not any(e.get("_ara") for e in fresh))
     send_blocks(header + sheet_link, blocks)
 
     stamp = now.astimezone(TZ).strftime("%Y-%m-%d_%H%M")
-    send_document(f"neue_maerkte_{stamp}.html", build_html(groups, now, stamp),
-                  f"🆕 {len(fresh)} neue Märkte – im Browser öffnen")
-    print(f"{len(fresh)} neue Events gemeldet")
+    send_document(f"neue_maerkte_{stamp}.html", build_html(list(je_event.values()), now, stamp),
+                  f"🆕 {len(fresh)} neue Antworten – im Browser öffnen")
+    print(f"{len(fresh)} neue Antworten gemeldet")
 
 
 if __name__ == "__main__":

@@ -3,7 +3,7 @@ name: Endspurt-Scanner
 on:
   schedule:
     # 4x täglich: 8, 12, 16 und 20 Uhr Wien. Start 7 Minuten vorher, weil GitHub zur vollen Stunde
-    # oft verspätet startet und der Lauf bis zu 15 min auf ArAIstotle (65–75 %) wartet.
+    # oft verspätet startet und der Lauf bis zu 15 min auf ArAIstotle wartet.
     # Winterzeit (UTC+1): 07:53 / 11:53 / 15:53 / 19:53 Wien. Ab Sommerzeit (29.03.2027) eine Stunde
     # später -> dann auf "53 5,9,13,17 * * *" umstellen.
     - cron: "53 6,10,14,18 * * *"
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   endgame:
     runs-on: ubuntu-latest
-    timeout-minutes: 45   # wartet bis zu 15 min auf ArAIstotle (65–75 %)
+    timeout-minutes: 45   # wartet bis zu 15 min auf ArAIstotle
     steps:
       - uses: actions/checkout@v4
 
@@ -37,12 +37,15 @@ jobs:
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
           FACTICITY_API_KEY: ${{ secrets.FACTICITY_API_KEY }}
           ARAISTOTLE_LOW_CREDITS: ${{ vars.ARAISTOTLE_LOW_CREDITS }}
-          ENDGAME_ARAISTOTLE: ${{ vars.ENDGAME_ARAISTOTLE || '1' }}
+          ENDGAME_ARAISTOTLE: "1"
+          THEMEN_FILTER: "1"
+          ENDGAME_P_LOW: "10"
+          ENDGAME_P_HIGH: "90"
           ENDGAME_ARA_WAIT: ${{ vars.ENDGAME_ARA_WAIT || '900' }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           GOOGLE_SHEET_ID: ${{ vars.GOOGLE_SHEET_ID }}
-          ENDGAME_EXA_MAX: ${{ vars.ENDGAME_EXA_MAX || '100' }}
-          ENDGAME_MIN_VOLUME: ${{ vars.ENDGAME_MIN_VOLUME || '2000' }}
+          ENDGAME_EXA_MAX: "100"
+          ENDGAME_MIN_VOLUME: "2000"
           COMP_MIN_EDGE: ${{ vars.COMP_MIN_EDGE || '10' }}
         run: python endgame.py
 
