@@ -430,6 +430,20 @@
 "seite": "nein",
 "start": "2026-12-26 19:30"
 },
+"KXAPRPOTUS-27JAN08-37.9": {
+"antwort": "37.8 to 38.0",
+"event": "Trump's approval rating on Jan 8, 2027?",
+"event_ticker": "KXAPRPOTUS-27JAN08",
+"fav0": 72.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the President's approval rating be between 37.8 and 38.0 according to RealClearPolitics?",
+"gekauft": {},
+"kategorie": "Politics",
+"schliesst": "2027-01-08T16:00",
+"seite": "nein",
+"start": "2027-01-02 01:21"
+},
 "KXARTISTSTREAMSY-BIEBS26DEC31-19.0B": {
 "antwort": "Above 19B",
 "event": "Justin Bieber Streams in 2026",
@@ -630,6 +644,10 @@
 "fertig": false,
 "frage": "Will there be more than 190 transit calls through the Bab el-Mandeb Strait from Dec 28, 2026 to Jan 3, 2027?",
 "gekauft": {
+"2-5d:1": "2027-01-02 01:21",
+"2-5d:2": "2027-01-02 01:21",
+"2-5d:3": "2027-01-02 01:21",
+"2-5d:5": "2027-01-02 01:21",
 "24h:1": "2026-12-30 01:59",
 "24h:2": "2026-12-30 01:59",
 "24h:3": "2026-12-29 21:23",
@@ -941,6 +959,67 @@
 "seite": "ja",
 "start": "2026-12-18 22:54"
 },
+"KXBRENTD-27JAN0417-T93": {
+"antwort": "Above $93",
+"event": "Crude oil (Brent) price on Jan 4, 2027 at 5:00 PM EST?",
+"event_ticker": "KXBRENTD-27JAN0417",
+"fav0": 68.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the brent crude oil close price be above 93 USD/Bbl on January 04, 2027 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:3": "2027-01-02 01:21",
+"2-5d:5": "2027-01-02 01:21",
+"24h:3": "2027-01-02 01:21",
+"24h:5": "2027-01-02 01:21"
+},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T22:00",
+"seite": "ja",
+"start": "2027-01-02 01:21"
+},
+"KXBRENTD-27JAN0417-T95.50": {
+"antwort": "Above $95.50",
+"event": "Crude oil (Brent) price on Jan 4, 2027 at 5:00 PM EST?",
+"event_ticker": "KXBRENTD-27JAN0417",
+"fav0": 69.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the brent crude oil close price be above 95.50 USD/Bbl on January 04, 2027 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:2": "2027-01-02 01:21",
+"2-5d:3": "2027-01-02 01:21",
+"2-5d:5": "2027-01-02 01:21",
+"24h:2": "2027-01-02 01:21",
+"24h:3": "2027-01-02 01:21",
+"24h:5": "2027-01-02 01:21"
+},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T22:00",
+"seite": "nein",
+"start": "2027-01-02 01:21"
+},
+"KXBRENTD-27JAN0417-T96.00": {
+"antwort": "Above $96.00",
+"event": "Crude oil (Brent) price on Jan 4, 2027 at 5:00 PM EST?",
+"event_ticker": "KXBRENTD-27JAN0417",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the brent crude oil close price be above 96.00 USD/Bbl on January 04, 2027 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:2": "2027-01-02 01:21",
+"2-5d:3": "2027-01-02 01:21",
+"2-5d:5": "2027-01-02 01:21",
+"24h:2": "2027-01-02 01:21",
+"24h:3": "2027-01-02 01:21",
+"24h:5": "2027-01-02 01:21"
+},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T22:00",
+"seite": "nein",
+"start": "2027-01-02 01:21"
+},
 "KXBRENTMON-26DEC3117-T85.99": {
 "antwort": "Above $85.99",
 "event": "Brent crude oil price on Dec 31, 2026 at 5:00 PM EST?",
@@ -1023,6 +1102,24 @@
 "schliesst": "2026-12-31T22:00",
 "seite": "nein",
 "start": "2026-12-26 19:30"
+},
+"KXBRENTW-27JAN0817-T95.99": {
+"antwort": "Above $95.99",
+"event": "Crude oil (Brent) price on Jan 8, 2027 at 5:00 PM EST?",
+"event_ticker": "KXBRENTW-27JAN0817",
+"fav0": 66.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the brent crude oil close price be above 95.99 USD/Bbl on January 08, 2027 at 5:00 PM EST?",
+"gekauft": {
+"24h:2": "2027-01-02 01:21",
+"24h:3": "2027-01-02 01:21",
+"24h:5": "2027-01-02 01:21"
+},
+"kategorie": "Commodities",
+"schliesst": "2027-01-08T22:00",
+"seite": "nein",
+"start": "2027-01-02 01:21"
 },
 "KXBULLETBRAWL-26DEC19-HNAK": {
 "antwort": "Hikaru Nakamura",
@@ -1373,7 +1470,7 @@
 "event_ticker": "KXERCOTWESTW-25DEC26",
 "fav0": 71.5,
 "fee_mult": 1.0,
-"fertig": false,
+"fertig": true,
 "frage": "ERCOT West Hub average power price above $15/MWh, Week 53?",
 "gekauft": {},
 "kategorie": "Commodities",
@@ -1394,6 +1491,52 @@
 "schliesst": "2027-01-01T04:59",
 "seite": "nein",
 "start": "2026-12-27 06:05"
+},
+"KXGOLDD-27JAN0417-T3530": {
+"antwort": "Above $3530",
+"event": "Gold price on Jan 4, 2027 at 5:00 PM EST?",
+"event_ticker": "KXGOLDD-27JAN0417",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3530 USD/t.oz on January 04, 2027 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:1": "2027-01-02 01:21",
+"2-5d:2": "2027-01-02 01:21",
+"2-5d:3": "2027-01-02 01:21",
+"2-5d:5": "2027-01-02 01:21",
+"24h:1": "2027-01-02 01:21",
+"24h:2": "2027-01-02 01:21",
+"24h:3": "2027-01-02 01:21",
+"24h:5": "2027-01-02 01:21"
+},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T22:00",
+"seite": "ja",
+"start": "2027-01-02 01:21"
+},
+"KXGOLDD-27JAN0417-T3590": {
+"antwort": "Above $3590",
+"event": "Gold price on Jan 4, 2027 at 5:00 PM EST?",
+"event_ticker": "KXGOLDD-27JAN0417",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3590 USD/t.oz on January 04, 2027 at 5:00 PM EST?",
+"gekauft": {
+"2-5d:1": "2027-01-02 01:21",
+"2-5d:2": "2027-01-02 01:21",
+"2-5d:3": "2027-01-02 01:21",
+"2-5d:5": "2027-01-02 01:21",
+"24h:1": "2027-01-02 01:21",
+"24h:2": "2027-01-02 01:21",
+"24h:3": "2027-01-02 01:21",
+"24h:5": "2027-01-02 01:21"
+},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T22:00",
+"seite": "nein",
+"start": "2027-01-02 01:21"
 },
 "KXGOLDDIRY-26DEC31H1700-T3500": {
 "antwort": "3,500 or above",
@@ -1692,6 +1835,23 @@
 "schliesst": "2026-12-31T22:00",
 "seite": "nein",
 "start": "2026-12-26 23:48"
+},
+"KXGOLDW-27JAN0817-T3499.99": {
+"antwort": "Above $3499.99",
+"event": "Gold price on Jan 8, 2027 at 5:00 PM EST?",
+"event_ticker": "KXGOLDW-27JAN0817",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the gold close price be above 3499.99 USD/t.oz on January 08, 2027 at 5:00 PM EST?",
+"gekauft": {
+"24h:3": "2027-01-02 01:21",
+"24h:5": "2027-01-02 01:21"
+},
+"kategorie": "Commodities",
+"schliesst": "2027-01-08T22:00",
+"seite": "ja",
+"start": "2027-01-02 01:21"
 },
 "KXGONORRHEACOUNT-27JAN01-A425000": {
 "antwort": "Above 425k",
@@ -2643,6 +2803,20 @@
 "schliesst": "2026-12-29T04:59",
 "seite": "nein",
 "start": "2026-12-24 23:37"
+},
+"KXNFLFFWEEKTOP-2026W17RBT5-BROBINSON7": {
+"antwort": "Bijan Robinson",
+"event": "RB Fantasy Football Week 17 Top 5?",
+"event_ticker": "KXNFLFFWEEKTOP-2026W17RBT5",
+"fav0": 74.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Bijan Robinson: Top 5 RB in fantasy points for Week 17?",
+"gekauft": {},
+"kategorie": "Sports",
+"schliesst": "2027-01-05T04:59",
+"seite": "nein",
+"start": "2027-01-02 01:21"
 },
 "KXNYCBILLIONAIRES-26-122": {
 "antwort": "At least 1",
@@ -4343,6 +4517,160 @@
 "schliesst": "2027-01-04T23:30",
 "seite": "nein",
 "start": "2026-12-31 15:30"
+},
+"KXWTI-27JAN0418-T85.49": {
+"antwort": "Above $85.49",
+"event": "Oil Price (WTI) on Jan 4, 2027?",
+"event_ticker": "KXWTI-27JAN0418",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 85.49 USD/Bbl on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T23:30",
+"seite": "ja",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0418-T86.49": {
+"antwort": "Above $86.49",
+"event": "Oil Price (WTI) on Jan 4, 2027?",
+"event_ticker": "KXWTI-27JAN0418",
+"fav0": 66.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 86.49 USD/Bbl on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T23:30",
+"seite": "ja",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0418-T86.99": {
+"antwort": "Above $86.99",
+"event": "Oil Price (WTI) on Jan 4, 2027?",
+"event_ticker": "KXWTI-27JAN0418",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 86.99 USD/Bbl on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T23:30",
+"seite": "ja",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0418-T89.49": {
+"antwort": "Above $89.49",
+"event": "Oil Price (WTI) on Jan 4, 2027?",
+"event_ticker": "KXWTI-27JAN0418",
+"fav0": 65.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 89.49 USD/Bbl on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T23:30",
+"seite": "nein",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0418-T91.49": {
+"antwort": "Above $91.49",
+"event": "Oil Price (WTI) on Jan 4, 2027?",
+"event_ticker": "KXWTI-27JAN0418",
+"fav0": 75.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 91.49 USD/Bbl on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T23:30",
+"seite": "nein",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0418-T91.99": {
+"antwort": "Above $91.99",
+"event": "Oil Price (WTI) on Jan 4, 2027?",
+"event_ticker": "KXWTI-27JAN0418",
+"fav0": 71.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 91.99 USD/Bbl on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T23:30",
+"seite": "nein",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0418-T92.49": {
+"antwort": "Above $92.49",
+"event": "Oil Price (WTI) on Jan 4, 2027?",
+"event_ticker": "KXWTI-27JAN0418",
+"fav0": 73.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 92.49 USD/Bbl on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T23:30",
+"seite": "nein",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0418-T92.99": {
+"antwort": "Above $92.99",
+"event": "Oil Price (WTI) on Jan 4, 2027?",
+"event_ticker": "KXWTI-27JAN0418",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 92.99 USD/Bbl on Jan 4, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-04T23:30",
+"seite": "nein",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0518-T84.99": {
+"antwort": "Above $84.99",
+"event": "Oil Price (WTI) on Jan 5, 2027?",
+"event_ticker": "KXWTI-27JAN0518",
+"fav0": 74.5,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 84.99 USD/Bbl on Jan 5, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-05T23:30",
+"seite": "ja",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0518-T85.99": {
+"antwort": "Above $85.99",
+"event": "Oil Price (WTI) on Jan 5, 2027?",
+"event_ticker": "KXWTI-27JAN0518",
+"fav0": 70.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 85.99 USD/Bbl on Jan 5, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-05T23:30",
+"seite": "ja",
+"start": "2027-01-02 01:21"
+},
+"KXWTI-27JAN0518-T86.49": {
+"antwort": "Above $86.49",
+"event": "Oil Price (WTI) on Jan 5, 2027?",
+"event_ticker": "KXWTI-27JAN0518",
+"fav0": 70.0,
+"fee_mult": 1.0,
+"fertig": false,
+"frage": "Will the WTI crude oil settlement price be above 86.49 USD/Bbl on Jan 5, 2027?",
+"gekauft": {},
+"kategorie": "Commodities",
+"schliesst": "2027-01-05T23:30",
+"seite": "ja",
+"start": "2027-01-02 01:21"
 },
 "KXYTVIEWSHIGH-DRA27JAN-14.75M": {
 "antwort": "Above 14.75M",
