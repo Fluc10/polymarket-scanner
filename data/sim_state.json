@@ -1808,6 +1808,7 @@
 "fertig": false,
 "frage": "Will Jensen Huang say \"Quantum\" during his CES 2027 keynote?",
 "gekauft": {
+"2-5d:5": "2027-01-02 03:26",
 "24h:5": "2026-12-30 21:19"
 },
 "kategorie": "Big Tech",
@@ -1836,6 +1837,7 @@
 "fertig": false,
 "frage": "Will China's monthly inflation increase by 0.0% in December?",
 "gekauft": {
+"24h:3": "2027-01-02 03:26",
 "24h:5": "2027-01-01 16:39"
 },
 "kategorie": "CPI",
@@ -1905,7 +1907,7 @@
 "event": "US-Iran effective ceasefire continues through...?",
 "event_slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261231",
 "fav0": 67.0,
-"fertig": false,
+"fertig": true,
 "frage": "US x Iran effective ceasefire continues through January 2, 2027?",
 "gekauft": {},
 "kategorie": "Iran",
@@ -1918,7 +1920,7 @@
 "event": "US-Iran effective ceasefire continues through...?",
 "event_slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261231",
 "fav0": 72.5,
-"fertig": false,
+"fertig": true,
 "frage": "US x Iran effective ceasefire continues through January 3, 2027?",
 "gekauft": {
 "2-5d:2": "2027-01-01 16:39",
@@ -1938,7 +1940,7 @@
 "event": "US-Iran effective ceasefire continues through...?",
 "event_slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261231",
 "fav0": 66.5,
-"fertig": false,
+"fertig": true,
 "frage": "US x Iran effective ceasefire continues through January 4, 2027?",
 "gekauft": {},
 "kategorie": "Iran",
