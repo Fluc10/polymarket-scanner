@@ -167,16 +167,16 @@ def c(v):
     return f"{v:.1f}".rstrip("0").rstrip(".") if v % 1 else f"{v:.0f}"
 
 
-def signal_zeile(t, kurz=""):
-    """Telegram-Zeile mit Seite, Hoechstpreis, Verkaufspreis und Stand der Order."""
-    s = seite_text(t["seite"])
-    ende = "halten bis zum Ende" if t["quelle"] == ENDSPURT else f"verkaufen bei <b>{c(num(t['ziel']))} ¢</b>"
-    stand = (f"✅ sofort zu haben für {c(num(t['kaufpreis']))} ¢" if t["status"] == GEKAUFT
-             else "⏳ Limit-Order, Markt ist noch teurer")
-    line = (f"   {ICON[t['tool']]} {t['tool']}: {s} {c(num(t['schaetzung']))} % → <b>{s} bis "
-            f"{c(num(t['hoechstpreis']))} ¢</b> kaufen, {ende}\n      {stand}")
-    if kurz:
-        line += f"\n      <i>{escape(str(kurz).strip()[:200])}</i>"
+def markt_meldung(slug, titel, markt, probs, offen=()):
+    """Telegram-Block je Markt, bewusst kurz: Link, Marktpreis, je Tool Prozent und Abstand zum Markt (Ja-Seite)."""
+    line = (f'<a href="https://polymarket.com/event/{escape(slug or "")}">{escape(titel[:120])}</a>\n'
+            f"Markt: <b>{markt:.0f} %</b>")
+    for tool, p in probs.items():
+        if p is None:
+            line += f"\n{tool}: " + ("läuft noch" if tool in offen else "unklar")
+        else:
+            d = round(p) - round(markt)
+            line += f"\n{tool}: <b>{p:.0f} %</b> ({'±0' if d == 0 else f'{d:+d}'})"
     return line
 
 
@@ -417,25 +417,12 @@ def sync_sheet(rows):
             print("Google-Sheet-Fehler (Paper-Trades):", ex)
 
 
-def melden(ereignisse):
-    """Alles, was bei den eigenen Orders zu tun waere, in moeglichst wenigen Nachrichten."""
-    if not ereignisse:
-        return
-    msg = kopf = "📒 <b>Orders und Trades: Änderungen</b>"
-    for t, text in ereignisse:
-        b = (f'\n\n<a href="https://polymarket.com/event/{escape(t["event_slug"])}">{escape(t["frage"][:110])}</a>'
-             f"\n{ICON[t['tool']]} {t['tool']} · {seite_text(t['seite'])}: {text}")
-        if len(msg) + len(b) > 3800:
-            et.send(msg)
-            msg = kopf + " (Fortsetzung)"
-        msg += b
-    et.send(msg)
-
-
 def main():
+    # Ohne Telegram-Meldung (Wunsch vom 02.01.2027: nur das Wesentliche). Stand im Google Sheet, Verlauf im Log.
     rows, ereignisse = update(datetime.now(timezone.utc))
+    for t, text in ereignisse:
+        print(f"  {t['tool']} · {t['frage'][:80]} · {seite_text(t['seite'])}: {text}")
     sync_sheet(rows)
-    melden(ereignisse)
 
 
 if __name__ == "__main__":

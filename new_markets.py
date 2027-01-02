@@ -771,31 +771,10 @@ def probs_of(e):
     return {"ArAIstotle": exa_prob(e, "_ara"), "Exa": exa_prob(e, "_exa"), "Exa Pro": exa_prob(e, "_exa_pro")}
 
 
-def event_kopf(e, now):
-    alter = alter_stunden(e, now) or 0
-    return (f'🆕 <a href="https://polymarket.com/event/{e.get("slug", "")}"><b>{escape(e.get("title") or "")}</b></a>\n'
-            f'   {money(e.get("volume"))} Vol · ' + (f"{alter:.0f} h alt" if alter < 48 else f"{alter / 24:.0f} Tage alt")
-            + f' · Ende {(e.get("endDate") or "")[:10] or "offen"}')
-
-
-def antwort_block(e, trades):
-    """Eine Antwort: Marktpreis und je Tool Seite, Hoechstpreis und Verkaufspreis."""
+def antwort_block(e):
     m, p = open_markets(e)[0]
-    b = e.get("_book") or {}
-    sp = orderbook.spread(b, "ja") if b else None
-    line = (f'• <b>{escape(str(m.get("groupItemTitle") or "Ja")[:60])}</b>: Markt Ja {p * 100:.0f} %'
-            + (f" · Spread {sp:.0f} ¢" if sp is not None else ""))
-    for tool, key in (("ArAIstotle", "_ara"), ("Exa", "_exa"), ("Exa Pro", "_exa_pro")):
-        a, t = e.get(key), trades.get((str(m.get("id")), tool))
-        icon = paper.ICON[tool]
-        if t:
-            line += "\n" + paper.signal_zeile(t, (a or {}).get("begruendung") if tool != "Exa Pro" else "")
-        elif a:
-            v = exa_prob(e, key)
-            line += f"\n   {icon} {tool}: " + ("unklar" if v is None else f"Ja {v:.0f} %, kein Trade")
-        elif tool == "ArAIstotle" and e.get("_ara_pending"):
-            line += f"\n   {icon} ArAIstotle rechnet noch, kommt als Nachtrag"
-    return line
+    return paper.markt_meldung(e.get("slug"), paper.frage_von(m, e["_event"]), p * 100, probs_of(e),
+                               offen=("ArAIstotle",) if e.get("_ara_pending") else ())
 
 
 def nachtrag(res, now):
@@ -805,10 +784,11 @@ def nachtrag(res, now):
     import exa_tracker as et
     ms = {k: m for k, m in et.fetch_markets(list(res)).items() if not m.get("closed")}
     ev = lambda m: (m.get("events") or [{}])[0]
-    trades = paper.signale([(paper.NEU, m, ev(m), {"ArAIstotle": res[k].get("einschaetzung_prozent")})
-                            for k, m in ms.items()], now)
-    return [f'• <a href="https://polymarket.com/event/{t["event_slug"]}">{escape(t["frage"][:110])}</a>\n'
-            + paper.signal_zeile(t, res[mid].get("begruendung")) for (mid, _), t in trades.items()]
+    paper.signale([(paper.NEU, m, ev(m), {"ArAIstotle": res[k].get("einschaetzung_prozent")})
+                   for k, m in ms.items()], now)
+    return [paper.markt_meldung(ev(m).get("slug"), paper.frage_von(m, ev(m)), paper.ja_preis(m),
+                                {"ArAIstotle": res[k].get("einschaetzung_prozent")})
+            for k, m in ms.items() if paper.ja_preis(m) is not None]
 
 
 def credit_hinweis(info, leer):
@@ -846,7 +826,6 @@ def main():
 
     fresh = [a for e in sorted(events, key=lambda e: e.get("createdAt") or "") if str(e["id"]) not in seen
              for a in antworten(e) if a["id"] not in maerkte]
-    rest = len(fresh) - MAX_PER_RUN
     fresh = fresh[:MAX_PER_RUN]           # aelteste zuerst; der Rest bleibt fuer den naechsten Lauf
     maerkte.update({a["id"]: now.isoformat() for a in fresh})
     state.update({"initialized": True, "seen": seen, "maerkte": maerkte})
@@ -882,12 +861,10 @@ def main():
         print("Paper-Trade-Fehler:", ex)
 
     # Google Sheet sofort mit den neuen Maerkten aktualisieren (Fehler stoppen den Alarm nicht)
-    sheet_link = ""
     if os.environ.get("GOOGLE_SHEET_ID") and os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON"):
         try:
             import exa_tracker
             exa_tracker.sync_sheet()
-            sheet_link = f'\n📄 <a href="{exa_tracker.gsheet.sheet_url()}">Tracking-Tabelle öffnen</a>'
         except Exception as ex:
             print("Google-Sheet-Fehler:", ex)
         paper.sync_sheet(paper.load())
@@ -895,21 +872,12 @@ def main():
     je_event = {}
     for e in fresh:
         je_event.setdefault(str(e["_event"]["id"]), []).append(e)
-    blocks = []
-    for gruppe in je_event.values():
-        teile = [antwort_block(e, trades) for e in gruppe]
-        blocks.append(event_kopf(gruppe[0]["_event"], now) + "\n" + teile[0])
-        blocks.extend(teile[1:])
-    header = (f"🆕 <b>Neue Märkte: Firmen &amp; Technik</b> ({now_local})\n{len(fresh)} Antworten in "
-              f"{len(je_event)} Märkten, ab {money(MIN_VOLUME)} Volumen, Ja {P_LOW:.0f} bis {P_HIGH:.0f} %"
-              + (f" · {rest} weitere im nächsten Lauf" if rest > 0 else "")
-              + f"\nNicht gekauft nach {paper.ORDER_STUNDEN:.0f} h: Order löschen")
-    header += credit_hinweis(ara_info, not any(e.get("_ara") for e in fresh))
-    send_blocks(header + sheet_link, blocks)
+    header = f"🆕 <b>Neue Märkte</b> ({now_local})" + credit_hinweis(ara_info, not any(e.get("_ara") for e in fresh))
+    send_blocks(header, [antwort_block(e) for gruppe in je_event.values() for e in gruppe])
 
     stamp = now.astimezone(TZ).strftime("%Y-%m-%d_%H%M")
     send_document(f"neue_maerkte_{stamp}.html", build_html(list(je_event.values()), now, stamp, trades),
-                  f"🆕 {len(fresh)} neue Antworten – im Browser öffnen")
+                  "Details und Begründungen")
     print(f"{len(fresh)} neue Antworten gemeldet")
 
 

@@ -781,32 +781,10 @@ def parse_iso(v):
         return None
 
 
-def market_block(m, now, ara, ara_open, exa_row, trades):
-    """Ein Markt: Preis und je Tool Seite und Hoechstpreis."""
-    mid = str(m.get("id"))
+def market_block(m, probs, offen=()):
     ev = (m.get("events") or [{}])[0]
-    bid, ask = num_field(m, "bestBid"), num_field(m, "bestAsk")
-    sp = "" if bid is None or ask is None else f" · Spread {(ask - bid) * 100:.0f} ¢"
-    line = (f'• <a href="https://polymarket.com/event/{escape(ev.get("slug") or m.get("slug") or "")}">'
-            f"{escape(paper.frage_von(m, ev)[:110])}</a>\n"
-            f"   Markt Ja {yes_price(m) * 100:.0f} % · endet in {days_left(m, now):.1f} T · "
-            f'{money(num_field(m, "volumeNum", "volume") or 0)} Vol.{sp}')
-    x = exa_row or {}
-    gruende = {"ArAIstotle": (ara or {}).get("begruendung"),
-               "Exa": x.get("exa_ereignis") or x.get("exa_begruendung"), "Exa Pro": ""}
-    werte = {"ArAIstotle": (ara or {}).get("einschaetzung_prozent"), "Exa": et.num(x.get("exa_prozent")),
-             "Exa Pro": et.num(x.get("exa_pro_prozent"))}
-    for tool in paper.ABSTAND:
-        t = trades.get((mid, tool))
-        if t:
-            line += "\n" + paper.signal_zeile(t, gruende[tool])
-        elif werte[tool] is not None:
-            line += f"\n   {paper.ICON[tool]} {tool}: Ja {werte[tool]:.0f} %, kein Trade"
-        elif tool == "ArAIstotle" and mid in ara_open:
-            line += f"\n   {paper.ICON[tool]} ArAIstotle rechnet noch, kommt als Nachtrag"
-        elif tool != "ArAIstotle" and x:
-            line += f"\n   {paper.ICON[tool]} {tool}: unklar"
-    return line
+    return paper.markt_meldung(ev.get("slug") or m.get("slug"), paper.frage_von(m, ev), yes_price(m) * 100,
+                               probs, offen)
 
 
 def main():
@@ -979,9 +957,8 @@ def main():
                  for mid in by_id if mid in ara_res or mid in exa_neu]
     eintraege += [(paper.ENDSPURT, m, (m.get("events") or [{}])[0],
                    {"ArAIstotle": a.get("einschaetzung_prozent")}) for m, a in ara_late.values()]
-    trades = {}
     try:
-        trades = paper.signale(eintraege, now)
+        paper.signale(eintraege, now)
         paper.sync_sheet(paper.load())
     except Exception as ex:
         print("Paper-Trade-Fehler:", ex)
@@ -990,10 +967,7 @@ def main():
     local = now.astimezone(et.TZ)
     signals = [r for r in log_rows
                if (et.num(r["edge_pp"]) or -99) >= MIN_EDGE or (et.num(r["edge_pro_pp"]) or -99) >= MIN_EDGE]
-    head = (f"🎯 <b>Endspurt: Firmen &amp; Technik</b> ({local:%d.%m. %H:%M})\n"
-            f"<b>{len(cands)} Märkte</b> laufen in {MIN_DAYS:.0f}–{MAX_DAYS:.0f} Tagen ab "
-            f"(Ja {P_LOW:.0f}–{P_HIGH:.0f} %, ab {money(MIN_VOLUME)} Vol.) · {len(new)} neu"
-            + (f" · {len(new_results)} aufgelöst" if new_results else ""))
+    head = kopf = f"🎯 <b>Endspurt</b> ({local:%d.%m. %H:%M})"
     c = ara_info.get("credits_left")
     if ara_info.get("fehler") and "credit" in ara_info["fehler"].lower():
         head += "\n🚨 <b>Facticity-Credits leer</b> – ArAIstotle analysiert nicht mehr. Aufladen auf app.facticity.ai"
@@ -1002,27 +976,25 @@ def main():
     exa = exa_by_market(log)
     zeigen = [m for m in cands if str(m.get("id")) in ara_res or str(m.get("id")) in exa_neu]
     zeigen.sort(key=lambda m: days_left(m, now))
+    blocks = []
+    for m in zeigen:
+        mid = str(m.get("id"))
+        x = exa.get(mid) or {}
+        blocks.append(market_block(m, {"ArAIstotle": (ara_res.get(mid) or {}).get("einschaetzung_prozent"),
+                                       "Exa": et.num(x.get("exa_prozent")),
+                                       "Exa Pro": et.num(x.get("exa_pro_prozent"))},
+                                   offen=("ArAIstotle",) if mid in ara_open else ()))
+    blocks += [market_block(m, {"ArAIstotle": a.get("einschaetzung_prozent")}) for m, a in ara_late.values()
+               if yes_price(m) is not None]
     msg = head
-    if zeigen:
-        msg += (f"\nNicht gekauft nach {paper.ORDER_STUNDEN:.0f} h: Order löschen. Gekauft: bis zum Ende halten."
-                "\n\n<b>Neu bewertet:</b>\n"
-                + "\n".join(market_block(m, now, ara_res.get(str(m.get("id"))), ara_open,
-                                         exa.get(str(m.get("id"))), trades) for m in zeigen))
-    late = {k: v for k, v in ara_late.items() if (k, "ArAIstotle") in trades}
-    if late:
-        msg += "\n\n🧠 <b>ArAIstotle-Nachtrag</b>\n" + "\n".join(
-            market_block(m, now, a, set(), None, trades) for m, a in late.values())
-    if url:
-        msg += f'\n\n📄 <a href="{url}">Endspurt-Märkte + Statistik im Google Sheet</a>'
-    chunk = ""
-    for line in msg.split("\n"):  # in Teilen senden, ohne HTML-Zeilen zu zerschneiden
-        if len(chunk) + len(line) + 1 > 3900:
-            et.send(chunk)
-            chunk = ""
-        chunk += ("\n" if chunk else "") + line
-    if chunk:
-        et.send(chunk)
-    if mrows:
+    for b in blocks:
+        if len(msg) + len(b) > 3800:
+            et.send(msg)
+            msg = kopf + " (Fortsetzung)"
+        msg += "\n\n" + b
+    if blocks or head != kopf:                # nichts Neues: keine Nachricht
+        et.send(msg)
+    if blocks:
         stamp_l = local.strftime("%Y-%m-%d_%H%M")
         je_markt = {}
         for t in paper.load():
@@ -1030,8 +1002,8 @@ def main():
                 je_markt.setdefault(t["market_id"], []).append(t)
         send_html(f"endspurt_{stamp_l}.html", build_html(
             mrows, stamp_l, exa, {x["market_id"]: x for x in et.read_csv(ARA_FILE)}, je_markt),
-                  f"🎯 {len(mrows)} Märkte, Ablauf in {MIN_DAYS:.0f}–{MAX_DAYS:.0f} Tagen – im Browser öffnen")
-    if not url:
+                  "Details und Begründungen")
+    if blocks and not url:
         et.send_document(f"endspurt_{today}.xlsx", et.build_excel(tabs), "🎯 Endspurt – in Excel öffnen")
     print(f"{len(cands)} Kandidaten, {len(new)} neu, {len(log_rows)} geprüft, {len(signals)} Signale")
 
