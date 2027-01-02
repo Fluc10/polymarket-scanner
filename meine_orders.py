@@ -253,9 +253,10 @@ def pruefen(zustand, maerkte, now):
     bekannt = zustand["bekannt"]
     ab = now - (ERSTER_LAUF if erster else RUECKBLICK)
     trades = data_api("activity", type="TRADE", limit=1000, start=int((now - RUECKBLICK).timestamp()))
-    positionen = data_api("positions", status="OPEN", limit=100)
+    # status=OPEN liefert auch beendete Maerkte, die nie eingeloest wurden (redeemable)
+    positionen = [p for p in data_api("positions", status="OPEN", limit=100) if not p.get("redeemable")]
     rows = signale()
-    if erster and not senden(f"{KOPF}\n\n✅ Meldungen aktiv, {len(positionen)} Positionen"):
+    if erster and not senden(f"{KOPF}\n\n✅ Meldungen aktiv, offene Positionen: {len(positionen)}"):
         return None
     meldungen = (ausfuehrungen(trades, bekannt, ab) + erinnerungen(rows, trades, bekannt, now, ab)
                  + ziele(rows, positionen, bekannt, maerkte))
