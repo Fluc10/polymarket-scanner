@@ -299,6 +299,7 @@
 "fertig": false,
 "frage": "Will the Pittsburgh Steelers win more than 8.5 games in the 2026 NFL Regular Season?",
 "gekauft": {
+"2-5d:1": "2027-01-02 18:19",
 "2-5d:2": "2027-01-01 22:43",
 "2-5d:3": "2027-01-01 16:39",
 "2-5d:5": "2027-01-01 16:39",
@@ -1143,6 +1144,7 @@
 "fertig": false,
 "frage": "Will JOLTS Job Openings be below 7.4M in November?",
 "gekauft": {
+"2-5d:1": "2027-01-02 18:19",
 "2-5d:2": "2027-01-01 22:43",
 "2-5d:3": "2027-01-01 22:43",
 "2-5d:5": "2027-01-01 22:43",
@@ -1845,6 +1847,32 @@
 "seite": "nein",
 "start": "2027-01-01 15:27"
 },
+"8087278": {
+"antwort": "OpenAI",
+"enddatum": "2027-01-05T17:00",
+"event": "#2 AI lab by OpenRouter market share week of December 28?",
+"event_slug": "2nd-ai-lab-by-openrouter-market-share-week-of-december-28",
+"fav0": 74.1,
+"fertig": false,
+"frage": "Will OpenAI have the second highest OpenRouter market share the week of December 28?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2027-01-02 12:01"
+},
+"8087298": {
+"antwort": "Google",
+"enddatum": "2027-01-05T17:00",
+"event": "#3 AI lab by OpenRouter market share week of December 28?",
+"event_slug": "3rd-ai-lab-by-openrouter-market-share-week-of-december-28",
+"fav0": 71.8,
+"fertig": false,
+"frage": "Will Google have the third highest OpenRouter market share the week of December 28?",
+"gekauft": {},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2027-01-02 12:01"
+},
 "8091553": {
 "antwort": "66-68%",
 "enddatum": "2027-01-01T17:00",
@@ -1947,5 +1975,23 @@
 "kategorie": "Iran",
 "seite": "ja",
 "start": "2027-01-01 15:27"
+},
+"8173998": {
+"antwort": "January 11",
+"enddatum": "2027-01-12T04:59",
+"event": "Next Z.ai GLM (5.5+) released by...?",
+"event_slug": "next-zptai-glm-5pt5-released-byptptpt",
+"fav0": 66.0,
+"fertig": false,
+"frage": "Next Z.ai GLM (5.5+) released by January 11, 2027?",
+"gekauft": {
+"24h:1": "2027-01-02 18:19",
+"24h:2": "2027-01-02 18:19",
+"24h:3": "2027-01-02 18:19",
+"24h:5": "2027-01-02 18:19"
+},
+"kategorie": "AI",
+"seite": "ja",
+"start": "2027-01-02 12:54"
 }
 }
