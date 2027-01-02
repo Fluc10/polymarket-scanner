@@ -179,6 +179,33 @@ def signal_zeile(t, kurz=""):
     return line
 
 
+# Zellen fuer die HTML-Tabellen (neue Maerkte und Endspurt)
+
+def tool_zelle(prob, markt, grund="", mehr=""):
+    """Einschaetzung eines Tools: Signal, Markt -> Tool (Ja-%), Begruendung. Sortiert nach Abstand."""
+    if prob is None:
+        text = "unklar" if grund or mehr else "nicht analysiert"
+        return f'<td data-v="-999"><b>❔ {text}</b><br><small>{escape(str(grund or ""))}</small>{mehr}</td>'
+    d = prob - markt
+    sig = "⚪ fair" if abs(d) < 2 else "🟢 unterbewertet" if d > 0 else "🔴 überbewertet"
+    return (f'<td data-v="{d:.1f}"><b>{sig}</b><br>Ja: Markt {markt:.0f} % → <b>{prob:.0f} %</b>'
+            f'<br><small>{escape(str(grund or ""))}</small>{mehr}</td>')
+
+
+def regel_zelle(trades):
+    """Limit-Orders nach der Handelsregel, eine je Tool."""
+    teile = []
+    for t in trades:
+        s = seite_text(t["seite"])
+        ende = "halten bis Ende" if t["quelle"] == ENDSPURT else f"Verkauf {c(num(t['ziel']))} ¢"
+        kauf = num(t["kaufpreis"])
+        stand = (f"✅ Paper-Kauf für {c(kauf)} ¢" if kauf is not None
+                 else "⏳ Limit-Order offen" if t["status"] == OFFEN else "🗑 nicht gekauft")
+        teile.append(f"{ICON[t['tool']]} {t['tool']}: <b>{s} bis {c(num(t['hoechstpreis']))} ¢</b><br>"
+                     f"<small>{ende} · {stand}</small>")
+    return f'<td class="r">{"<br>".join(teile) or "<small>kein Trade</small>"}</td>'
+
+
 def signale(eintraege, now):
     """Legt Paper-Trades an. eintraege: Liste (quelle, markt, event, {tool: Ja-% oder None}).
     Je Quelle, Tool und Markt nur einmal. Rueckgabe: {(market_id, tool): trade}."""

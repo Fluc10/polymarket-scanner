@@ -74,13 +74,6 @@ EXCLUDE_TAGS = env_list(
     "NEW_EXCLUDE_TAGS",
     "sports,games,esports,crypto-prices,up-or-down,recurring,weather,hide-from-new",
 )
-# Zu allgemeine Tags, die fuer die Themen-Gruppierung nicht zaehlen
-GENERIC_TAGS = {
-    "politics", "tech", "pop-culture", "culture", "world", "global", "ai", "business",
-    "finance", "geopolitics", "celebrities", "big-tech", "united-states", "us", "trump",
-    "economy", "music", "movies", "elections", "global-elections", "breaking-news",
-    "sports", "games", "esports", "hide-from-new", "props",
-}
 EXCLUDE_TITLE = re.compile(r"\bvs\.?\b|up or down|price of .* on|above .* on|highest temperature", re.I)
 
 # ---------------------------------------------------------------- API
@@ -362,38 +355,6 @@ def attach_books(events):
             e["_book"] = b
 
 
-def agreement(e):
-    """Vergleich Haupt- vs. Vergleichsmodell auf derselben Antwort."""
-    s1, p1 = exa_direction(e, "_exa")
-    s2, p2 = exa_direction(e, "_exa_pro")
-    if p1 is None or p2 is None:
-        return ""
-    diff = p2 - p1
-    if s1 and s1 == s2:
-        return f"🤝 Beide Modelle einig: {'Ja' if s1 == 'ja' else 'Nein'} kaufen (Abstand {diff:+.0f} PP)"
-    if s1 and s2:
-        return f"⚔️ Modelle uneinig ({model_label(EXA_MODEL_MAIN)} {p1:.0f}% vs. {model_label(EXA_MODEL_PRO)} {p2:.0f}%)"
-    return ""
-
-
-# ---------------------------------------------------------------- Gruppierung
-
-def topic_name(group):
-    """Name des Themas: das spezifische Tag, das in den meisten Events der Gruppe vorkommt."""
-    counts, labels = {}, {}
-    for e in group:
-        for t in e.get("tags") or []:
-            slug = str(t.get("slug") or "").lower()
-            if not slug or slug in GENERIC_TAGS:
-                continue
-            counts[slug] = counts.get(slug, 0) + 1
-            labels[slug] = t.get("label") or slug
-    if not counts:
-        return "Thema"
-    best = max(counts, key=lambda s: (counts[s], len(labels[s])))
-    return labels[best]
-
-
 # ---------------------------------------------------------------- Ausgabe
 
 def money(v):
@@ -403,94 +364,34 @@ def money(v):
     return f"${v / 1000:.0f}k" if v >= 1000 else f"${v:.0f}"
 
 
-def top_answers(e, n=3):
+def build_html(groups, now, stamp, trades):
+    """Sortier- und durchsuchbare HTML-Tabelle aller neuen Antworten (eigene Datei)."""
     rows = []
-    for m in e.get("markets") or []:
-        if m.get("closed"):
-            continue
-        try:
-            p = float(json.loads(m.get("outcomePrices") or "[]")[0])
-        except (ValueError, IndexError, TypeError):
-            continue
-        rows.append((p, m.get("groupItemTitle") or ""))
-    if len(rows) == 1:
-        return f"{escape(rows[0][1] or 'Ja')} {rows[0][0] * 100:.0f}%"
-    rows.sort(reverse=True)
-    return " · ".join(f"{escape(name[:25])} {p * 100:.0f}%" for p, name in rows[:n])
-
-
-def pro_html(e):
-    a = e.get("_exa_pro")
-    if not a:
-        return ""
-    sig = a.get("signal", "unklar")
-    try:
-        nums = f" – {float(a.get('einschaetzung_prozent')):.0f}%"
-    except (TypeError, ValueError):
-        nums = ""
-    ag = agreement(e)
-    return (f'<hr><b>{SIGNAL_ICON.get(sig, "❔")} {model_label(EXA_MODEL_PRO)}: '
-            f'{SIGNAL_TEXT.get(sig, sig)}</b>{nums}'
-            f'<br><small><i>{escape(str(a.get("begruendung", "")))}</i></small>'
-            + (f"<br><small>{escape(ag)}</small>" if ag else ""))
-
-
-def build_html(groups, now, stamp):
-    """Sortier- und durchsuchbare HTML-Tabelle aller neuen Maerkte (eigene Datei)."""
-    rows = []
-    for g in groups:
-        topic = topic_name(g) if len(g) > 1 else ""
-        for e in g:
-            created = parse_time(e.get("createdAt"))
-            age_h = (now - created).total_seconds() / 3600 if created else 0
-            kind = "Esports" if e.get("_esports") else "Allgemein"
-            url = f'https://polymarket.com/event/{e.get("slug", "")}'
-            vol = float(e.get("volume") or 0)
-            liq = float(e.get("liquidity") or 0)
-            a = e.get("_exa")
-            if a:
-                sig = a.get("signal", "unklar")
-                order = {"unterbewertet": 0, "ueberbewertet": 1, "fair": 2, "unklar": 3}.get(sig, 3)
-                try:
-                    nums = (f"<br>{escape(str(a.get('antwort', ''))[:40])}: Markt "
-                            f"{float(a.get('marktpreis_prozent')):.0f}% → Exa "
-                            f"{float(a.get('einschaetzung_prozent')):.0f}%")
-                except (TypeError, ValueError):
-                    nums = ""
-                srcs = " ".join(
-                    f'<a href="{escape(q["url"])}" target="_blank">[{escape(q.get("date") or "Quelle")}]</a>'
-                    for q in a.get("quellen") or [])
-                exa_cell = (f'<td data-v="{order}"><b>{SIGNAL_ICON.get(sig, "❔")} '
-                            f'{SIGNAL_TEXT.get(sig, sig)}</b>{nums}'
-                            f'<br><small>{escape(str(a.get("nachrichtenlage", "")))}</small>'
-                            f'<br><small><i>{escape(str(a.get("begruendung", "")))}</i></small>'
-                            f'<br><small>{srcs}</small>{pro_html(e)}</td>')
-            else:
-                exa_cell = '<td data-v="9"><small>nicht analysiert</small></td>'
-            t = trade_info(e)
-            if t and t["einstieg"] is not None:
-                side = "Ja" if t["richtung"] == "ja" else "Nein"
-                trade_cell = (f'<td data-v="{t["edge"] if t["edge"] is not None else -999}">'
-                              f'{side} {t["einstieg"]:.1f}¢ · Spread {t["spread"]:.0f}¢<br>'
-                              f'Edge {t["edge"]:+.1f} PP<br>'
-                              f'{"✅ handelbar" if t["handelbar"] else "⚠️ " + escape(t["grund"])}</td>')
-            else:
-                trade_cell = '<td data-v="-999"><small>–</small></td>'
-            rows.append(
-                "<tr>"
-                f"<td>{kind}</td>"
-                f"<td>{escape(topic)}</td>"
-                f'<td><a href="{escape(url)}" target="_blank">{escape(e.get("title") or "")}</a></td>'
-                f'<td class="n" data-v="{vol:.0f}">{vol:,.0f} $</td>'
-                f'<td class="n" data-v="{liq:.0f}">{liq:,.0f} $</td>'
-                f'<td class="n" data-v="{age_h:.1f}">{age_h:.0f} h</td>'
-                f"<td>{top_answers(e)}</td>"
-                f"{exa_cell}"
-                f"{trade_cell}"
-                "</tr>"
-            )
-    cols = ["Art", "Thema", "Event", "Volumen", "Liquidität", "Alter", "Antwort (Ja-Preis)",
-            "Exa-Analyse", f"Einstieg ({orderbook.TRADE_SIZE:.0f} $, ≤{orderbook.FILL_WINDOW:.0f}¢)"]
+    for e in (x for g in groups for x in g):
+        m, p = open_markets(e)[0]
+        markt = p * 100
+        age_h = alter_stunden(e, now) or 0
+        vol = float(e.get("volume") or 0)
+        sp = orderbook.spread(e["_book"], "ja") if e.get("_book") else None
+        exa, pro, ara = e.get("_exa") or {}, e.get("_exa_pro") or {}, e.get("_ara") or {}
+        srcs = " ".join(f'<a href="{escape(q["url"])}" target="_blank">[{escape(q.get("date") or "Quelle")}]</a>'
+                        for q in exa.get("quellen") or [])
+        news = exa.get("nachrichtenlage")
+        mehr = (f"<br><small><i>{escape(str(news))}</i></small>" if news else "") + (
+            f"<br><small>{srcs}</small>" if srcs else "")
+        ara_grund = ara.get("begruendung") or ("rechnet noch, kommt als Nachtrag" if e.get("_ara_pending") else "")
+        rows.append(
+            f'<tr><td><a href="https://polymarket.com/event/{escape(e.get("slug", ""))}" target="_blank">'
+            f'{escape(e.get("title") or "")}</a></td>'
+            f'<td data-v="{markt:.1f}"><b>{escape(str(m.get("groupItemTitle") or "Ja"))}</b><br>Ja {markt:.0f} %'
+            + ("" if sp is None else f"<br><small>Spread {sp:.0f} ¢</small>") + "</td>"
+            + paper.regel_zelle([trades[k] for t in paper.ABSTAND if (k := (str(m.get("id")), t)) in trades])
+            + paper.tool_zelle(exa_prob(e, "_ara"), markt, ara_grund)
+            + paper.tool_zelle(exa_prob(e, "_exa"), markt, exa.get("begruendung"), mehr)
+            + paper.tool_zelle(exa_prob(e, "_exa_pro"), markt, pro.get("begruendung"))
+            + f'<td class="n" data-v="{vol:.0f}">{vol:,.0f} $</td>'
+            f'<td class="n" data-v="{age_h:.1f}">{age_h:.0f} h</td></tr>')
+    cols = ["Event", "Antwort", "Limit-Orders", "ArAIstotle", "Exa", "Exa Pro", "Volumen", "Alter"]
     head = "".join(f'<th onclick="sortBy({i})">{c}</th>' for i, c in enumerate(cols))
     return f"""<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -501,11 +402,12 @@ table{{border-collapse:collapse;width:100%;background:#fff;font-size:14px}}
 th,td{{padding:6px 10px;border-bottom:1px solid #e5e5e5;text-align:left;vertical-align:top}}
 th{{background:#0b5f3a;color:#fff;cursor:pointer;position:sticky;top:0}}
 td.n{{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}}
-tr:hover{{background:#f0fff6}} a{{color:#0b5fff;text-decoration:none}}
+td.r{{min-width:230px}} tr:hover{{background:#f0fff6}} a{{color:#0b5fff;text-decoration:none}}
 p{{color:#444;font-size:14px;max-width:900px}}</style></head><body>
 <h2>Neue Märkte – {stamp} – {len(rows)} Antworten</h2>
 <p>Neu in den letzten {MAX_AGE_HOURS:.0f} h, ab {money(MIN_VOLUME)} Volumen. Nur Firmen &amp; Technik, alle Antworten mit Ja-Preis {P_LOW:.0f}–{P_HIGH:.0f} %.
-Exa-Analyse: 🟢 unterbewertet · 🔴 überbewertet · ⚪ fair · ❔ unklar – automatische KI-Einschätzung, immer selbst prüfen.
+Limit-Order: {paper.ABSTAND["ArAIstotle"]:.0f} ¢ unter ArAIstotle, {paper.ABSTAND["Exa"]:.0f} ¢ unter Exa und Exa Pro, nach {paper.ORDER_STUNDEN:.0f} h ohne Kauf löschen.
+🟢 unterbewertet · 🔴 überbewertet · ⚪ fair · ❔ unklar – automatische KI-Einschätzung, immer selbst prüfen.
 Spaltenkopf anklicken zum Sortieren.</p>
 <input id="q" placeholder="Suchen …" oninput="filter()">
 <table id="t"><thead><tr>{head}</tr></thead><tbody>{''.join(rows)}</tbody></table>
@@ -1006,7 +908,7 @@ def main():
     send_blocks(header + sheet_link, blocks)
 
     stamp = now.astimezone(TZ).strftime("%Y-%m-%d_%H%M")
-    send_document(f"neue_maerkte_{stamp}.html", build_html(list(je_event.values()), now, stamp),
+    send_document(f"neue_maerkte_{stamp}.html", build_html(list(je_event.values()), now, stamp, trades),
                   f"🆕 {len(fresh)} neue Antworten – im Browser öffnen")
     print(f"{len(fresh)} neue Antworten gemeldet")
 
