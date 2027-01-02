@@ -1,0 +1,54 @@
+name: Meine Orders
+
+# Meldet per Telegram, wenn eigene Orders ausgeführt wurden, die 48 Stunden um sind oder der
+# Verkaufspreis erreicht ist. Protokolle sind öffentlich: hier nie private Daten ausgeben.
+
+on:
+  schedule:
+    # GitHub startet geplante Läufe nur wenige Male am Tag. Deshalb prüft ein Lauf 5,5 Stunden lang
+    # alle 10 Minuten; der nächste wartet so lange und schließt dann direkt an.
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: meine-orders
+  cancel-in-progress: false
+
+jobs:
+  orders:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Zustand laden
+        uses: actions/cache/restore@v4
+        with:
+          path: .state
+          key: meine-orders-${{ github.run_id }}
+          restore-keys: meine-orders-
+
+      - name: Orders prüfen
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          POLYMARKET_ADRESSE: ${{ secrets.POLYMARKET_ADRESSE }}
+          ORDERS_LAUFZEIT_MIN: "330"
+          ORDERS_PAUSE_MIN: "10"
+        run: python meine_orders.py
+
+      - name: Zustand speichern
+        if: always() && hashFiles('.state/meine_orders.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .state
+          key: meine-orders-${{ github.run_id }}-${{ github.run_attempt }}
